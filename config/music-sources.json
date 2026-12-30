@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "id": "hebijunge-padao",
+      "name": "合璧音乐 · 常用平台",
+      "prefix": "mf-",
+      "upstream": "https://hebijunge.github.io/musicfree-plugins/sub/padao/main.json"
+    }
+  ]
+}

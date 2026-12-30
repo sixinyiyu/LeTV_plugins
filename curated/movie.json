@@ -1,0 +1,507 @@
+{
+  "schema": "letv.curated/v1",
+  "id": "letv-movie-picks",
+  "name": "LeTV 电影优选",
+  "version": 1,
+  "language": "zh-CN",
+  "description": "精选高分电影资源集，播放线路由已启用的影视源自动匹配。",
+  "updatedAt": "2026-12-29",
+  "channels": [
+    {
+      "id": "movie",
+      "title": "电影",
+      "icon": "film",
+      "subtitle": "高分电影与年度精选",
+      "description": "LeTV 电影优选资源集，包含编辑精选、高分经典与年度推荐。",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xJHokMbljvjADYdit5fK5VQsXEG.jpg",
+      "subjects": [
+        {
+          "id": "featured",
+          "title": "本周编辑精选",
+          "subtitle": "大图推荐 · 编辑精选",
+          "type": "hero",
+          "widgets": [
+            {
+              "id": "w-featured",
+              "widgetType": "movie",
+              "itemIds": [
+                "shawshank",
+                "spirited-away",
+                "interstellar",
+                "inception",
+                "dark-knight"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "top-rated",
+          "title": "高分经典电影",
+          "subtitle": "四列海报 · 高分榜单",
+          "type": "grid",
+          "columns": 4,
+          "ranked": true,
+          "widgets": [
+            {
+              "id": "w-top",
+              "widgetType": "movie",
+              "itemIds": [
+                "shawshank",
+                "spirited-away",
+                "interstellar",
+                "inception",
+                "dark-knight",
+                "fight-club",
+                "forrest-gump",
+                "matrix"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "annual",
+          "title": "2026 年度电影榜单",
+          "subtitle": "三列海报 · 编辑推荐",
+          "type": "grid",
+          "columns": 3,
+          "ranked": true,
+          "widgets": [
+            {
+              "id": "w-annual",
+              "widgetType": "movie",
+              "itemIds": [
+                "interstellar",
+                "inception",
+                "dark-knight",
+                "spirited-away",
+                "shawshank",
+                "titanic"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "browse",
+          "title": "按分类浏览",
+          "subtitle": "分类入口",
+          "type": "grid",
+          "columns": 2,
+          "widgets": [
+            {
+              "id": "w-tiles",
+              "widgetType": "tiles",
+              "tiles": [
+                {
+                  "title": "电影频道",
+                  "icon": "film",
+                  "page": "channel:movie"
+                },
+                {
+                  "title": "高分榜单",
+                  "icon": "sparkles",
+                  "list": "subject:movie:top-rated"
+                },
+                {
+                  "title": "年度榜单",
+                  "icon": "star",
+                  "list": "subject:movie:annual"
+                },
+                {
+                  "title": "全部电影",
+                  "icon": "list",
+                  "list": "subject:movie:featured"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "watchlist",
+          "title": "待看清单",
+          "subtitle": "单列海报列表",
+          "type": "list",
+          "widgets": [
+            {
+              "id": "w-watchlist",
+              "widgetType": "movie",
+              "itemIds": [
+                "forrest-gump",
+                "matrix",
+                "titanic"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intro",
+          "title": "栏目说明",
+          "type": "grid",
+          "columns": 2,
+          "widgets": [
+            {
+              "id": "w-text",
+              "widgetType": "text",
+              "text": "LeTV 电影优选资源集，聚合高分与经典电影；播放线路由已启用的影视源自动匹配。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "shawshank",
+      "kind": "movie",
+      "title": "肖申克的救赎",
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "year": 1994,
+      "rating": 9.7,
+      "overview": "银行家安迪因被冤枉入狱，在肖申克监狱中结识瑞德，并始终没有放弃对自由与希望的追求。",
+      "genres": [
+        "剧情",
+        "犯罪"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "badges": [
+        "经典",
+        "高分"
+      ],
+      "originalTitle": "The Shawshank Redemption",
+      "runtime": "142分钟",
+      "cast": [
+        {
+          "name": "蒂姆·罗宾斯",
+          "role": "安迪"
+        },
+        {
+          "name": "摩根·弗里曼",
+          "role": "瑞德"
+        }
+      ],
+      "ids": {
+        "douban": "1292052",
+        "tmdb": "278",
+        "imdb": "tt0111161"
+      }
+    },
+    {
+      "id": "spirited-away",
+      "kind": "movie",
+      "title": "千与千寻",
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/Ab8mkHmkYADjU7wQiOkia9BzGvS.jpg",
+      "year": 2001,
+      "rating": 9.4,
+      "overview": "少女千寻误入神灵世界，为了拯救变成猪的父母，她在汤屋工作并逐渐学会勇敢与成长。",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "badges": [
+        "经典",
+        "动画"
+      ],
+      "originalTitle": "千と千尋の神隠し",
+      "runtime": "125分钟",
+      "cast": [
+        {
+          "name": "柊瑠美",
+          "role": "千寻"
+        },
+        {
+          "name": "入野自由",
+          "role": "白龙"
+        }
+      ],
+      "ids": {
+        "douban": "1291561",
+        "tmdb": "129",
+        "imdb": "tt0245429"
+      }
+    },
+    {
+      "id": "interstellar",
+      "kind": "movie",
+      "title": "星际穿越",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xJHokMbljvjADYdit5fK5VQsXEG.jpg",
+      "year": 2014,
+      "rating": 9.4,
+      "overview": "地球环境恶化，前宇航员库珀穿越虫洞寻找人类新的家园，在浩瀚宇宙中与时间赛跑。",
+      "genres": [
+        "科幻",
+        "冒险",
+        "剧情"
+      ],
+      "countries": [
+        "美国",
+        "英国"
+      ],
+      "badges": [
+        "高分",
+        "科幻"
+      ],
+      "originalTitle": "Interstellar",
+      "runtime": "169分钟",
+      "cast": [
+        {
+          "name": "马修·麦康纳",
+          "role": "库珀"
+        },
+        {
+          "name": "安妮·海瑟薇",
+          "role": "布兰德"
+        }
+      ],
+      "ids": {
+        "douban": "1889243",
+        "tmdb": "157336",
+        "imdb": "tt0816692"
+      }
+    },
+    {
+      "id": "inception",
+      "kind": "movie",
+      "title": "盗梦空间",
+      "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+      "year": 2010,
+      "rating": 9.4,
+      "overview": "造梦师柯布带领团队潜入他人的梦境，试图完成一次在目标潜意识中植入想法的任务。",
+      "genres": [
+        "科幻",
+        "悬疑",
+        "动作"
+      ],
+      "countries": [
+        "美国",
+        "英国"
+      ],
+      "badges": [
+        "高分",
+        "烧脑"
+      ],
+      "originalTitle": "Inception",
+      "runtime": "148分钟",
+      "cast": [
+        {
+          "name": "莱昂纳多·迪卡普里奥",
+          "role": "柯布"
+        },
+        {
+          "name": "约瑟夫·高登-莱维特",
+          "role": "亚瑟"
+        }
+      ],
+      "ids": {
+        "douban": "3541415",
+        "tmdb": "27205",
+        "imdb": "tt1375666"
+      }
+    },
+    {
+      "id": "dark-knight",
+      "kind": "movie",
+      "title": "蝙蝠侠：黑暗骑士",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "year": 2008,
+      "rating": 9.2,
+      "overview": "哥谭市陷入混乱，蝙蝠侠与检察官哈维·丹特、警长戈登联手对抗疯狂的小丑。",
+      "genres": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "countries": [
+        "美国",
+        "英国"
+      ],
+      "badges": [
+        "经典",
+        "高分"
+      ],
+      "originalTitle": "The Dark Knight",
+      "runtime": "152分钟",
+      "cast": [
+        {
+          "name": "克里斯蒂安·贝尔",
+          "role": "布鲁斯·韦恩"
+        },
+        {
+          "name": "希斯·莱杰",
+          "role": "小丑"
+        }
+      ],
+      "ids": {
+        "douban": "1851857",
+        "tmdb": "155",
+        "imdb": "tt0468569"
+      }
+    },
+    {
+      "id": "fight-club",
+      "kind": "movie",
+      "title": "搏击俱乐部",
+      "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "year": 1999,
+      "rating": 9.0,
+      "overview": "一名失眠的白领与神秘的肥皂商人相遇，两人共同创立了地下搏击俱乐部。",
+      "genres": [
+        "剧情",
+        "悬疑",
+        "惊悚"
+      ],
+      "countries": [
+        "美国",
+        "德国"
+      ],
+      "badges": [
+        "经典",
+        "高分"
+      ],
+      "originalTitle": "Fight Club",
+      "runtime": "139分钟",
+      "cast": [
+        {
+          "name": "爱德华·诺顿",
+          "role": "叙述者"
+        },
+        {
+          "name": "布拉德·皮特",
+          "role": "泰勒"
+        }
+      ],
+      "ids": {
+        "douban": "1292000",
+        "tmdb": "550",
+        "imdb": "tt0137523"
+      }
+    },
+    {
+      "id": "forrest-gump",
+      "kind": "movie",
+      "title": "阿甘正传",
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "year": 1994,
+      "rating": 9.5,
+      "overview": "智商不高的阿甘凭借善良、坚持和一点点运气，经历了美国几十年的重要历史时刻。",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "badges": [
+        "经典",
+        "高分"
+      ],
+      "originalTitle": "Forrest Gump",
+      "runtime": "142分钟",
+      "cast": [
+        {
+          "name": "汤姆·汉克斯",
+          "role": "阿甘"
+        },
+        {
+          "name": "罗宾·怀特",
+          "role": "珍妮"
+        }
+      ],
+      "ids": {
+        "douban": "1292720",
+        "tmdb": "13",
+        "imdb": "tt0109830"
+      }
+    },
+    {
+      "id": "matrix",
+      "kind": "movie",
+      "title": "黑客帝国",
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "year": 1999,
+      "rating": 9.1,
+      "overview": "程序员尼奥发现自己所处的世界可能只是机器制造的虚拟现实，他决定加入反抗军。",
+      "genres": [
+        "科幻",
+        "动作"
+      ],
+      "countries": [
+        "美国",
+        "澳大利亚"
+      ],
+      "badges": [
+        "经典",
+        "科幻"
+      ],
+      "originalTitle": "The Matrix",
+      "runtime": "136分钟",
+      "cast": [
+        {
+          "name": "基努·里维斯",
+          "role": "尼奥"
+        },
+        {
+          "name": "劳伦斯·菲什伯恩",
+          "role": "墨菲斯"
+        }
+      ],
+      "ids": {
+        "douban": "1291843",
+        "tmdb": "603",
+        "imdb": "tt0133093"
+      }
+    },
+    {
+      "id": "titanic",
+      "kind": "movie",
+      "title": "泰坦尼克号",
+      "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "year": 1997,
+      "rating": 9.5,
+      "overview": "豪华客轮泰坦尼克号首航途中，穷画家杰克与贵族女孩露丝相爱，却遭遇了海难。",
+      "genres": [
+        "剧情",
+        "爱情",
+        "灾难"
+      ],
+      "countries": [
+        "美国",
+        "墨西哥"
+      ],
+      "badges": [
+        "经典",
+        "高分"
+      ],
+      "originalTitle": "Titanic",
+      "runtime": "194分钟",
+      "cast": [
+        {
+          "name": "莱昂纳多·迪卡普里奥",
+          "role": "杰克"
+        },
+        {
+          "name": "凯特·温丝莱特",
+          "role": "露丝"
+        }
+      ],
+      "ids": {
+        "douban": "1292722",
+        "tmdb": "597",
+        "imdb": "tt0120338"
+      }
+    }
+  ]
+}

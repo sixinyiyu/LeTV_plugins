@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "szyyds-x",
+      "name": "TVBox 源（szyyds x）",
+      "file": "sources/szyyds-x.json",
+      "upstream": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "id": "ztha-gyck",
+      "name": "TVBox 源（ztha GYCK）",
+      "file": "sources/ztha-gyck.json",
+      "upstream": "http://ztha.top/TVBox/GYCK.json"
+    },
+    {
+      "id": "lightconer-merged",
+      "name": "TVBox 源（Lightconer 单仓聚合）",
+      "file": "sources/lightconer-merged.json",
+      "upstream": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json"
+    },
+    {
+      "id": "qist-jsm",
+      "name": "TVBox 源（qist jsm）",
+      "file": "sources/qist-jsm.json",
+      "upstream": "https://qist.wyfc.qzz.io/jsm.json"
+    },
+    {
+      "id": "anbola-clean",
+      "name": "TVBox 源（anbola clean）",
+      "file": "sources/anbola-clean.json",
+      "upstream": "https://anbola.github.io/tvbox/tvbox_clean.json"
+    },
+    {
+      "id": "hebijunge-video-recommended",
+      "name": "TVBox 源（hebijunge 影视推荐）",
+      "file": "sources/hebijunge-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+name: Sync resources
+
+on:
+  schedule:
+    # Daily at 20:00 UTC (04:00 Asia/Shanghai).
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+    inputs:
+      live:
+        description: "处理直播源"
+        type: boolean
+        default: true
+      music:
+        description: "处理音乐源插件"
+        type: boolean
+        default: true
+      tvbox:
+        description: "处理 TVBox 配置"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: letv-plugins-sync
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate repository files
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Validate repository files
+        run: node scripts/validate.mjs
+
+  live:
+    name: Sync live sources
+    needs: validate
+    if: ${{ github.event_name == 'schedule' || inputs.live == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fetch, probe and filter live sources
+        run: node scripts/sync-live.mjs
+      - name: Upload live output
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-output
+          path: |
+            live/
+            reports/live-status.json
+          if-no-files-found: error
+
+  music:
+    name: Process music plugins
+    needs: validate
+    if: ${{ github.event_name == 'schedule' || inputs.music == true }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Process music plugins
+        run: node scripts/sync-music.mjs
+      - name: Upload music output
+        uses: actions/upload-artifact@v4
+        with:
+          name: music-output
+          path: |
+            plugins/music/
+            reports/music-status.json
+            index.json
+          if-no-files-found: ignore
+
+  tvbox:
+    name: Process TVBox configs
+    needs: validate
+    if: ${{ github.event_name == 'schedule' || inputs.tvbox == true }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Process TVBox configs
+        run: node scripts/sync-tvbox.mjs
+      - name: Upload TVBox output
+        uses: actions/upload-artifact@v4
+        with:
+          name: tvbox-output
+          path: |
+            sources/
+            reports/tvbox-status.json
+          if-no-files-found: ignore
+
+  publish:
+    name: Commit refreshed resources
+    needs: [live, music, tvbox]
+    if: ${{ !cancelled() && (needs.live.result == 'success' || needs.music.result == 'success' || needs.tvbox.result == 'success') }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Download live output
+        if: ${{ needs.live.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: live-output
+          path: .
+      - name: Download music output
+        if: ${{ needs.music.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: music-output
+          path: .
+      - name: Download TVBox output
+        if: ${{ needs.tvbox.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: tvbox-output
+          path: .
+      - name: Validate merged repository
+        run: node scripts/validate.mjs
+      - name: Commit changed resources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live
+          if [ -d plugins/music ]; then git add plugins/music; fi
+          if [ -d sources ]; then git add sources; fi
+          git add index.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh resources"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

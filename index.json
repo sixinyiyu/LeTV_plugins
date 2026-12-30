@@ -1,0 +1,113 @@
+{
+  "tvPluginIndex": 2,
+  "name": "LeTV 插件仓库",
+  "name:en": "LeTV Plugins",
+  "description": "LeTV 能力插件集合",
+  "description:en": "LeTV capability plugins",
+  "plugins": [
+    {
+      "url": "plugins/music/bilibili.js",
+      "name": "B站音乐",
+      "name:en": "Bilibili Music",
+      "description": "搜索并播放 Bilibili 视频/音频，支持榜单、合集和 UP 主作品",
+      "description:en": "Search and play Bilibili video/audio, including top lists, collections and uploader works",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/maoerfm.js",
+      "name": "猫耳FM",
+      "name:en": "Maoer FM",
+      "description": "搜索并播放猫耳FM音频与广播剧",
+      "description:en": "Search and play Maoer FM audio and dramas",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/udio.js",
+      "name": "Udio",
+      "description": "搜索、播放 Udio AI 音乐及榜单",
+      "description:en": "Search and play Udio AI music and charts",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/navidrome.js",
+      "name": "Navidrome",
+      "description": "连接自建 Navidrome/Subsonic 音乐服务器（添加音乐源时填写地址、用户名、密码）",
+      "description:en": "Connect to a self-hosted Navidrome/Subsonic server (set URL, username and password when adding the music source)",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/lx-merged.js",
+      "name": "六源合一",
+      "name:en": "Six-source Music",
+      "description": "聚合 QQ/网易云/酷狗/酷我/咪咕/汽水搜索，播放地址由洛雪 LX 六源合一脚本解析；默认聚合六源，可在音乐源配置中单选平台",
+      "description:en": "Search across QQ, Netease, Kugou, Kuwo, Migu and Qishui; playback URLs are resolved by the LX merged script. Defaults to all sources; a single source can be chosen in settings.",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-qq.js",
+      "name": "QQ音乐",
+      "description": "QQ音乐，支持搜索、歌单、榜单与播放",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-kuwo.js",
+      "name": "酷我音乐",
+      "description": "酷我音乐，支持搜索、歌单、榜单与三档音质",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-kugou.js",
+      "name": "酷狗音乐",
+      "description": "酷狗音乐，支持搜索、歌单、榜单与播放",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-migu.js",
+      "name": "咪咕音乐",
+      "description": "咪咕音乐，支持搜索、歌单、榜单与播放",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-netease.js",
+      "name": "网易云音乐",
+      "description": "网易云音乐，支持搜索、歌单、榜单与第三方播放",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-qishui.js",
+      "name": "汽水音乐",
+      "description": "汽水音乐，支持匿名全库搜索、歌单、榜单与播放",
+      "provides": [
+        "music"
+      ]
+    },
+    {
+      "url": "plugins/music/mf-bilibili.js",
+      "name": "B站",
+      "description": "B站",
+      "provides": [
+        "music"
+      ]
+    }
+  ]
+}

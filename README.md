@@ -1,0 +1,85 @@
+# LeTV_plugins
+
+LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不做聚合 JSON。
+
+## 目录
+
+```text
+.
+├─ .github/workflows/
+│  ├─ ci.yml                  # 静态校验
+│  └─ sync.yml                # 定时巡检与筛选（支持 workflow_dispatch 选择任务）
+├─ config/
+│  ├─ live-sources.json       # 直播源上游列表
+│  ├─ live-sync.json          # 直播探测参数
+│  ├─ music-sources.json      # MusicFree 插件订阅列表
+│  └─ tvbox-sources.json      # TVBox 订阅列表（6 个上游）
+├─ scripts/
+│  ├─ validate.mjs            # 静态校验入口
+│  ├─ sync-live.mjs           # 直播源抓取、探测与筛选
+│  ├─ sync-music.mjs          # 拉取 MusicFree 订阅并转换为 LeTV 音乐插件
+│  ├─ sync-tvbox.mjs          # TVBox 配置抓取与规范化
+│  └─ lib/
+│     ├─ playlist.mjs         # M3U / IPTV txt 解析与序列化
+│     ├─ probe.mjs            # 直播线路探测
+│     ├─ musicfree.mjs        # MusicFree 插件元数据解析与 LeTV 适配转换
+│     └─ tvbox.mjs            # TVBox JSONC 解析与统计
+├─ index.json                 # LeTV 插件仓库入口（tvPluginIndex: 2）
+├─ plugins/
+│  └─ music/                  # 音乐源插件（含自动转换的 mf-*.js）
+├─ curated/
+│  └─ movie.json              # 电影优选资源集（letv.curated/v1）
+├─ sources/
+│  ├─ szyyds-x.json           # TVBox 配置
+│  ├─ ztha-gyck.json          # TVBox 多仓配置
+│  ├─ lightconer-merged.json  # TVBox 配置
+│  ├─ qist-jsm.json           # TVBox 配置
+│  ├─ anbola-clean.json       # TVBox 配置
+│  └─ hebijunge-video-recommended.json # TVBox 配置
+└─ live/
+   ├─ zbds-iptv4.m3u          # 直播源（M3U）
+   ├─ guovin-result.m3u       # 直播源（M3U）
+   ├─ suxuang-ipv4.m3u        # 直播源（M3U）
+   ├─ iyouhun-zb.txt          # 直播源（IPTV txt）
+   ├─ anbola-main.m3u         # 直播源（M3U）
+   └─ anbola-public.m3u       # 直播源（M3U）
+```
+
+## 订阅地址
+
+推送后可使用以下地址：
+
+- 插件仓库：
+  `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/index.json`
+- 电影优选资源集：
+  `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/curated/movie.json`
+- 直播源（在 LeTV 的直播源设置中选择「直播源（M3U / IPTV）」插件并填写地址）：
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/zbds-iptv4.m3u`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/guovin-result.m3u`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/suxuang-ipv4.m3u`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/iyouhun-zb.txt`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/anbola-main.m3u`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/anbola-public.m3u`
+- TVBox 配置（在 LeTV 的 TVBox 导入中填写地址）：
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/szyyds-x.json`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/ztha-gyck.json`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/lightconer-merged.json`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/qist-jsm.json`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/anbola-clean.json`
+  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/sources/hebijunge-video-recommended.json`
+
+## GitHub Actions
+
+- `CI`：push / pull_request / 手动触发时运行 `node scripts/validate.mjs`。
+- `Sync resources`：每天定时运行一次，也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox` 任务。
+  - `live`：抓取上游直播源，并发探测播放地址，失败线路不写入输出文件。
+  - `tvbox`：抓取 `config/tvbox-sources.json` 中的上游配置，规范化后写入 `sources/*.json`。
+  - `music`：抓取 `config/music-sources.json` 中的 MusicFree 订阅索引，下载并校验上游插件，转换为自包含的 LeTV 音乐插件写入 `plugins/music/mf-*.js`，同时更新 `index.json`；超过 500 KB 的源码会压缩内嵌以符合客户端的 512 KB 插件下载限制。
+  - 任一资源任务成功且产出文件有变化时，由 `publish` 任务提交对应资源；单个任务失败不会阻止其他成功任务发布。
+
+## 约定
+
+- `index.json` 只列出能力插件，其中 `url` 使用相对路径。
+- Le优选、TVBox 等数据文件不放入 `index.json`，各自通过对应入口订阅。
+- 每一类资源独立一个文件；直播源不做跨文件合并，LeTV 客户端会在同一文件内按 `group + 频道名` 合并多线路。
+- `plugins/music/mf-*.js` 是 `sync-music.mjs` 根据 MusicFree 订阅自动生成的插件，不应手工修改。
