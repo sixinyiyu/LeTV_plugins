@@ -76,6 +76,13 @@ function validateBody(buffer, contentType, isHls) {
   if (prefix.startsWith("<") || prefix.includes("<html") || prefix.includes("<!doctype")) {
     return fail("html_response");
   }
+  if (prefix.startsWith("#extm3u") || prefix.includes("#extinf")) return { status: "ok" };
+  const mediaType = /^(video|audio)\//.test(lowerType) || /mpegurl|octet-stream|mp2t|flv|dash\+xml/.test(lowerType);
+  const binaryHeader =
+    buffer[0] === 0x47 ||
+    buffer.subarray(0, 3).toString("ascii") === "FLV" ||
+    buffer.subarray(4, 8).toString("ascii") === "ftyp";
+  if (!mediaType && !binaryHeader) return fail("not_media");
   return { status: "ok" };
 }
 

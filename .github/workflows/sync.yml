@@ -4,6 +4,14 @@ on:
   schedule:
     # 每 4 小时运行一次（UTC 00/04/08/12/16/20，即北京时间 08/12/16/20/00/04）
     - cron: "0 */4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - config/live-sources.json
+      - config/live-sync.json
+      - scripts/sync-live.mjs
+      - scripts/lib/playlist.mjs
+      - scripts/lib/probe.mjs
   workflow_dispatch:
     inputs:
       live:
@@ -43,7 +51,7 @@ jobs:
   live:
     name: 同步直播源
     needs: validate
-    if: ${{ github.event_name == 'schedule' || inputs.live == true }}
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.live == true }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:

@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import net from "node:net";
 import path from "node:path";
-import { parsePlaylist, playlistEntries } from "./lib/playlist.mjs";
+import { isExcludedLiveEntry, isExcludedLiveGroup, parsePlaylist, playlistEntries } from "./lib/playlist.mjs";
 import { buildConfigAggregate, buildMusicAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
@@ -187,6 +188,31 @@ function validateCurated() {
   }
 }
 
+function isPrivateHost(hostname) {
+  let host = String(hostname).trim().toLowerCase();
+  if (host.startsWith("[") && host.endsWith("]")) host = host.slice(1, -1);
+  if (host === "localhost" || host.endsWith(".localhost") || host.endsWith(".local")) return true;
+  if (net.isIPv4(host)) {
+    const [a, b] = host.split(".").map(Number);
+    return (
+      a === 0 ||
+      a === 10 ||
+      a === 127 ||
+      (a === 169 && b === 254) ||
+      (a === 172 && b >= 16 && b <= 31) ||
+      (a === 192 && b === 168) ||
+      (a === 100 && b >= 64 && b <= 127) ||
+      a >= 224
+    );
+  }
+  if (net.isIPv6(host)) {
+    if (host === "::" || host === "::1") return true;
+    if (host.startsWith("::ffff:")) return isPrivateHost(host.slice(7));
+    return host.startsWith("fc") || host.startsWith("fd") || /^fe[89ab]/.test(host) || host.startsWith("ff");
+  }
+  return false;
+}
+
 function validateLive() {
   for (const file of walk(path.join(ROOT, "live"), null)) {
     if (!file.endsWith(".m3u") && !file.endsWith(".txt")) continue;
@@ -195,6 +221,25 @@ function validateLive() {
     const parsed = parsePlaylist(text);
     const entries = playlistEntries(parsed);
     if (entries.length === 0) error(`${rel}: no playable live entries`);
+    const excluded = entries.filter(isExcludedLiveEntry);
+    if (excluded.length > 0) {
+      error(`${rel}: contains ${excluded.length} excluded metadata/placeholder entr${excluded.length === 1 ? "y" : "ies"}`);
+    }
+    const excludedGroups = (parsed.groups ?? []).filter((group) => isExcludedLiveGroup(group.group));
+    if (excludedGroups.length > 0) {
+      error(`${rel}: contains excluded metadata group "${excludedGroups[0].group}"`);
+    }
+    for (const entry of entries) {
+      try {
+        const url = new URL(entry.url);
+        if (isPrivateHost(url.hostname)) {
+          error(`${rel}: private/local stream URL is not allowed: ${entry.name || entry.url}`);
+          break;
+        }
+      } catch {
+        error(`${rel}: invalid live URL: ${entry.url}`);
+      }
+    }
     summary.live += 1;
   }
 }

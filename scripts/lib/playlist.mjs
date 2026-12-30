@@ -34,6 +34,26 @@ function parseVlcOption(line, headers) {
   if (header) headers[header] = value;
 }
 
+function extinfMeta(line) {
+  const body = line.replace(/^#EXTINF:/i, "");
+  let comma = -1;
+  let quote = null;
+  for (let i = 0; i < body.length; i += 1) {
+    const ch = body[i];
+    if (quote) {
+      if (ch === quote) quote = null;
+    } else if (ch === '"' || ch === "'") {
+      quote = ch;
+    } else if (ch === ",") {
+      comma = i;
+      break;
+    }
+  }
+  const name = comma >= 0 ? body.slice(comma + 1).trim() : "";
+  const groupMatch = body.match(/group-title=(?:"([^"]*)"|'([^']*)')/i);
+  return { name, group: (groupMatch?.[1] ?? groupMatch?.[2] ?? "").trim() };
+}
+
 export function parseM3u(text) {
   const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/);
   const headerLines = [];
@@ -45,7 +65,8 @@ export function parseM3u(text) {
     if (!line) continue;
 
     if (/^#EXTINF:/i.test(line)) {
-      pending = { lines: [line], headers: {} };
+      const meta = extinfMeta(line);
+      pending = { lines: [line], headers: {}, name: meta.name, group: meta.group };
       continue;
     }
 
@@ -53,10 +74,17 @@ export function parseM3u(text) {
       if (line.startsWith("#")) {
         pending.lines.push(line);
         if (/^#EXTVLCOPT:/i.test(line)) parseVlcOption(line, pending.headers);
+        if (/^#EXTGRP:/i.test(line)) pending.group = line.replace(/^#EXTGRP:/i, "").trim();
         continue;
       }
       if (isLiveUrl(line)) {
-        entries.push({ url: line, lines: [...pending.lines, line], headers: { ...pending.headers } });
+        entries.push({
+          url: line,
+          lines: [...pending.lines, line],
+          headers: { ...pending.headers },
+          name: pending.name,
+          group: pending.group,
+        });
       }
       pending = null;
       continue;
@@ -73,7 +101,7 @@ export function parseM3u(text) {
 export function parseIptv(text) {
   const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/);
   const groups = [];
-  let current = { headerLine: null, entries: [] };
+  let current = { headerLine: null, group: null, entries: [] };
 
   for (const raw of lines) {
     const line = raw.trim();
@@ -81,7 +109,8 @@ export function parseIptv(text) {
 
     if (line.includes(",#genre#")) {
       if (current.headerLine !== null || current.entries.length > 0) groups.push(current);
-      current = { headerLine: line, entries: [] };
+      const group = line.slice(0, line.indexOf(",#genre#")).trim();
+      current = { headerLine: line, group: group || null, entries: [] };
       continue;
     }
 
@@ -90,7 +119,7 @@ export function parseIptv(text) {
     const name = line.slice(0, comma).trim();
     const url = line.slice(comma + 1).trim();
     if (!name || !isLiveUrl(url)) continue;
-    current.entries.push({ name, url, line, headers: {} });
+    current.entries.push({ name, url, line, headers: {}, group: current.group });
   }
 
   if (current.headerLine !== null || current.entries.length > 0) groups.push(current);
@@ -106,6 +135,24 @@ export function playlistEntries(parsed) {
   return parsed.groups.flatMap((group) => group.entries);
 }
 
+// Upstream playlists sometimes add a notice row ("更新时间" / timestamp / "关于本源" / "支持作者")
+// under a "更新时间" group instead of a real channel. Drop only that metadata row, not real channels
+// that happen to be grouped under the same upstream section.
+const UPDATE_GROUP_PATTERN = /更新时间/;
+const NOTICE_NAME_PATTERN = /更新时间|关于本源|支持作者/;
+const TIMESTAMP_NAME_PATTERN = /^(?:\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{8})\s+\d{1,2}:\d{2}(?::\d{2})?$/;
+
+export function isExcludedLiveEntry(entry) {
+  const group = String(entry?.group ?? "").trim();
+  const name = String(entry?.name ?? "").trim();
+  if (NOTICE_NAME_PATTERN.test(name)) return true;
+  return UPDATE_GROUP_PATTERN.test(group) && TIMESTAMP_NAME_PATTERN.test(name);
+}
+
+export function isExcludedLiveGroup(group) {
+  return UPDATE_GROUP_PATTERN.test(String(group ?? "").trim());
+}
+
 export function serializeM3u(parsed, keepEntry) {
   const out = [...parsed.headerLines];
   for (const entry of parsed.entries) {
@@ -119,7 +166,14 @@ export function serializeIptv(parsed, keepEntry) {
   for (const group of parsed.groups) {
     const kept = group.entries.filter((entry) => keepEntry(entry));
     if (kept.length === 0) continue;
-    if (group.headerLine) out.push(group.headerLine);
+    if (group.headerLine) {
+      if (!isExcludedLiveGroup(group.group)) {
+        out.push(group.headerLine);
+      } else if (out.length > 0) {
+        // Keep later entries from falling into the previous real group.
+        out.push("未分组,#genre#");
+      }
+    }
     for (const entry of kept) out.push(entry.line);
   }
   return `${out.join("\n")}\n`;

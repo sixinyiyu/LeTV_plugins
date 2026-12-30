@@ -13,12 +13,6 @@
       "upstream": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
     },
     {
-      "id": "suxuang-ipv4",
-      "name": "直播源（suxuang myIPTV）",
-      "file": "live/suxuang-ipv4.m3u",
-      "upstream": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u"
-    },
-    {
       "id": "iyouhun-zb",
       "name": "直播源（游魂网）",
       "file": "live/iyouhun-zb.txt",

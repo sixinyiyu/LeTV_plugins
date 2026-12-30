@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { mapLimit, probeUrl } from "./lib/probe.mjs";
-import { parsePlaylist, playlistEntries, serializePlaylist } from "./lib/playlist.mjs";
+import { isExcludedLiveEntry, parsePlaylist, playlistEntries, serializePlaylist } from "./lib/playlist.mjs";
 import { buildConfigAggregate, writeAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
@@ -37,12 +37,12 @@ function markdownSummary(report) {
   const lines = [
     "## LeTV 直播源巡检",
     "",
-    "| 源 | 状态 | 总线路 | 保留 | 排除 | 跳过探测 | 变化 |",
-    "| --- | --- | ---: | ---: | ---: | ---: | --- |",
+    "| 源 | 状态 | 总线路 | 过滤占位 | 保留 | 排除 | 跳过探测 | 变化 |",
+    "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |",
   ];
   for (const source of report.sources) {
     lines.push(
-      `| ${source.name || source.id} | ${source.status} | ${source.totalEntries ?? 0} | ${source.keptEntries ?? 0} | ${source.droppedEntries ?? 0} | ${source.skipped ?? 0} | ${source.changed ? "是" : "否"} |`,
+      `| ${source.name || source.id} | ${source.status} | ${source.totalEntries ?? 0} | ${source.excludedEntries ?? 0} | ${source.keptEntries ?? 0} | ${source.droppedEntries ?? 0} | ${source.skipped ?? 0} | ${source.changed ? "是" : "否"} |`,
     );
   }
   return `${lines.join("\n")}\n`;
@@ -75,6 +75,7 @@ async function main() {
       upstream: source.upstream,
       status: "unknown",
       totalEntries: 0,
+      excludedEntries: 0,
       keptEntries: 0,
       droppedEntries: 0,
       ok: 0,
@@ -88,8 +89,10 @@ async function main() {
       const raw = await fetchText(source.upstream);
       const parsed = parsePlaylist(raw);
       const entries = playlistEntries(parsed);
+      const candidates = entries.filter((entry) => !isExcludedLiveEntry(entry));
       result.totalEntries = entries.length;
-      if (entries.length === 0) {
+      result.excludedEntries = entries.length - candidates.length;
+      if (candidates.length === 0) {
         result.status = "empty_source";
         result.error = "upstream playlist has no playable entries";
         result.durationMs = Date.now() - started;
@@ -99,12 +102,12 @@ async function main() {
       }
 
       const unique = new Map();
-      for (const entry of entries) {
+      for (const entry of candidates) {
         const key = probeKey(entry);
         if (!unique.has(key)) unique.set(key, entry);
       }
 
-      console.log(`[${source.id}] probing ${unique.size} unique stream URLs (${entries.length} entries)`);
+      console.log(`[${source.id}] probing ${unique.size} unique stream URLs (${candidates.length} entries, ${result.excludedEntries} metadata filtered)`);
       const outcomes = new Map();
       await mapLimit([...unique.entries()], concurrency, async ([key, entry]) => {
         let probed = probeCache.get(key);
@@ -121,12 +124,12 @@ async function main() {
       });
 
       const keep = new Set();
-      for (const entry of entries) {
+      for (const entry of candidates) {
         const outcome = outcomes.get(probeKey(entry));
         if (outcome?.status === "ok") {
           result.ok += 1;
           keep.add(entry);
-        } else if (outcome?.status === "skipped") {
+        } else if (outcome?.status === "skipped" && outcome.reason !== "private_host") {
           result.skipped += 1;
           keep.add(entry);
         } else {
@@ -148,11 +151,11 @@ async function main() {
       }
 
       if (
-        entries.length >= 50 &&
-        result.keptEntries / entries.length < minRetentionRatio
+        candidates.length >= 50 &&
+        result.keptEntries / candidates.length < minRetentionRatio
       ) {
         result.status = "rejected_low_retention";
-        result.error = `kept ${result.keptEntries}/${entries.length}, below ${minRetentionRatio}`;
+        result.error = `kept ${result.keptEntries}/${candidates.length}, below ${minRetentionRatio}`;
         result.durationMs = Date.now() - started;
         report.sources.push(result);
         console.warn(`${source.id}: retention too low; keeping old file`);
@@ -188,12 +191,13 @@ async function main() {
   report.summary = report.sources.reduce(
     (acc, source) => {
       acc.totalEntries += source.totalEntries || 0;
+      acc.excludedEntries += source.excludedEntries || 0;
       acc.keptEntries += source.keptEntries || 0;
       acc.droppedEntries += source.droppedEntries || 0;
       acc.skipped += source.skipped || 0;
       return acc;
     },
-    { totalEntries: 0, keptEntries: 0, droppedEntries: 0, skipped: 0 },
+    { totalEntries: 0, excludedEntries: 0, keptEntries: 0, droppedEntries: 0, skipped: 0 },
   );
 
   mkdirSync(path.dirname(reportPath), { recursive: true });

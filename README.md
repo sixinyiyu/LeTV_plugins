@@ -43,7 +43,6 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 └─ live/
    ├─ zbds-iptv4.m3u          # 直播源（M3U）
    ├─ guovin-result.m3u       # 直播源（M3U）
-   ├─ suxuang-ipv4.m3u        # 直播源（M3U）
    ├─ iyouhun-zb.txt          # 直播源（IPTV txt）
    ├─ anbola-main.m3u         # 直播源（M3U）
    └─ anbola-public.m3u       # 直播源（M3U）
@@ -85,7 +84,6 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 - 直播源（在 LeTV 的直播源设置中选择「直播源（M3U / IPTV）」插件并填写地址）：
   - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/zbds-iptv4.m3u`
   - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/guovin-result.m3u`
-  - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/suxuang-ipv4.m3u`
   - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/iyouhun-zb.txt`
   - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/anbola-main.m3u`
   - `https://gh-proxy.com/https://raw.githubusercontent.com/sixinyiyu/LeTV_plugins/main/live/anbola-public.m3u`
@@ -99,9 +97,9 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 
 ## GitHub Actions
 
-- `CI`：push / pull_request / 手动触发时运行 `node scripts/validate.mjs`。
-- `资源定时同步`：每 4 小时定时运行一次，也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox` 任务。
-  - `live`：抓取上游直播源，并发探测播放地址，失败线路不写入输出文件，并更新 `live.json`。
+- `CI`：push / pull_request / 手动触发时运行 `node scripts/validate.mjs`，校验聚合摘要、占位条目和本地/私网地址等静态问题。
+- `资源定时同步`：每 4 小时定时运行一次；直播源相关配置或脚本变更推送到 `main` 时也会触发直播源探测与过滤；也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox` 任务。
+  - `live`：抓取上游直播源，过滤“更新时间”等非频道占位条目，并发探测播放地址，失败线路不写入输出文件，并更新 `live.json`。
   - `tvbox`：抓取 `config/tvbox-sources.json` 中的上游配置，规范化后写入 `sources/*.json`，并更新 `tvbox.json`。
   - `music`：抓取 `config/music-sources.json` 中的 MusicFree 订阅索引，下载并校验上游插件，转换为自包含的 LeTV 音乐插件写入 `plugins/music/mf-*.js`，同时更新 `index.json` 和 `music.json`；超过 500 KB 的源码会压缩内嵌以符合客户端的 512 KB 插件下载限制。
   - 任一资源任务成功且产出文件有变化时，由 `publish` 任务提交对应资源；单个任务失败不会阻止其他成功任务发布。
