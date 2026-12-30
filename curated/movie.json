@@ -273,7 +273,6 @@
                 "my-1466879",
                 "my-371406",
                 "db-36218994",
-                "my-1608400",
                 "my-371578",
                 "my-1845813"
               ]
@@ -382,23 +381,6 @@
       "icon": "smile",
       "subjects": [
         {
-          "id": "animation-shorts",
-          "title": "动画短片",
-          "type": "grid",
-          "columns": 4,
-          "widgets": [
-            {
-              "id": "w-animation-shorts",
-              "widgetType": "tv",
-              "itemIds": [
-                "my-1313620",
-                "my-314690",
-                "db-35259293"
-              ]
-            }
-          ]
-        },
-        {
           "id": "cctv-docs",
           "title": "央视纪录片",
           "type": "grid",
@@ -408,10 +390,7 @@
               "id": "w-cctv-docs",
               "widgetType": "tv",
               "itemIds": [
-                "my-1608400",
-                "manual-she-wo-qi-shui",
-                "db-35712784",
-                "manual-guancang-xianyanbao"
+                "db-35712784"
               ]
             }
           ]
@@ -1175,21 +1154,6 @@
       }
     },
     {
-      "id": "my-1608400",
-      "kind": "tv",
-      "title": "国家公园·小小世界",
-      "poster": "https://p0.pipi.cn/mediaplus/bigdata_crawler_media/e429589a3e75299fd193b6dc60de85f62d18c.jpg?imageMogr2/thumbnail/2500x2500%3E",
-      "genres": [
-        "纪录片"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "ids": {
-        "maoyan": "1608400"
-      }
-    },
-    {
       "id": "my-371578",
       "kind": "tv",
       "title": "故宫100",
@@ -1784,89 +1748,6 @@
       }
     },
     {
-      "id": "my-1313620",
-      "kind": "tv",
-      "title": "巧手鲁班",
-      "year": 2016,
-      "poster": "https://p0.pipi.cn/mmdb/d2dad5927a38d3d7c38ea3e773e8165ab3498.jpg?imageMogr2/thumbnail/2500x2500%3E",
-      "genres": [
-        "少儿"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "ids": {
-        "maoyan": "1313620"
-      }
-    },
-    {
-      "id": "my-314690",
-      "kind": "tv",
-      "title": "小皮大世界",
-      "year": 2004,
-      "rating": 7.9,
-      "poster": "https://p0.pipi.cn/mmdb/d2dad592b127e121f03ba3852806006079b60.jpg?imageMogr2/thumbnail/2500x2500%3E",
-      "genres": [
-        "动画",
-        "儿童",
-        "冒险"
-      ],
-      "countries": [
-        "美国"
-      ],
-      "aliases": [
-        "小皮大世界 第一季"
-      ],
-      "originalTitle": "Peep and the Big Wide World Season 1",
-      "ids": {
-        "maoyan": "314690"
-      }
-    },
-    {
-      "id": "db-35259293",
-      "kind": "tv",
-      "title": "奇奇和努娜",
-      "year": 2020,
-      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2629793784.jpg",
-      "genres": [
-        "动画",
-        "儿童"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "overview": "《奇奇和努娜》第一季共104集，动画片主要讲述了小猪奇奇和他的小伙伴们共同生活在一个小镇里，由此展开的一系列充满友谊、爱和温暖以及知识的故事。在日常生活中，他们会遇到形形色色的问题，每当麻烦无法解决的时候，博士和她的助手机器人小优就会出来用科学知识帮助小朋友们解答难题。博士有着很多神奇的发明，其中最神奇的便是超级想象力实验室，利用小朋友超凡的想象力，让他们见识到了很多生活中无法领略的奇妙景象。在健康成长、轻松愉快的氛围中，小朋友们学习生活常识，体验科学小实验，每一天看见一个更大的世界。",
-      "runtime": "6分钟（中国）",
-      "episodeCount": 104,
-      "directors": [
-        "雷芳昌"
-      ],
-      "aliases": [
-        "奇奇和努娜 第一季",
-        "奇奇努娜"
-      ],
-      "ids": {
-        "douban": "35259293"
-      }
-    },
-    {
-      "id": "manual-she-wo-qi-shui",
-      "kind": "tv",
-      "title": "“蛇”我其谁",
-      "year": 2025,
-      "genres": [
-        "纪录片",
-        "自然",
-        "历史"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "poster": "https://p3.img.cctvpic.com/fmspic/2025/01/29/d484ff6233c44276aba692a0048e5d2f-1.jpg",
-      "overview": "蛇，谜一样的物种，它自远古走来，经历罕见曲折的反复进化，最终成了今天的模样，以复杂多变的形象印刻在人类的古老神话传说和艺术创作中。游走在历史学、考古学、生物学的交界处，本片将展现蛇最不为人知的隐秘故事，带领观众一起重新认识这位既熟悉又不那么想熟悉的动物朋友。",
-      "episodeCount": 7
-    },
-    {
       "id": "db-35712784",
       "kind": "tv",
       "title": "微观历史秀",
@@ -1884,23 +1765,6 @@
       "ids": {
         "douban": "35712784"
       }
-    },
-    {
-      "id": "manual-guancang-xianyanbao",
-      "kind": "tv",
-      "title": "馆藏“显眼包”",
-      "year": 2025,
-      "genres": [
-        "纪录片",
-        "文化",
-        "历史"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "poster": "https://p4.img.cctvpic.com/fmspic/2025/06/28/325c30b31e0141dfaff24e76cdaa2ba3-1.jpg",
-      "overview": "该片每集前往一家博物馆，选取一件令人惊奇的馆藏文物，从文物的特点、作用、年代出发，用趣味性、年轻化的语言和生动活泼的视觉画面，讲述传统文化的故事，让观众在轻松的氛围中感受一个泱泱大国五千年文明中蕴含的民族情感内涵。",
-      "episodeCount": 10
     },
     {
       "id": "db-2123622",
