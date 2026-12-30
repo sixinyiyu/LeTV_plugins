@@ -35,6 +35,48 @@
       "name": "TVBox 源（hebijunge 影视推荐）",
       "file": "sources/hebijunge-video-recommended.json",
       "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/tvbox/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-yingcang-video-recommended",
+      "name": "TVBox 源（hebijunge yingcang 影视推荐）",
+      "file": "sources/hebijunge-yingcang-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-fongmi-video-recommended",
+      "name": "TVBox 源（hebijunge fongmi 影视推荐）",
+      "file": "sources/hebijunge-fongmi-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/fongmi/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-ok-video-recommended",
+      "name": "TVBox 源（hebijunge ok 影视推荐）",
+      "file": "sources/hebijunge-ok-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/ok/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-picktv-video-recommended",
+      "name": "TVBox 源（hebijunge picktv 影视推荐）",
+      "file": "sources/hebijunge-picktv-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/picktv/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-zyplayer-video-recommended",
+      "name": "TVBox 源（hebijunge zyplayer 影视推荐）",
+      "file": "sources/hebijunge-zyplayer-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/zyplayer/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-marcomovie-video-recommended",
+      "name": "TVBox 源（hebijunge marcomovie 影视推荐）",
+      "file": "sources/hebijunge-marcomovie-video-recommended.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/marcomovie/video-recommended.json"
+    },
+    {
+      "id": "hebijunge-catvod-global-c5",
+      "name": "TVBox 源（hebijunge catvod global c5）",
+      "file": "sources/hebijunge-catvod-global-c5.json",
+      "upstream": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/catvod/catvod-global-c5.json"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "desc": "聚合直播源：直播源（zbds iptv4） / 直播源（Guovin iptv-api） / 直播源（suxuang myIPTV） / 直播源（游魂网） / 直播源（anbola main） / 直播源（anbola public）",
+  "items": [
+    {
+      "name": "直播源（zbds iptv4）",
+      "url": "live/zbds-iptv4.m3u",
+      "digest": "sha256:3ef18c59b8deeccacc4370f113481b20b251b24142c401d92b0485be80293b97"
+    },
+    {
+      "name": "直播源（Guovin iptv-api）",
+      "url": "live/guovin-result.m3u",
+      "digest": "sha256:5951bb6e8c7a5f5b4a30996b991e7ee56ae41d94e503c9fac4e9ea8957a867e3"
+    },
+    {
+      "name": "直播源（suxuang myIPTV）",
+      "url": "live/suxuang-ipv4.m3u",
+      "digest": "sha256:61c83136fefa84b66d49bde426d11631ad181153171b659b737e0e9b57f9ae33"
+    },
+    {
+      "name": "直播源（游魂网）",
+      "url": "live/iyouhun-zb.txt",
+      "digest": "sha256:6bfd89ddfa02c17d09b426860c8aab6f7d901133c353f049e1f69560bd7ca445"
+    },
+    {
+      "name": "直播源（anbola main）",
+      "url": "live/anbola-main.m3u",
+      "digest": "sha256:90f9768dc7ee7c8a23a402cf709f17bf0aa1c4d19863a3206760e76cc854ef2f"
+    },
+    {
+      "name": "直播源（anbola public）",
+      "url": "live/anbola-public.m3u",
+      "digest": "sha256:98a794a1e73e9cd50c1eb5fbd27b4eb422e447b3800c70c1491c525f7c75abbe"
+    }
+  ]
+}

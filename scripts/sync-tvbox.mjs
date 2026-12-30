@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { extractTvBoxSummary, parseTvBoxJson } from "./lib/tvbox.mjs";
+import { buildConfigAggregate, writeAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
 const config = JSON.parse(readFileSync(path.join(ROOT, "config/tvbox-sources.json"), "utf8"));
@@ -64,6 +65,12 @@ async function main() {
       report.sources.push(result);
     }
   }
+
+  writeAggregate(
+    ROOT,
+    "tvbox.json",
+    buildConfigAggregate(ROOT, "config/tvbox-sources.json", "聚合 TVBox 配置"),
+  );
 
   report.files = existsSync(outputDir)
     ? readdirSync(outputDir).filter((name) => name.endsWith(".json")).sort()

@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { mapLimit, probeUrl } from "./lib/probe.mjs";
 import { parsePlaylist, playlistEntries, serializePlaylist } from "./lib/playlist.mjs";
+import { buildConfigAggregate, writeAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
 const sourcesPath = path.join(ROOT, "config/live-sources.json");
@@ -177,6 +178,12 @@ async function main() {
     result.durationMs = Date.now() - started;
     report.sources.push(result);
   }
+
+  writeAggregate(
+    ROOT,
+    "live.json",
+    buildConfigAggregate(ROOT, "config/live-sources.json", "聚合直播源"),
+  );
 
   report.summary = report.sources.reduce(
     (acc, source) => {

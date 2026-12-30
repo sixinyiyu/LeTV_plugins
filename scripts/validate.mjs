@@ -1,12 +1,14 @@
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { parsePlaylist, playlistEntries } from "./lib/playlist.mjs";
+import { buildConfigAggregate, buildMusicAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
 const CAPABILITIES = new Set(["catalog", "source", "resolver", "theme", "live", "music"]);
 const MAX_PLUGIN_BYTES = 512 * 1024;
 const errors = [];
-const summary = { plugins: 0, curated: 0, live: 0, configs: 0 };
+const summary = { plugins: 0, curated: 0, live: 0, aggregates: 0, configs: 0 };
 
 function error(message) {
   errors.push(message);
@@ -197,6 +199,35 @@ function validateLive() {
   }
 }
 
+function validateAggregates() {
+  const expected = new Map([
+    ["live.json", buildConfigAggregate(ROOT, "config/live-sources.json", "聚合直播源")],
+    ["music.json", buildMusicAggregate(ROOT)],
+    ["tvbox.json", buildConfigAggregate(ROOT, "config/tvbox-sources.json", "聚合 TVBox 配置")],
+  ]);
+  for (const [name, expectedValue] of expected) {
+    const file = path.join(ROOT, name);
+    const actual = readJson(file);
+    if (!actual) continue;
+    if (JSON.stringify(actual) !== JSON.stringify(expectedValue)) {
+      error(`${name}: aggregate is out of date; run node scripts/build-aggregates.mjs`);
+      continue;
+    }
+    const digestOk = actual.items.every((item) => {
+      if (typeof item?.digest !== "string" || !item.digest.startsWith("sha256:")) return false;
+      const target = path.join(ROOT, item.url);
+      if (!existsSync(target)) return false;
+      const digest = createHash("sha256").update(readFileSync(target)).digest("hex");
+      return item.digest === `sha256:${digest}`;
+    });
+    if (!digestOk) {
+      error(`${name}: item digest does not match file content`);
+      continue;
+    }
+    summary.aggregates += 1;
+  }
+}
+
 function validateConfigs() {
   const liveConfig = readJson(path.join(ROOT, "config/live-sources.json"));
   if (liveConfig) {
@@ -278,6 +309,7 @@ function validateConfigs() {
 validatePlugins();
 validateCurated();
 validateLive();
+validateAggregates();
 validateConfigs();
 
 if (errors.length > 0) {
@@ -286,6 +318,6 @@ if (errors.length > 0) {
   process.exitCode = 1;
 } else {
   console.log(
-    `Validation passed: ${summary.plugins} plugin(s), ${summary.curated} curated file(s), ${summary.live} live file(s), ${summary.configs} config(s).`,
+    `Validation passed: ${summary.plugins} plugin(s), ${summary.curated} curated file(s), ${summary.live} live file(s), ${summary.aggregates} aggregate(s), ${summary.configs} config(s).`,
   );
 }

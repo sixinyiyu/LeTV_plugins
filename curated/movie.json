@@ -1,147 +1,389 @@
 {
   "schema": "letv.curated/v1",
   "id": "letv-movie-picks",
-  "name": "LeTV 电影优选",
-  "version": 1,
+  "name": "LeTV 优选",
+  "version": 2,
   "language": "zh-CN",
-  "description": "精选高分电影资源集，播放线路由已启用的影视源自动匹配。",
-  "updatedAt": "2026-12-29",
+  "description": "LeTV 优选频道：覆盖纪录片、动漫、人文历史、经典动画与高分剧集。",
+  "updatedAt": "2026-12-30",
   "channels": [
     {
-      "id": "movie",
-      "title": "电影",
-      "icon": "film",
-      "subtitle": "高分电影与年度精选",
-      "description": "LeTV 电影优选资源集，包含编辑精选、高分经典与年度推荐。",
-      "backdrop": "https://image.tmdb.org/t/p/w780/xJHokMbljvjADYdit5fK5VQsXEG.jpg",
+      "id": "jitui-dabao",
+      "title": "鸡腿大宝",
+      "icon": "sparkles",
       "subjects": [
         {
-          "id": "featured",
-          "title": "本周编辑精选",
-          "subtitle": "大图推荐 · 编辑精选",
-          "type": "hero",
-          "widgets": [
-            {
-              "id": "w-featured",
-              "widgetType": "movie",
-              "itemIds": [
-                "shawshank",
-                "spirited-away",
-                "interstellar",
-                "inception",
-                "dark-knight"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "top-rated",
-          "title": "高分经典电影",
-          "subtitle": "四列海报 · 高分榜单",
+          "id": "quality-docs",
+          "title": "优质纪录片",
           "type": "grid",
           "columns": 4,
-          "ranked": true,
           "widgets": [
             {
-              "id": "w-top",
+              "id": "w-quality-docs",
+              "widgetType": "tv",
+              "itemIds": [
+                "my-1504794",
+                "my-1217779",
+                "my-1281659",
+                "db-35203215",
+                "my-1281901",
+                "my-1426952",
+                "my-1528142",
+                "my-1448872",
+                "my-369606",
+                "my-1169695",
+                "my-1210214"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "miyazaki-anime",
+          "title": "宫崎骏优质动漫",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-miyazaki-anime",
               "widgetType": "movie",
               "itemIds": [
-                "shawshank",
-                "spirited-away",
-                "interstellar",
-                "inception",
-                "dark-knight",
-                "fight-club",
-                "forrest-gump",
-                "matrix"
+                "my-5357",
+                "my-225980",
+                "my-1228",
+                "my-123",
+                "my-1212",
+                "my-1230",
+                "my-22210",
+                "my-12683",
+                "my-1205905",
+                "my-25348"
               ]
             }
           ]
         },
         {
-          "id": "annual",
-          "title": "2026 年度电影榜单",
-          "subtitle": "三列海报 · 编辑推荐",
+          "id": "human-history",
+          "title": "人文历史类：把课本变成画面",
           "type": "grid",
-          "columns": 3,
-          "ranked": true,
+          "columns": 4,
           "widgets": [
             {
-              "id": "w-annual",
+              "id": "w-human-history",
+              "widgetType": "tv",
+              "itemIds": [
+                "my-1325982",
+                "my-1229538",
+                "my-1212614",
+                "my-1466879",
+                "my-371406",
+                "db-36218994",
+                "my-1608400",
+                "my-371578",
+                "my-1845813"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shanghai-animation-classics",
+          "title": "上海美影厂’老经典‘",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-shanghai-animation-classics",
               "widgetType": "movie",
               "itemIds": [
-                "interstellar",
-                "inception",
-                "dark-knight",
-                "spirited-away",
-                "shawshank",
-                "titanic"
+                "my-14556",
+                "my-626",
+                "my-9",
+                "my-1448405",
+                "my-368331"
               ]
             }
           ]
         },
         {
-          "id": "browse",
-          "title": "按分类浏览",
-          "subtitle": "分类入口",
+          "id": "chinese-animation-10y",
+          "title": "近十年的国漫佳作",
           "type": "grid",
-          "columns": 2,
+          "columns": 4,
           "widgets": [
             {
-              "id": "w-tiles",
-              "widgetType": "tiles",
-              "tiles": [
-                {
-                  "title": "电影频道",
-                  "icon": "film",
-                  "page": "channel:movie"
-                },
-                {
-                  "title": "高分榜单",
-                  "icon": "sparkles",
-                  "list": "subject:movie:top-rated"
-                },
-                {
-                  "title": "年度榜单",
-                  "icon": "star",
-                  "list": "subject:movie:annual"
-                },
-                {
-                  "title": "全部电影",
-                  "icon": "list",
-                  "list": "subject:movie:featured"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "watchlist",
-          "title": "待看清单",
-          "subtitle": "单列海报列表",
-          "type": "list",
-          "widgets": [
-            {
-              "id": "w-watchlist",
+              "id": "w-chinese-animation-10y",
               "widgetType": "movie",
               "itemIds": [
-                "forrest-gump",
-                "matrix",
-                "titanic"
+                "my-246397",
+                "my-1211270",
+                "my-1294273",
+                "my-1475137"
               ]
             }
           ]
         },
         {
-          "id": "intro",
-          "title": "栏目说明",
+          "id": "paw-patrol",
+          "title": "汪汪队系列",
           "type": "grid",
-          "columns": 2,
+          "columns": 4,
           "widgets": [
             {
-              "id": "w-text",
-              "widgetType": "text",
-              "text": "LeTV 电影优选资源集，聚合高分与经典电影；播放线路由已启用的影视源自动匹配。"
+              "id": "w-paw-patrol",
+              "widgetType": "movie",
+              "itemIds": [
+                "my-1328669",
+                "my-1358968",
+                "my-1457792",
+                "my-1521734"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "picked-animation",
+          "title": "精选电影 · 动漫",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-picked-animation",
+              "widgetType": "movie",
+              "itemIds": [
+                "my-246286",
+                "my-1142033",
+                "my-590",
+                "db-2131459",
+                "my-60792",
+                "my-1515448"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "frozen",
+          "title": "精选电影 · 冰雪奇缘",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-frozen",
+              "widgetType": "movie",
+              "itemIds": [
+                "my-78410",
+                "my-247949",
+                "db-35627420",
+                "my-1203965",
+                "my-247737"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choupi-xiaobao",
+      "title": "臭屁小宝",
+      "icon": "smile",
+      "subjects": [
+        {
+          "id": "animation-shorts",
+          "title": "动画短片",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-animation-shorts",
+              "widgetType": "tv",
+              "itemIds": [
+                "my-1313620",
+                "my-314690",
+                "db-35259293",
+                "manual-xiaokonglong-bobi"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cctv-docs",
+          "title": "央视纪录片",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-cctv-docs",
+              "widgetType": "tv",
+              "itemIds": [
+                "my-1608400",
+                "manual-she-wo-qi-shui",
+                "db-35712784",
+                "manual-guancang-xianyanbao"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "classic-domestic-shorts",
+          "title": "经典国产短片",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-classic-domestic-shorts",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-2123622",
+                "db-1431718",
+                "db-3335371"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buli-xiaohua",
+      "title": "不良校花",
+      "icon": "heart",
+      "subjects": [
+        {
+          "id": "taiwan-idol-classic",
+          "title": "台偶鼻祖",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-taiwan-idol-classic",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-2085020"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baiwan-babi",
+      "title": "百万爸比",
+      "icon": "star",
+      "subjects": [
+        {
+          "id": "four-classics-cctv",
+          "title": "四大名著 · 央视版",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-four-classics-cctv",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-3904560",
+                "db-1864810",
+                "db-1830528",
+                "db-2156663"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jin-yong-wuxia",
+          "title": "经典武侠 · 金庸",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-jin-yong-wuxia",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-1863947",
+                "db-1863941",
+                "db-1863923"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hk-taiwan-dramas",
+          "title": "优质港台剧",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-hk-taiwan-dramas",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-2148680",
+                "db-1475579",
+                "db-2190927",
+                "db-1922656",
+                "db-3284284"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "high-score-jdramas",
+          "title": "高分日剧",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-high-score-jdramas",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-2150220",
+                "db-10491666",
+                "db-1438760",
+                "db-24697949",
+                "db-27140017"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dinner-jdramas",
+          "title": "下饭日剧",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-dinner-jdramas",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-7065168",
+                "db-3991933"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reply-series",
+          "title": "请回答系列",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-reply-series",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-26302614",
+                "db-24759014"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maopian-series",
+          "title": "毛骗系列",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-maopian-series",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-4888230"
+              ]
             }
           ]
         }
@@ -150,52 +392,229 @@
   ],
   "items": [
     {
-      "id": "shawshank",
-      "kind": "movie",
-      "title": "肖申克的救赎",
-      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
-      "year": 1994,
-      "rating": 9.7,
-      "overview": "银行家安迪因被冤枉入狱，在肖申克监狱中结识瑞德，并始终没有放弃对自由与希望的追求。",
+      "id": "my-1504794",
+      "kind": "tv",
+      "title": "闪闪的儿科医生",
+      "year": 2023,
+      "rating": 9.6,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2f06d0e150c8ecd8e5737dc1b7afa8c.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
-        "剧情",
-        "犯罪"
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1504794"
+      }
+    },
+    {
+      "id": "my-1217779",
+      "kind": "tv",
+      "title": "风味人间",
+      "year": 2018,
+      "rating": 9.0,
+      "poster": "https://p0.pipi.cn/basicdata/54ecded706d0e12ff7b535a04a9a37e088700.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "美食"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "ONCE UPON A BITE",
+      "ids": {
+        "maoyan": "1217779"
+      }
+    },
+    {
+      "id": "my-1281659",
+      "kind": "tv",
+      "title": "早餐中国",
+      "year": 2019,
+      "rating": 8.0,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fb120e17e1251ba716f8d67d9c1767.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "美食"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "早餐中国 第一季"
+      ],
+      "originalTitle": "Breakfast in China",
+      "ids": {
+        "maoyan": "1281659"
+      }
+    },
+    {
+      "id": "db-35203215",
+      "kind": "tv",
+      "title": "小小世界 第一季",
+      "year": 2020,
+      "rating": 9.6,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2619929897.jpg",
+      "genres": [
+        "纪录片"
       ],
       "countries": [
         "美国"
       ],
-      "badges": [
-        "经典",
-        "高分"
-      ],
-      "originalTitle": "The Shawshank Redemption",
-      "runtime": "142分钟",
-      "cast": [
-        {
-          "name": "蒂姆·罗宾斯",
-          "role": "安迪"
-        },
-        {
-          "name": "摩根·弗里曼",
-          "role": "瑞德"
-        }
+      "runtime": "30分钟",
+      "overview": "该纪录影集由保罗·路德担任解说，以令人叹为观止的摄影技术，带领观众深入大自然，探索各种小型生物坚韧的生命力，见证这些鲜为人知的小英雄背后的故事。",
+      "aliases": [
+        "小小世界"
       ],
       "ids": {
-        "douban": "1292052",
-        "tmdb": "278",
-        "imdb": "tt0111161"
+        "douban": "35203215"
       }
     },
     {
-      "id": "spirited-away",
+      "id": "my-1281901",
+      "kind": "tv",
+      "title": "我们的星球",
+      "year": 2019,
+      "rating": 9.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fb120e1c7ed16bd830e3e636eacd07.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "美国",
+        "英国"
+      ],
+      "aliases": [
+        "我们的星球 第一季"
+      ],
+      "originalTitle": "Our Planet Season 1",
+      "ids": {
+        "maoyan": "1281901"
+      }
+    },
+    {
+      "id": "my-1426952",
+      "kind": "tv",
+      "title": "何以中国",
+      "year": 2023,
+      "rating": 9.1,
+      "poster": "https://p0.pipi.cn/mmdb/fb73862f02f923b5357e12aa245ee90313aab.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "China Before China",
+      "ids": {
+        "maoyan": "1426952"
+      }
+    },
+    {
+      "id": "my-1528142",
+      "kind": "tv",
+      "title": "地球脉动",
+      "year": 2006,
+      "rating": 9.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecded7b53f2a39ddb12d84c48b79adf435f.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "英国"
+      ],
+      "aliases": [
+        "地球脉动：极境生存"
+      ],
+      "ids": {
+        "maoyan": "1528142"
+      }
+    },
+    {
+      "id": "my-1448872",
+      "kind": "tv",
+      "title": "千古风流人物",
+      "year": 2021,
+      "rating": 8.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fe7a0e13ba3cbae11e1938110aec16.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "千古风流人物 第一季"
+      ],
+      "ids": {
+        "maoyan": "1448872"
+      }
+    },
+    {
+      "id": "my-369606",
+      "kind": "tv",
+      "title": "冰冻星球",
+      "year": 2011,
+      "rating": 9.7,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad59206d51baf338ea3b779c2814956fbe.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "英国"
+      ],
+      "originalTitle": "Frozen Planet Season 1",
+      "ids": {
+        "maoyan": "369606"
+      }
+    },
+    {
+      "id": "my-1169695",
+      "kind": "tv",
+      "title": "航拍中国",
+      "year": 2017,
+      "rating": 9.1,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2f7e10e13ba3be126d6102d54ed51ed.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "航拍中国 第一季"
+      ],
+      "ids": {
+        "maoyan": "1169695"
+      }
+    },
+    {
+      "id": "my-1210214",
+      "kind": "tv",
+      "title": "影响世界的中国植物",
+      "year": 2019,
+      "rating": 8.5,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad5925379232ff7d236507e539d99e8804.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1210214"
+      }
+    },
+    {
+      "id": "my-5357",
       "kind": "movie",
-      "title": "千与千寻",
-      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/Ab8mkHmkYADjU7wQiOkia9BzGvS.jpg",
-      "year": 2001,
-      "rating": 9.4,
-      "overview": "少女千寻误入神灵世界，为了拯救变成猪的父母，她在汤屋工作并逐渐学会勇敢与成长。",
+      "title": "幽灵公主",
+      "year": 1997,
+      "rating": 8.9,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e429584e14d0513f67bd6d05ed535efe7c387.jpeg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
         "动画",
         "奇幻",
@@ -204,303 +623,2340 @@
       "countries": [
         "日本"
       ],
-      "badges": [
-        "经典",
+      "originalTitle": "Princess Mononoke",
+      "ids": {
+        "maoyan": "5357"
+      }
+    },
+    {
+      "id": "my-225980",
+      "kind": "movie",
+      "title": "哈尔的移动城堡",
+      "year": 2004,
+      "rating": 9.1,
+      "poster": "https://p0.pipi.cn/mmdb/54ecdedd71f923281e8ea3eea2043fd284b8c.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "爱情",
+        "奇幻",
         "动画"
       ],
-      "originalTitle": "千と千尋の神隠し",
-      "runtime": "125分钟",
-      "cast": [
-        {
-          "name": "柊瑠美",
-          "role": "千寻"
-        },
-        {
-          "name": "入野自由",
-          "role": "白龙"
-        }
-      ],
-      "ids": {
-        "douban": "1291561",
-        "tmdb": "129",
-        "imdb": "tt0245429"
-      }
-    },
-    {
-      "id": "interstellar",
-      "kind": "movie",
-      "title": "星际穿越",
-      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/xJHokMbljvjADYdit5fK5VQsXEG.jpg",
-      "year": 2014,
-      "rating": 9.4,
-      "overview": "地球环境恶化，前宇航员库珀穿越虫洞寻找人类新的家园，在浩瀚宇宙中与时间赛跑。",
-      "genres": [
-        "科幻",
-        "冒险",
-        "剧情"
-      ],
       "countries": [
-        "美国",
-        "英国"
+        "日本"
       ],
-      "badges": [
-        "高分",
-        "科幻"
-      ],
-      "originalTitle": "Interstellar",
-      "runtime": "169分钟",
-      "cast": [
-        {
-          "name": "马修·麦康纳",
-          "role": "库珀"
-        },
-        {
-          "name": "安妮·海瑟薇",
-          "role": "布兰德"
-        }
-      ],
+      "originalTitle": "Howl's Moving Castle",
       "ids": {
-        "douban": "1889243",
-        "tmdb": "157336",
-        "imdb": "tt0816692"
+        "maoyan": "225980"
       }
     },
     {
-      "id": "inception",
+      "id": "my-1228",
       "kind": "movie",
-      "title": "盗梦空间",
-      "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
-      "year": 2010,
-      "rating": 9.4,
-      "overview": "造梦师柯布带领团队潜入他人的梦境，试图完成一次在目标潜意识中植入想法的任务。",
-      "genres": [
-        "科幻",
-        "悬疑",
-        "动作"
-      ],
-      "countries": [
-        "美国",
-        "英国"
-      ],
-      "badges": [
-        "高分",
-        "烧脑"
-      ],
-      "originalTitle": "Inception",
-      "runtime": "148分钟",
-      "cast": [
-        {
-          "name": "莱昂纳多·迪卡普里奥",
-          "role": "柯布"
-        },
-        {
-          "name": "约瑟夫·高登-莱维特",
-          "role": "亚瑟"
-        }
-      ],
-      "ids": {
-        "douban": "3541415",
-        "tmdb": "27205",
-        "imdb": "tt1375666"
-      }
-    },
-    {
-      "id": "dark-knight",
-      "kind": "movie",
-      "title": "蝙蝠侠：黑暗骑士",
-      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      "year": 2008,
+      "title": "天空之城",
+      "year": 1986,
       "rating": 9.2,
-      "overview": "哥谭市陷入混乱，蝙蝠侠与检察官哈维·丹特、警长戈登联手对抗疯狂的小丑。",
+      "poster": "https://p0.pipi.cn/mmdb/fb738671be10fab860281ec0afaeb3403530a.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
-        "动作",
-        "犯罪",
-        "剧情"
+        "动画",
+        "冒险",
+        "家庭"
       ],
       "countries": [
-        "美国",
-        "英国"
-      ],
-      "badges": [
-        "经典",
-        "高分"
-      ],
-      "originalTitle": "The Dark Knight",
-      "runtime": "152分钟",
-      "cast": [
-        {
-          "name": "克里斯蒂安·贝尔",
-          "role": "布鲁斯·韦恩"
-        },
-        {
-          "name": "希斯·莱杰",
-          "role": "小丑"
-        }
+        "日本"
       ],
       "ids": {
-        "douban": "1851857",
-        "tmdb": "155",
-        "imdb": "tt0468569"
+        "maoyan": "1228"
       }
     },
     {
-      "id": "fight-club",
+      "id": "my-123",
       "kind": "movie",
-      "title": "搏击俱乐部",
-      "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
-      "year": 1999,
+      "title": "龙猫",
+      "year": 1988,
+      "rating": 9.2,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592c7e7e17a3557e2d019edaa30f2b78.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "冒险",
+        "奇幻"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "originalTitle": "となりのトトロ",
+      "ids": {
+        "maoyan": "123"
+      }
+    },
+    {
+      "id": "my-1212",
+      "kind": "movie",
+      "title": "千与千寻",
+      "year": 2001,
+      "rating": 9.4,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592c7e7e1d236ddd2bcc439d544928aa.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "冒险",
+        "奇幻"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "ids": {
+        "maoyan": "1212"
+      }
+    },
+    {
+      "id": "my-1230",
+      "kind": "movie",
+      "title": "风之谷",
+      "year": 1984,
+      "rating": 8.9,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592c7e7e1ecd850c8d3c5542c2981df1.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "ids": {
+        "maoyan": "1230"
+      }
+    },
+    {
+      "id": "my-22210",
+      "kind": "movie",
+      "title": "红辣椒",
+      "year": 2006,
       "rating": 9.0,
-      "overview": "一名失眠的白领与神秘的肥皂商人相遇，两人共同创立了地下搏击俱乐部。",
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa3345c4eae325b2872a9fa3db11ef974aae.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "originalTitle": "Paprika",
+      "ids": {
+        "maoyan": "22210"
+      }
+    },
+    {
+      "id": "my-12683",
+      "kind": "movie",
+      "title": "魔女宅急便",
+      "year": 1989,
+      "rating": 8.8,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958fc7f06e380144948ddee583d4c47da7.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "ids": {
+        "maoyan": "12683"
+      }
+    },
+    {
+      "id": "my-1205905",
+      "kind": "movie",
+      "title": "未来的未来",
+      "year": 2018,
+      "rating": 6.6,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad59253751bd23cd23cb6a371f12ef9c25.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "奇幻",
+        "家庭"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "ids": {
+        "maoyan": "1205905"
+      }
+    },
+    {
+      "id": "my-25348",
+      "kind": "movie",
+      "title": "崖上的波妞",
+      "year": 2008,
+      "rating": 8.6,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fc690e157e27e1284c8eaee258cdb0.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "ids": {
+        "maoyan": "25348"
+      }
+    },
+    {
+      "id": "my-1325982",
+      "kind": "tv",
+      "title": "跟着书本去旅行",
+      "year": 2019,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fc7e0e1ecd8b860de7bbcec92fa6db.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1325982"
+      }
+    },
+    {
+      "id": "my-1229538",
+      "kind": "tv",
+      "title": "跟着唐诗去旅行",
+      "year": 2019,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad5925370fa339ebe124376261d7d7dd2e.png?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1229538"
+      }
+    },
+    {
+      "id": "my-1212614",
+      "kind": "tv",
+      "title": "如果国宝会说话",
+      "year": 2018,
+      "rating": 8.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2f7e10e1cbae06d68e4bf9740a9947f.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "如果国宝会说话 第一季"
+      ],
+      "ids": {
+        "maoyan": "1212614"
+      }
+    },
+    {
+      "id": "my-1466879",
+      "kind": "tv",
+      "title": "“字”从遇见你",
+      "poster": "https://p0.pipi.cn/mmdb/25bfd692be1c7e300b07ac80f717d1f5fbce2.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1466879"
+      }
+    },
+    {
+      "id": "my-371406",
+      "kind": "tv",
+      "title": "河西走廊",
+      "year": 2015,
+      "rating": 8.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fc690e10faf07ac517d6be549c2928.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "371406"
+      }
+    },
+    {
+      "id": "db-36218994",
+      "kind": "tv",
+      "title": "奇妙中国",
+      "year": 2023,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2886701535.jpg",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "由央视频出品，开年特别策划推出的系列纪实短视频节目《奇妙中国》，于1月11日-1月20日每晚19:55档在CCTV-9播出，并在央视频、央视网全网首播。节目由总台记者王冰冰为超级工程倾情代言，以讲述者的视角，带观众踏上这场“科学精神的奇妙之旅”。",
+      "runtime": "5",
+      "episodeCount": 10,
+      "ids": {
+        "douban": "36218994"
+      }
+    },
+    {
+      "id": "my-1608400",
+      "kind": "tv",
+      "title": "国家公园·小小世界",
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_crawler_media/e429589a3e75299fd193b6dc60de85f62d18c.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1608400"
+      }
+    },
+    {
+      "id": "my-371578",
+      "kind": "tv",
+      "title": "故宫100",
+      "year": 2012,
+      "rating": 8.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2fe7a8d302ff8077ede19c9151c959e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "故宫100——看见看不见的紫禁城"
+      ],
+      "ids": {
+        "maoyan": "371578"
+      }
+    },
+    {
+      "id": "my-1845813",
+      "kind": "tv",
+      "title": "门捷列夫很忙（第二季）",
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_crawler_media/e429586e4ea77ebf887f07782fcd81e2c58f7.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "aliases": [
+        "门捷列夫很忙 第二季"
+      ],
+      "ids": {
+        "maoyan": "1845813"
+      }
+    },
+    {
+      "id": "my-14556",
+      "kind": "movie",
+      "title": "大闹天宫",
+      "year": 1961,
+      "rating": 9.4,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa334144eaea4392a78b19725ff795eb0383.png?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "The Monkey King",
+      "ids": {
+        "maoyan": "14556"
+      }
+    },
+    {
+      "id": "my-626",
+      "kind": "movie",
+      "title": "哪吒闹海",
+      "year": 1979,
+      "rating": 9.2,
+      "poster": "https://p0.pipi.cn/mmdb/54ecdedd338c7eddd29235c7adc342e3e839e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "冒险",
+        "动画",
+        "奇幻"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Nezha nao hai",
+      "ids": {
+        "maoyan": "626"
+      }
+    },
+    {
+      "id": "my-9",
+      "kind": "movie",
+      "title": "宝莲灯",
+      "year": 1999,
+      "rating": 6.9,
+      "poster": "https://p0.pipi.cn/mmdb/54ecdedd5bf7e19235338f35648fe64142012.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Lotus Lantern Bao Lian Deng",
+      "ids": {
+        "maoyan": "9"
+      }
+    },
+    {
+      "id": "my-1448405",
+      "kind": "movie",
+      "title": "天书奇谭",
+      "year": 1983,
+      "rating": 9.2,
+      "poster": "https://p0.pipi.cn/mmdb/54ecdedd338c7e9235cf3e608f5bccb8bd63e.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1448405"
+      }
+    },
+    {
+      "id": "my-368331",
+      "kind": "movie",
+      "title": "葫芦兄弟",
+      "year": 1986,
+      "rating": 8.5,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad59206d51bd2367df5647b988cc45ad8a.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "家庭"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "368331"
+      }
+    },
+    {
+      "id": "my-246397",
+      "kind": "movie",
+      "title": "西游记之大圣归来",
+      "year": 2015,
+      "rating": 9.3,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/e42958bf14d5c28014b786dbf85222aaa188c.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Monkey King: Hero is Back",
+      "ids": {
+        "maoyan": "246397"
+      }
+    },
+    {
+      "id": "my-1211270",
+      "kind": "movie",
+      "title": "哪吒之魔童降世",
+      "year": 2019,
+      "rating": 9.6,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa33452c8b8d3c8be8dd4d912221f3e004d0.jpeg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Ne Zha",
+      "ids": {
+        "maoyan": "1211270"
+      }
+    },
+    {
+      "id": "my-1294273",
+      "kind": "movie",
+      "title": "哪吒之魔童闹海",
+      "year": 2025,
+      "rating": 9.8,
+      "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa334520515c28b0793b67ea7fad03b546ff.jpg?imageMogr2/quality/80",
+      "genres": [
+        "喜剧",
+        "剧情",
+        "动画"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "NE ZHA 2",
+      "ids": {
+        "maoyan": "1294273"
+      }
+    },
+    {
+      "id": "my-1475137",
+      "kind": "movie",
+      "title": "长安三万里",
+      "year": 2023,
+      "rating": 9.4,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa3345c4ea4a13cbca2196dc30ad09e734b3.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Chang An",
+      "ids": {
+        "maoyan": "1475137"
+      }
+    },
+    {
+      "id": "my-1328669",
+      "kind": "movie",
+      "title": "汪汪队立大功大电影",
+      "year": 2022,
+      "rating": 9.2,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad52f8ea92321f0d7c329d4374273b86c5.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "喜剧",
+        "冒险"
+      ],
+      "countries": [
+        "美国",
+        "加拿大"
+      ],
+      "originalTitle": "Paw Patrol: The Movie",
+      "ids": {
+        "maoyan": "1328669"
+      }
+    },
+    {
+      "id": "my-1358968",
+      "kind": "movie",
+      "title": "汪汪队立大功之超能救援",
+      "year": 2020,
+      "rating": 8.4,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad5927a302f02ffe19bf906b60d5437158.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "儿童",
+        "冒险"
+      ],
+      "countries": [
+        "美国",
+        "加拿大"
+      ],
+      "originalTitle": "PAW Patrol: Mighty Pups",
+      "ids": {
+        "maoyan": "1358968"
+      }
+    },
+    {
+      "id": "my-1457792",
+      "kind": "movie",
+      "title": "汪汪队立大功大电影2：超能大冒险",
+      "year": 2023,
+      "rating": 9.2,
+      "poster": "https://p0.pipi.cn/mmdb/fb73869206d923cf3e2c957044a84bca8e289.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画"
+      ],
+      "countries": [
+        "美国",
+        "加拿大"
+      ],
+      "originalTitle": "PAW Patrol: The Mighty Movie",
+      "ids": {
+        "maoyan": "1457792"
+      }
+    },
+    {
+      "id": "my-1521734",
+      "kind": "movie",
+      "title": "汪汪队立大功大电影3：勇闯恐龙岛",
+      "year": 2026,
+      "rating": 9.3,
+      "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/e42958bf25c5c277e13f673a74ca10aab61aa.jpg?imageMogr2/quality/80",
+      "genres": [
+        "动画",
+        "喜剧",
+        "冒险"
+      ],
+      "countries": [
+        "美国",
+        "加拿大"
+      ],
+      "originalTitle": "PAW PATROL: THE DINO MOVIE",
+      "ids": {
+        "maoyan": "1521734"
+      }
+    },
+    {
+      "id": "my-246286",
+      "kind": "movie",
+      "title": "疯狂动物城",
+      "year": 2016,
+      "rating": 9.3,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa334b74946e3e327bd6d63bb319619f5a24.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "动作",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "ZOOTOPIA",
+      "ids": {
+        "maoyan": "246286"
+      }
+    },
+    {
+      "id": "my-1142033",
+      "kind": "movie",
+      "title": "疯狂动物城2",
+      "year": 2025,
+      "rating": 9.7,
+      "poster": "https://p0.pipi.cn/mediaplus/friday_image_fe/0fa3349ad8af870511c8bea48e65b7c9e0d33.jpg?imageMogr2/quality/80",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "ZOOTOPIA 2",
+      "ids": {
+        "maoyan": "1142033"
+      }
+    },
+    {
+      "id": "my-590",
+      "kind": "movie",
+      "title": "冰川时代",
+      "year": 2002,
+      "rating": 8.7,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2f06d8d3923517895958171a53c9dc3.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "Ice Age",
+      "ids": {
+        "maoyan": "590"
+      }
+    },
+    {
+      "id": "db-2131459",
+      "kind": "movie",
+      "title": "机器人总动员",
+      "year": 2008,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934742160.jpg",
+      "genres": [
+        "科幻",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "runtime": "98分钟",
+      "overview": "公元2805年，人类文明高度发展，却因污染和生活垃圾大量增加使得地球不再适于人类居住。地球人被迫乘坐飞船离开故乡，进行一次漫长无边的宇宙之旅。临行前他们委托Bu...",
+      "aliases": [
+        "机器人瓦力",
+        "WALL·E",
+        "WALL-E"
+      ],
+      "ids": {
+        "douban": "2131459"
+      }
+    },
+    {
+      "id": "my-60792",
+      "kind": "movie",
+      "title": "你看起来好像很好吃",
+      "year": 2010,
+      "rating": 8.9,
+      "poster": "https://p0.pipi.cn/basicdata/54ecded78078d357e2537cf5c3e98bff077a3.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
         "剧情",
-        "悬疑",
-        "惊悚"
+        "动画",
+        "家庭"
       ],
       "countries": [
-        "美国",
-        "德国"
+        "日本"
       ],
-      "badges": [
-        "经典",
-        "高分"
-      ],
-      "originalTitle": "Fight Club",
-      "runtime": "139分钟",
-      "cast": [
-        {
-          "name": "爱德华·诺顿",
-          "role": "叙述者"
-        },
-        {
-          "name": "布拉德·皮特",
-          "role": "泰勒"
-        }
-      ],
+      "originalTitle": "おまえうまそうだな",
       "ids": {
-        "douban": "1292000",
-        "tmdb": "550",
-        "imdb": "tt0137523"
+        "maoyan": "60792"
       }
     },
     {
-      "id": "forrest-gump",
+      "id": "my-1515448",
       "kind": "movie",
-      "title": "阿甘正传",
-      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
-      "year": 1994,
+      "title": "浪浪山小妖怪",
+      "year": 2025,
       "rating": 9.5,
-      "overview": "智商不高的阿甘凭借善良、坚持和一点点运气，经历了美国几十年的重要历史时刻。",
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa334144eaea4b24e374cc60335804dad1f9.png?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "喜剧",
+        "冒险"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "originalTitle": "Nobody",
+      "ids": {
+        "maoyan": "1515448"
+      }
+    },
+    {
+      "id": "my-78410",
+      "kind": "movie",
+      "title": "冰雪奇缘",
+      "year": 2014,
+      "rating": 8.5,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592b125bf21f09ab4a8304b987fbdba3.webp?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "Frozen",
+      "ids": {
+        "maoyan": "78410"
+      }
+    },
+    {
+      "id": "my-247949",
+      "kind": "movie",
+      "title": "冰雪奇缘2",
+      "year": 2019,
+      "rating": 8.9,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592b12f2ab5357a35c0be314c8c5bff6.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "Frozen II",
+      "ids": {
+        "maoyan": "247949"
+      }
+    },
+    {
+      "id": "db-35627420",
+      "kind": "movie",
+      "title": "雪宝说故事",
+      "year": 2021,
+      "rating": 7.8,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2719735323.jpg",
+      "genres": [
+        "喜剧",
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "overview": "短片集中，雪宝将要模仿五部迪士尼经典动漫作品，上演歌舞秀，其中包括：《狮子王》、《小美人鱼》、《阿拉丁》、《魔发奇缘》、《海洋奇缘》。",
+      "runtime": "2分钟",
+      "episodeCount": 6,
+      "directors": [
+        "海鲁姆·奥斯蒙德"
+      ],
+      "cast": [
+        {
+          "name": "乔什·加德"
+        },
+        {
+          "name": "弗兰克·维尔克"
+        }
+      ],
+      "originalTitle": "Olaf Presents",
+      "aliases": [
+        "雪宝大舞台",
+        "小白呈献(港)",
+        "雪宝说故事(台)",
+        "Olaf Présente"
+      ],
+      "ids": {
+        "douban": "35627420"
+      }
+    },
+    {
+      "id": "my-1203965",
+      "kind": "movie",
+      "title": "雪宝的冰雪大冒险",
+      "year": 2017,
+      "rating": 6.4,
+      "poster": "https://p0.pipi.cn/mediaplus/bigdata_crawler_media/e429589ad8a3d6c73580148db6979919aa0a2.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "短片",
+        "歌舞"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "Olaf's Frozen Adventure",
+      "ids": {
+        "maoyan": "1203965"
+      }
+    },
+    {
+      "id": "my-247737",
+      "kind": "movie",
+      "title": "冰雪奇缘：生日惊喜",
+      "year": 2015,
+      "rating": 8.9,
+      "poster": "https://p0.pipi.cn/basicdata/54ecde2f06d8d3e5bc31398e47e634de34f43.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "喜剧",
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "originalTitle": "Frozen Fever",
+      "ids": {
+        "maoyan": "247737"
+      }
+    },
+    {
+      "id": "my-1313620",
+      "kind": "tv",
+      "title": "巧手鲁班",
+      "year": 2016,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad5927a38d3d7c38ea3e773e8165ab3498.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "少儿"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "ids": {
+        "maoyan": "1313620"
+      }
+    },
+    {
+      "id": "my-314690",
+      "kind": "tv",
+      "title": "小皮大世界",
+      "year": 2004,
+      "rating": 7.9,
+      "poster": "https://p0.pipi.cn/mmdb/d2dad592b127e121f03ba3852806006079b60.jpg?imageMogr2/thumbnail/2500x2500%3E",
+      "genres": [
+        "动画",
+        "儿童",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "aliases": [
+        "小皮大世界 第一季"
+      ],
+      "originalTitle": "Peep and the Big Wide World Season 1",
+      "ids": {
+        "maoyan": "314690"
+      }
+    },
+    {
+      "id": "db-35259293",
+      "kind": "tv",
+      "title": "奇奇和努娜",
+      "year": 2020,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2629793784.jpg",
+      "genres": [
+        "动画",
+        "儿童"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "《奇奇和努娜》第一季共104集，动画片主要讲述了小猪奇奇和他的小伙伴们共同生活在一个小镇里，由此展开的一系列充满友谊、爱和温暖以及知识的故事。在日常生活中，他们会遇到形形色色的问题，每当麻烦无法解决的时候，博士和她的助手机器人小优就会出来用科学知识帮助小朋友们解答难题。博士有着很多神奇的发明，其中最神奇的便是超级想象力实验室，利用小朋友超凡的想象力，让他们见识到了很多生活中无法领略的奇妙景象。在健康成长、轻松愉快的氛围中，小朋友们学习生活常识，体验科学小实验，每一天看见一个更大的世界。",
+      "runtime": "6分钟（中国）",
+      "episodeCount": 104,
+      "directors": [
+        "雷芳昌"
+      ],
+      "aliases": [
+        "奇奇和努娜 第一季",
+        "奇奇努娜"
+      ],
+      "ids": {
+        "douban": "35259293"
+      }
+    },
+    {
+      "id": "manual-xiaokonglong-bobi",
+      "kind": "tv",
+      "title": "小恐龙波比",
+      "year": 2020,
+      "genres": [
+        "动画",
+        "儿童",
+        "益智"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "poster": "https://bdcdn.littlebobby.com.cn/Public/images/bobi.jpg",
+      "backdrop": "https://bdcdn.littlebobby.com.cn/32c9e9614c465c7bd611384ee744dfcf.png",
+      "overview": "《小恐龙波比》是一部针对3-9岁儿童生活、学习、成长的系列动画片。主人公波比是一只总是背着小书包、戴着护目镜的小恐龙，他和朋友们在天晴小镇彩虹幼儿园里一起游戏、探索，遇到困难时总能一起商量解决。",
+      "episodeCount": 78
+    },
+    {
+      "id": "manual-she-wo-qi-shui",
+      "kind": "tv",
+      "title": "“蛇”我其谁",
+      "year": 2025,
+      "genres": [
+        "纪录片",
+        "自然",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "poster": "https://p3.img.cctvpic.com/fmspic/2025/01/29/d484ff6233c44276aba692a0048e5d2f-1.jpg",
+      "overview": "蛇，谜一样的物种，它自远古走来，经历罕见曲折的反复进化，最终成了今天的模样，以复杂多变的形象印刻在人类的古老神话传说和艺术创作中。游走在历史学、考古学、生物学的交界处，本片将展现蛇最不为人知的隐秘故事，带领观众一起重新认识这位既熟悉又不那么想熟悉的动物朋友。",
+      "episodeCount": 7
+    },
+    {
+      "id": "db-35712784",
+      "kind": "tv",
+      "title": "微观历史秀",
+      "year": 2021,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2872738537.jpg",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "本系列节目用历史小剧场和定格动画的表现形式，再现并解读中国古代人的妆容方式、装束习惯、饮食习惯和出行方式，展示了多姿多彩的古代娱乐生活。片中讲述了人们养猫的历史，介绍了古代文青的雅好，及古代冰鉴、文艺时钟、榫卯结构建筑、数十款全自动机器等科技的发明和应用，充分反映了古代中国人民的智慧，体现中华民族不同朝代的生活方式和精神面貌。",
+      "runtime": "5分钟",
+      "episodeCount": 5,
+      "ids": {
+        "douban": "35712784"
+      }
+    },
+    {
+      "id": "manual-guancang-xianyanbao",
+      "kind": "tv",
+      "title": "馆藏“显眼包”",
+      "year": 2025,
+      "genres": [
+        "纪录片",
+        "文化",
+        "历史"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "poster": "https://p4.img.cctvpic.com/fmspic/2025/06/28/325c30b31e0141dfaff24e76cdaa2ba3-1.jpg",
+      "overview": "该片每集前往一家博物馆，选取一件令人惊奇的馆藏文物，从文物的特点、作用、年代出发，用趣味性、年轻化的语言和生动活泼的视觉画面，讲述传统文化的故事，让观众在轻松的氛围中感受一个泱泱大国五千年文明中蕴含的民族情感内涵。",
+      "episodeCount": 10
+    },
+    {
+      "id": "db-2123622",
+      "kind": "movie",
+      "title": "小猫钓鱼",
+      "year": 1952,
+      "rating": 7.7,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2688321261.jpg",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "小猫妙妙和咪咪是一对性情相反的姐弟，一个勤劳听话，一个贪玩懒散。太阳出来了，妈妈要它们起床，妙妙一骨碌爬了起来，咪咪却要赖会床；洗脸的时候，咪咪更是玩起了吹肥皂泡的游戏。\n三母子来到河边钓鱼，妙妙坐在妈妈身边认真的垂钓，咪咪却一会儿捉蝴蝶一会儿扑蜻蜓，结果，妈妈和妙妙手拿许多鱼回家，咪咪两手空空。坐在饭桌上等鱼吃时，妙妙和咪咪因为钓鱼和吃鱼发生争吵，妈妈劝慰一番，喵喵明白了钓鱼要专心，不能三心二意。",
+      "runtime": "14分钟",
+      "directors": [
+        "方明"
+      ],
+      "cast": [
+        {
+          "name": "舒绣文"
+        },
+        {
+          "name": "李春晓"
+        },
+        {
+          "name": "杨皓仁"
+        }
+      ],
+      "ids": {
+        "douban": "2123622"
+      }
+    },
+    {
+      "id": "db-1431718",
+      "kind": "movie",
+      "title": "神笔马良",
+      "year": 1955,
+      "rating": 8.5,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2649081482.jpg",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "在一个久远的封建朝代，某座城池中，生活着一个名叫马良的男孩，他出身贫穷，孤苦零丁，但是却是一个有志气的好孩子。他看到达官显贵们潜心作画，十分羡慕，希望能够跟他们学画，可是却遭到了嘲笑讥讽。虽然如此，但马良毫不气馁，他因地取材，苦练画工，画技越来越好。\n某天，一位老神仙出现在马良面前，送给他一支神笔，用神笔画出的物品动物都会变成真的。马良记住神仙的教诲，只为穷人画画造福。但是贪婪的大官却盯上了这个宝贝。",
+      "runtime": "20分钟",
+      "directors": [
+        "靳夕",
+        "尤磊"
+      ],
+      "aliases": [
+        "神笔",
+        "The Magical Pen"
+      ],
+      "ids": {
+        "douban": "1431718"
+      }
+    },
+    {
+      "id": "db-3335371",
+      "kind": "movie",
+      "title": "小蝌蚪找妈妈",
+      "year": 1960,
+      "rating": 8.9,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2250602634.jpg",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "本美术片是中国第一部水墨动画片，集体编导，艺术指导为特伟，美术指导为钱家骏。影片拍竣后的十多年，在多个国际电影节上获得荣誉，并在1962年第一届中国电影百花奖上荣获最佳美术片奖。\n青蛙妈妈产下的宝宝们慢慢长出尾巴变成一群小蝌蚪，它们在水塘里游啊游，遇到两只小鸡，虽然彼此不认识，可是也很快成了好朋友。小鸡和妈妈的亲密让小蝌蚪们羡慕不已，它们决定去找自己的妈妈，路上，它们从虾爷爷那里知道了妈妈的模样，以为能顺顺利利地把妈妈找到。可是找起来，还真不是一件简单事。",
+      "runtime": "15分钟",
+      "directors": [
+        "特伟",
+        "钱家骏",
+        "唐澄"
+      ],
+      "aliases": [
+        "Baby Tadpoles Look for Their Mother"
+      ],
+      "ids": {
+        "douban": "3335371"
+      }
+    },
+    {
+      "id": "db-2085020",
+      "kind": "tv",
+      "title": "恶作剧之吻",
+      "year": 2005,
+      "rating": 9.0,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1981190495.jpg",
+      "genres": [
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "中国台湾"
+      ],
+      "overview": "故事从一场告白开始。袁湘琴（林依晨饰）是一个单纯开朗傻得可爱的女学生。在高中的开学典礼上她看到代表新生致词的江直树（郑元畅饰），便深深喜欢上了这个外表冷漠倔强IQ200的天才。在快毕业的时候，湘琴终于鼓起勇气，决定向这个暗恋了2年多的男生告白，却在大庭广众之下因为鲁莽而被拒绝。谁料祸不单行，湘琴家的房子又因二级地震震倒。湘琴与相依为命的父亲已一无所有，正当穷困潦倒之际，却偶遇了同是袁父国中好友的阿利叔叔和她的妻子，并被邀请到其家同住。而更令湘琴吃惊的是，自己居然要和江直树开始“同居”的生活。\n湘琴艰辛的爱情之路由此展开。面对着这个自己从第一眼就认定并爱了五年的男生，湘琴能将他冷漠的心门打开吗？这样一个执着的女生，最后能追求到想要的爱情吗？",
+      "runtime": "68分钟",
+      "episodeCount": 20,
+      "directors": [
+        "瞿友宁"
+      ],
+      "cast": [
+        {
+          "name": "郑元畅"
+        },
+        {
+          "name": "林依晨"
+        },
+        {
+          "name": "赵咏华"
+        },
+        {
+          "name": "唐从圣"
+        },
+        {
+          "name": "汪东城"
+        },
+        {
+          "name": "许玮甯"
+        },
+        {
+          "name": "张永正"
+        }
+      ],
+      "originalTitle": "惡作劇之吻",
+      "aliases": [
+        "恶作剧之吻第一部",
+        "梦幻华尔兹",
+        "イタズラなKiss～惡作劇之吻～",
+        "It started with a Kiss"
+      ],
+      "ids": {
+        "douban": "2085020"
+      }
+    },
+    {
+      "id": "db-3904560",
+      "kind": "tv",
+      "title": "水浒传",
+      "year": 1998,
+      "rating": 9.1,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2554040764.jpg",
+      "genres": [
+        "剧情",
+        "历史",
+        "古装"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "北宋仁宗年间，某年京师瘟疫盛行，军民伤损甚多。天子钦点洪太尉前往江西信州龙虎山，宣请张天师驱邪除祟。洪太尉寻天师不见，却因固执走了上清宫中镇压的一百单八个魔头。\n转眼数十年过去，正是哲宗在位之时。破落户高俅（魏宗万 饰）凭借一身的奇技淫巧深得端王欢心，随即平步青云。待端王继位为徽宗，高俅更到了不可一世的地步。君臣二人一心玩乐，荒废朝纲，致使举国上下怨声载道，强梁四起。以及时雨宋江（李雪健 饰）为首的一八零八位好汉相继登上梁山，一众好汉闹江州、三打祝家庄、战青州……搅得大宋江山沸沸扬扬……\n本片根据中国古典四大名著之一《水浒传》改编。",
+      "runtime": "45分钟",
+      "episodeCount": 43,
+      "directors": [
+        "张绍林"
+      ],
+      "cast": [
+        {
+          "name": "李雪健"
+        },
+        {
+          "name": "宁晓志"
+        },
+        {
+          "name": "周野芒"
+        },
+        {
+          "name": "臧金生"
+        },
+        {
+          "name": "丁海峰"
+        },
+        {
+          "name": "赵小锐"
+        },
+        {
+          "name": "修庆"
+        },
+        {
+          "name": "郑爽"
+        }
+      ],
+      "aliases": [
+        "央视版水浒传"
+      ],
+      "ids": {
+        "douban": "3904560"
+      }
+    },
+    {
+      "id": "db-1864810",
+      "kind": "tv",
+      "title": "红楼梦",
+      "year": 1987,
+      "rating": 9.7,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2554030915.jpg",
+      "genres": [
+        "剧情",
+        "爱情",
+        "古装"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "青埂峰下女娲补天剩下的顽石在一僧一道的指引下下尘世去经历一番那富贵温柔乡了。一天，与甄士隐深交的贫困书生贾雨村向他借盘缠上京赴考，断定此子日后必定飞黄腾达的甄士隐慷慨解囊，于是雨村上京赴考了。不料甄士隐的爱女甄英莲却遭拐子拐了去，随后甄家在一场火灾后败落。贾雨村不负众望 果然中了进士，随后当州官时遇到了被薛蟠强买的英莲，为了自己的利益，不得罪四大家族，雨村胡乱判了案。\n林黛玉（陈晓旭 饰）母亲早逝，自幼多病，父亲林如海托上京的贾雨村将她带到外祖母家。贾母见了黛玉后喜不自胜，从此黛玉就在贾家安顿了下来。这日王夫人的姐妹薛姨妈一家也到了京城，从此贾宝玉（欧阳奋强 饰）、林黛玉和薛宝钗（张莉 饰）和袭人等一众少年少女一同见证了四大家族的兴盛衰败……",
+      "runtime": "45分钟",
+      "episodeCount": 36,
+      "directors": [
+        "王扶林"
+      ],
+      "cast": [
+        {
+          "name": "欧阳奋强"
+        },
+        {
+          "name": "陈晓旭"
+        },
+        {
+          "name": "邓婕"
+        },
+        {
+          "name": "张莉"
+        },
+        {
+          "name": "李婷"
+        },
+        {
+          "name": "袁玫"
+        },
+        {
+          "name": "张蕾"
+        },
+        {
+          "name": "郭霄珍"
+        }
+      ],
+      "aliases": [
+        "87版红楼梦",
+        "央视版红楼梦",
+        "A Dream in Red Mansions",
+        "Dream of the Red Chamber"
+      ],
+      "ids": {
+        "douban": "1864810"
+      }
+    },
+    {
+      "id": "db-1830528",
+      "kind": "tv",
+      "title": "三国演义",
+      "year": 1994,
+      "rating": 9.6,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2926801914.jpg",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "东汉末年，山河动荡，刘汉王朝气数将尽。内有十常侍颠倒黑白，祸乱朝纲。外有张氏兄弟高呼“苍天已死，黄巾当立”的口号，掀起浩大的农民起义。一时间狼烟四起，刘家朝廷宛如大厦将倾，岌岌可危。\n正所谓乱世出英雄，曹操（鲍国安 饰）、公孙瓒、袁术、袁绍、吕布（张光北 饰）、刘备、孙策、关羽、张飞、诸葛亮（唐国强 饰）等各路豪杰不断涌现，从群雄逐鹿到赤壁之战，从魏蜀吴三国鼎立到三分归一统，波澜壮阔的三国时代的大幕缓缓拉开……\n本片根据中国古典名著《三国演义》改编。",
+      "runtime": "45分钟",
+      "episodeCount": 84,
+      "directors": [
+        "王扶林",
+        "蔡晓晴",
+        "张绍林",
+        "孙光明",
+        "张中一",
+        "沈好放"
+      ],
+      "cast": [
+        {
+          "name": "唐国强"
+        },
+        {
+          "name": "鲍国安"
+        },
+        {
+          "name": "孙彦军"
+        },
+        {
+          "name": "陆树铭"
+        },
+        {
+          "name": "李靖飞"
+        },
+        {
+          "name": "洪宇宙"
+        },
+        {
+          "name": "吴晓东"
+        },
+        {
+          "name": "魏宗万"
+        }
+      ],
+      "aliases": [
+        "The Romance of Three Kingdoms"
+      ],
+      "ids": {
+        "douban": "1830528"
+      }
+    },
+    {
+      "id": "db-2156663",
+      "kind": "tv",
+      "title": "西游记",
+      "year": 1986,
+      "rating": 9.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2265959269.jpg",
+      "genres": [
+        "剧情",
+        "动作",
+        "奇幻"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "东胜神州的傲来国花果山的一块巨石孕育出了一只明灵石猴（六小龄童 饰），石猴后来拜须菩提为师后习得了七十二变，具有了通天本领，于是占山为王，自称齐天大圣。玉帝派太白金星下凡招安大圣上了天庭，后来大圣因为嫌玉帝赐封的官职太低，大闹天宫，被太上老君困于炼丹炉内四十九天后，大圣踢翻炼丹炉，炼成了金睛火眼。如来佛祖见局势不可收拾，于是将大圣镇压于五指山下。一晃眼五百年过去了，唐僧被观世音菩萨选为西去取经普渡众生的人，大圣受观音指引，拜唐僧为师，师徒踏上了取经的路途。",
+      "runtime": "45分钟",
+      "episodeCount": 25,
+      "directors": [
+        "杨洁"
+      ],
+      "cast": [
+        {
+          "name": "六小龄童"
+        },
+        {
+          "name": "迟重瑞"
+        },
+        {
+          "name": "马德华"
+        },
+        {
+          "name": "汪粤"
+        },
+        {
+          "name": "徐少华"
+        },
+        {
+          "name": "闫怀礼"
+        },
+        {
+          "name": "朱龙广"
+        },
+        {
+          "name": "左大玢"
+        }
+      ],
+      "aliases": [
+        "老版西游记",
+        "央视版西游记",
+        "Journey to the West"
+      ],
+      "ids": {
+        "douban": "2156663"
+      }
+    },
+    {
+      "id": "db-1863947",
+      "kind": "tv",
+      "title": "神雕侠侣",
+      "year": 1995,
+      "rating": 9.2,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2565268370.jpg",
+      "genres": [
+        "爱情",
+        "武侠",
+        "古装"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "杨康的儿子杨过（古天乐 饰）自小被郭靖收养，郭靖希望他学好，于是送到了桃花岛跟黄药诗学习。杨过在桃花岛上整日被郭芙和大、小武欺负，一气之下独自出走了。杨过被古墓派的小龙女（李若彤 饰）收留，认她作姑姑，生活在活死人墓里跟小龙女学习武功，日久天长，两人渐渐互生情愫，决定今生今世结成夫妻，永远生活在古墓。可惜机缘巧合下，他们最终要走出活死人墓，去经历一番江湖恩怨，两人最后能否有情人终成眷属？",
+      "runtime": "45分钟",
+      "episodeCount": 32,
+      "directors": [
+        "李添胜"
+      ],
+      "cast": [
+        {
+          "name": "古天乐"
+        },
+        {
+          "name": "李若彤"
+        },
+        {
+          "name": "白彪"
+        },
+        {
+          "name": "魏秋桦"
+        },
+        {
+          "name": "傅明宪"
+        },
+        {
+          "name": "李绮虹"
+        },
+        {
+          "name": "雪梨"
+        },
+        {
+          "name": "简佩筠"
+        }
+      ],
+      "originalTitle": "神鵰俠侶",
+      "aliases": [
+        "新神雕侠侣",
+        "Return Of The Condor Heroes"
+      ],
+      "ids": {
+        "douban": "1863947"
+      }
+    },
+    {
+      "id": "db-1863941",
+      "kind": "tv",
+      "title": "天龙八部",
+      "year": 1997,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2346289959.jpg",
+      "genres": [
+        "剧情",
+        "武侠",
+        "古装"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "丐帮帮主乔峰（黄日华 饰）英雄盖世、义薄云天，与燕王后裔慕容复（张国强饰）并称“北乔峰，南慕容”。时值江湖上突发多起命案，乔峰在帮助慕容复洗刷嫌疑的同时，却不想被丐帮的阴谋党揭发了自己的身世之谜，更因此被逐出丐帮。乔峰在追寻江湖命案和自己身世之谜时，与慕容复的婢女阿朱（刘锦玲饰）患难见真情，结下共度一生的盟约，却最终因为两人误解阿朱的生父就是乔峰一直要寻找的“带头大哥”，而酿下不可挽回的悲剧……\n另一方面，大理镇南王世子段誉（陈浩民 饰）外出游玩，阴差阳错掉下悬崖进入琅嬛福地，段誉在洞中偶得“北冥神功”和“凌波微步”两部武功秘笈，也对洞中一幅画像中的“神仙姐姐”一见钟情。其后他闯入曼陀山庄，发现慕容复的表妹王语嫣（李若彤饰）长相与“神仙姐姐”一模一样，无奈王语嫣一直钟情于表哥慕容复。在步步跟随王语嫣和慕容复的同时，段誉不慎发现了慕容复的阴谋，而王语嫣也逐渐被段誉的深情所打动。\n与此同时，少林寺小沙弥虚竹（樊少皇 饰）偶遇了遭仇家追杀受了重伤的天山童姥，善良的虚竹背着童姥一起逃难，更演绎了一段武林奇遇……",
+      "runtime": "45分钟",
+      "episodeCount": 45,
+      "directors": [
+        "李添胜"
+      ],
+      "cast": [
+        {
+          "name": "黄日华"
+        },
+        {
+          "name": "陈浩民"
+        },
+        {
+          "name": "樊少皇"
+        },
+        {
+          "name": "李若彤"
+        },
+        {
+          "name": "赵学而"
+        },
+        {
+          "name": "刘乔方"
+        },
+        {
+          "name": "刘锦玲"
+        },
+        {
+          "name": "张国强"
+        }
+      ],
+      "originalTitle": "天龍八部",
+      "aliases": [
+        "Eightfold Path of the Heavenly Dragon"
+      ],
+      "ids": {
+        "douban": "1863941"
+      }
+    },
+    {
+      "id": "db-1863923",
+      "kind": "tv",
+      "title": "鹿鼎记",
+      "year": 1998,
+      "rating": 9.0,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2540179137.jpg",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "武侠"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "为人聪明圆滑的韦小宝（陈小春）因义气帮助“反清复明”组织天地会击退清兵后，稀里胡涂接受该组织命令潜入宫中做了未净身的假太监，准备伺机偷取藏有清朝秘密的四十二章经。偶然结识微服的康熙皇帝（马浚伟）后，两人成为莫逆之交。\n宫廷之内，鳌拜欲篡位夺权，邪教组织神龙教将真正的太后软禁，并派人假扮起太后，目的也为伺机盗取四十二章经。韦小宝凭借聪明机智开始周旋于众人之间，一面帮着好兄弟康熙的忙，一面想着怎样为天地会做事。但在义和利之间取舍时，韦小宝没忘风流快活，先后有建宁、双儿、木剑平等七个女人投进他的怀抱，而她们吃起醋耍起泼来，也着实让他头疼不已。",
+      "runtime": "45分钟",
+      "episodeCount": 45,
+      "directors": [
+        "李添胜"
+      ],
+      "cast": [
+        {
+          "name": "陈小春"
+        },
+        {
+          "name": "马浚伟"
+        },
+        {
+          "name": "刘乔方"
+        },
+        {
+          "name": "梁小冰"
+        },
+        {
+          "name": "徐濠萦"
+        },
+        {
+          "name": "陈少霞"
+        },
+        {
+          "name": "邝文珣"
+        },
+        {
+          "name": "王伟"
+        }
+      ],
+      "originalTitle": "鹿鼎記",
+      "aliases": [
+        "The Duke of Mount Deer"
+      ],
+      "ids": {
+        "douban": "1863923"
+      }
+    },
+    {
+      "id": "db-2148680",
+      "kind": "tv",
+      "title": "创世纪",
+      "year": 1999,
+      "rating": 9.0,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2540180375.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "这部片子描写了三个白手起家的好兄弟的创业故事和其中的恩怨情仇。荣添（罗嘉良 饰）、志强（郭晋安 饰）和文彪（陈锦鸿 饰）是三个一起长大的好兄弟。文彪是一名建筑设计师，志强在银行工作，而荣添则出来创业。荣添开始看好日本电子宠物，于是投资了几十万去生产电子宠物。然而电子宠物的流行很快过去了，荣添的首次创意失败了。随后，荣添投资房地产。他资金短缺，全靠身边的所有人在支持他。文彪当起免费的楼盘设计师，伙计颖欣（郭可盈 饰）对荣添芳心暗许，亦一直无怨无悔的帮助他跑市场，买最便宜的装饰材料，解决工人的牢骚；志强则帮助他与银行周旋。这群年轻人正以自己的双手去闯出一片天。",
+      "runtime": "43分钟",
+      "episodeCount": 51,
+      "directors": [
+        "戚其义"
+      ],
+      "cast": [
+        {
+          "name": "罗嘉良"
+        },
+        {
+          "name": "陈锦鸿"
+        },
+        {
+          "name": "郭晋安"
+        },
+        {
+          "name": "古天乐"
+        },
+        {
+          "name": "郭可盈"
+        },
+        {
+          "name": "蔡少芬"
+        },
+        {
+          "name": "陈慧珊"
+        },
+        {
+          "name": "汪明荃"
+        }
+      ],
+      "originalTitle": "創世紀1：地產風云",
+      "aliases": [
+        "创世纪1：地产风云",
+        "At the Threshold of an Era"
+      ],
+      "ids": {
+        "douban": "2148680"
+      }
+    },
+    {
+      "id": "db-1475579",
+      "kind": "tv",
+      "title": "难兄难弟",
+      "year": 1997,
+      "rating": 9.1,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2374884464.jpg",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "落难的李奇（罗嘉良 饰）在穷途末路时遇到了小学同学谢源（吴镇宇 饰），谢源误以为李奇轻生要跳海而出手相救，李奇便自此留在了谢源家中。刚好的邻居冯仁昆（黎彼得 饰）介绍他们到片场当临时演员，也认识了当红的影星邵芳芳（宣萱 饰）、程宝珠（张可颐 饰），四人更从欢喜冤家变成了恩爱无比的恋人，一起面临了不少人生关卡……",
+      "runtime": "45分钟",
+      "episodeCount": 25,
+      "directors": [
+        "钟澍佳"
+      ],
+      "cast": [
+        {
+          "name": "罗嘉良"
+        },
+        {
+          "name": "吴镇宇"
+        },
+        {
+          "name": "张可颐"
+        },
+        {
+          "name": "宣萱"
+        },
+        {
+          "name": "林晓峰"
+        },
+        {
+          "name": "滕丽名"
+        },
+        {
+          "name": "赵静蓉"
+        },
+        {
+          "name": "方世强"
+        }
+      ],
+      "originalTitle": "難兄難弟",
+      "aliases": [
+        "Old Time Buddy"
+      ],
+      "ids": {
+        "douban": "1475579"
+      }
+    },
+    {
+      "id": "db-2190927",
+      "kind": "tv",
+      "title": "刑事侦缉档案",
+      "year": 1995,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2553119868.jpg",
+      "genres": [
+        "悬疑",
+        "犯罪"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "张大勇（陶大宇 饰）与干探李忠义（梁荣忠 饰）侦察一件件扑簌迷离的案件，很多案件都是案中案，谜团一个接一个，但他们还是能用自己的聪明才智揭露案情的真相，力求把犯罪分子绳之于法。\n他们的感情线也是同样曲折迂回：与沙展勇本是青梅竹马情侣的女友容金枝（苏玉华 饰），贪图富贵， 离开了勇却又与忠义有过一段情。\n记者高婕（郭可盈 饰）在与阿勇共同查案的过程中擦出了爱的火花，但由于婕本身就有男友，两人的关系进退两难……",
+      "runtime": "45分钟",
+      "episodeCount": 20,
+      "directors": [
+        "黄伟声",
+        "黄伟森",
+        "唐凤珍",
+        "陈维冠",
+        "潘嘉德"
+      ],
+      "cast": [
+        {
+          "name": "陶大宇"
+        },
+        {
+          "name": "郭可盈"
+        },
+        {
+          "name": "张延"
+        },
+        {
+          "name": "苏玉华"
+        },
+        {
+          "name": "梁荣忠"
+        },
+        {
+          "name": "陈美琪"
+        },
+        {
+          "name": "陈启泰"
+        },
+        {
+          "name": "林漪娸"
+        }
+      ],
+      "originalTitle": "刑事偵緝檔案",
+      "aliases": [
+        "无敌刑警",
+        "Detective Investigation Files"
+      ],
+      "ids": {
+        "douban": "2190927"
+      }
+    },
+    {
+      "id": "db-1922656",
+      "kind": "tv",
+      "title": "法证先锋",
+      "year": 2006,
+      "rating": 8.8,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2373073796.jpg",
+      "genres": [
+        "剧情",
+        "犯罪"
+      ],
+      "countries": [
+        "中国香港"
+      ],
+      "overview": "冷静理智的法政部高级化验师高彦博（欧阳震华 饰），洞察力过人的他单凭一条头发、衣物纤维便能协助警方破案。但他没有想到的是，妻子的弟弟、身为法医的古泽琛（林文龙 饰）和高级督察梁小柔（蒙嘉慧 饰），都怀疑彦博毒害了自己的妻子。\n彦博只好用自己的学习的专业知识证明自己的清白。后来彦博、泽琛、小柔三人都成为了各自领域的精英，一起携手合作揭破了一宗又一宗迷离案件，但谜团还是不断出现，甚至威胁到了他们的生命危险……",
+      "runtime": "45分钟",
+      "episodeCount": 25,
+      "directors": [
+        "梅小青"
+      ],
+      "cast": [
+        {
+          "name": "欧阳震华"
+        },
+        {
+          "name": "林文龙"
+        },
+        {
+          "name": "蒙嘉慧"
+        },
+        {
+          "name": "钟嘉欣"
+        },
+        {
+          "name": "曹永廉"
+        },
+        {
+          "name": "郭少芸"
+        },
+        {
+          "name": "陈颖妍"
+        },
+        {
+          "name": "陈芷菁"
+        }
+      ],
+      "originalTitle": "法證先鋒",
+      "aliases": [
+        "Forensic Heroes"
+      ],
+      "ids": {
+        "douban": "1922656"
+      }
+    },
+    {
+      "id": "db-3284284",
+      "kind": "tv",
+      "title": "光阴的故事",
+      "year": 2008,
+      "rating": 9.2,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2323595852.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "中国台湾"
+      ],
+      "overview": "这部描写上世纪1960年代至1990年代发生在台湾眷村里的故事，围绕孙家、陶家，再到张家、冯家、郝家、朱家几个家庭中几代人的悲欢离合，讲述了台湾文化的转变与当时人们的生活缩影。\n孙家夫妇孙玉章（樊光耀饰）与陈秀好（黄嘉千饰）育有两女一男。长女孙一美（陈怡蓉饰）个性耿直单纯，从小单恋陶家长子陶复邦（杨一展饰），而陶复邦却心仪张家次女汪茜茜（赖雅妍饰）。许家独子许毅源（黄腾浩饰）也喜欢汪茜茜，后来渐渐爱上美丽善良的孙一美。几代人之间的亲情、友情与爱情，都在几十年的光景里慢慢沉淀成昨日的记忆，光阴的故事。",
+      "runtime": "45分钟",
+      "episodeCount": 110,
+      "directors": [
+        "陈俊良",
+        "万东文"
+      ],
+      "cast": [
+        {
+          "name": "陈怡蓉"
+        },
+        {
+          "name": "赖雅妍"
+        },
+        {
+          "name": "杨一展"
+        },
+        {
+          "name": "黄腾浩"
+        },
+        {
+          "name": "马念先"
+        },
+        {
+          "name": "樊光耀"
+        },
+        {
+          "name": "黄嘉千"
+        },
+        {
+          "name": "黄仲昆"
+        }
+      ],
+      "originalTitle": "光陰的故事",
+      "aliases": [
+        "Time Story"
+      ],
+      "ids": {
+        "douban": "3284284"
+      }
+    },
+    {
+      "id": "db-2150220",
+      "kind": "tv",
+      "title": "白色巨塔",
+      "year": 2003,
+      "rating": 9.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2892515613.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "财前五郎（唐泽寿明 饰）和里见修二（江口洋介 饰）是同期实习的医生，但二者却走上了截然不同的道路。财前凭借高超的个人技术成为了外科部实际上的第一教授。财前的咄咄逼人让即将退休的第一外科教授东真藏（石坂浩二 饰）感到威胁，东教授决定另立他人。因此极具野心的财前寻求其岳父— —财前妇产诊所院长财前又一（西田敏行 饰）和第一内科教授鹈饲（伊武雅刀 饰）的帮助，通过贿赂和拉帮结派，历经波折，最终获得了第一外科教授的职位。而他的同期，第一内科助教里见却是位实事求是，热心研究的学者。二者的不同选择导致了最后不同的命运。位高权重的财前终于到达梦想的高处，却发现不胜寒风，悲剧也因此上演。\n本剧改编自山崎丰子的同名巨作。号称“日本国民级小说”。前后经历过五次翻拍，数次被搬上荧屏。内容直指医院的黑暗面，时隔多年，依旧具有现实意义。",
+      "runtime": "53分钟",
+      "episodeCount": 21,
+      "directors": [
+        "西谷弘",
+        "河野圭太",
+        "村上正典",
+        "岩田和行"
+      ],
+      "cast": [
+        {
+          "name": "唐泽寿明"
+        },
+        {
+          "name": "江口洋介"
+        },
+        {
+          "name": "黑木瞳"
+        },
+        {
+          "name": "矢田亚希子"
+        },
+        {
+          "name": "及川光博"
+        },
+        {
+          "name": "伊武雅刀"
+        },
+        {
+          "name": "伊藤英明"
+        },
+        {
+          "name": "上川隆也"
+        }
+      ],
+      "originalTitle": "白い巨塔",
+      "aliases": [
+        "Shiroi Kyotou",
+        "The Ivory Tower"
+      ],
+      "ids": {
+        "douban": "2150220"
+      }
+    },
+    {
+      "id": "db-10491666",
+      "kind": "tv",
+      "title": "胜者即是正义",
+      "year": 2012,
+      "rating": 9.4,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p1901775591.jpg",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "犯罪"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "三木律师事务所的菜鸟黛真知子（新垣结衣 饰）为了帮一起谋杀案的当事人洗刷清白，在社长秘书泽地（小池荣子 饰）的指点下，找到了传奇律师古美门研介（堺雅人 饰）。古美门拥有极高的辩护才能，为了赢得胜利不惜使用任何手段，他至今保持着骄人的全胜纪录，也曾经是三木（生濑胜久 饰） 麾下的得意门生。但是5年前的一起事件导致这两大律师界巨擘的决裂。看在巨额律师费的份上，古美门同意出山，他凭借巧舌如簧、颠倒黑白的能力赢得诉讼。在此之后，黛加入古美门的事务所继续作为律师的修行，而接下来一连串的官司又将古美门和三木沉疴已久的旧怨重新摆上桌面。\n这也是一场法律和正义的较量……",
+      "runtime": "54分钟",
+      "episodeCount": 11,
+      "directors": [
+        "石川淳一",
+        "城宝秀则"
+      ],
+      "cast": [
+        {
+          "name": "堺雅人"
+        },
+        {
+          "name": "新垣结衣"
+        },
+        {
+          "name": "生濑胜久"
+        },
+        {
+          "name": "小池荣子"
+        },
+        {
+          "name": "里见浩太朗"
+        },
+        {
+          "name": "矢野圣人"
+        },
+        {
+          "name": "田口淳之介"
+        },
+        {
+          "name": "中村苍"
+        }
+      ],
+      "originalTitle": "リーガル・ハイ",
+      "aliases": [
+        "法律至上",
+        "律政狂人(港)",
+        "王牌大律师(台)",
+        "Legal High"
+      ],
+      "ids": {
+        "douban": "10491666"
+      }
+    },
+    {
+      "id": "db-1438760",
+      "kind": "tv",
+      "title": "东京爱情故事",
+      "year": 1991,
+      "rating": 9.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2912998495.jpg",
+      "genres": [
+        "爱情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "从爱媛乡下来到大城市东京的广告代理店工作的永尾完治（织田裕二饰）忐忑地走出机场，迎接她的是公司女同事，海归女性赤名莉香（铃木保奈美饰）的笑颜与“丸子”的爱称。（日文中“完治”与“丸子”谐音。）老实的完治工作踏实，很快得到了莉香的表白。但他心中却有另一个女人。\n同学会上， 完治与老同学关口里美（有森也实饰）、三上健一（江口洋介饰）相遇。完治发现自己暗恋的里美在与好友三上交往，苦闷的他不知道，三上只是怀着玩的心态与里美交往，实际上三上喜欢的是医学院的女学生长崎尚子（千堂秋穗饰）。\n五个人的感情纠葛，东京城市下渴望爱的一个个灵魂。完治会选择热情奔放的莉香，还是传统女性的里美呢？",
+      "runtime": "47分钟",
+      "episodeCount": 11,
+      "directors": [
+        "永山耕三",
+        "本间欧彦"
+      ],
+      "cast": [
+        {
+          "name": "铃木保奈美"
+        },
+        {
+          "name": "织田裕二"
+        },
+        {
+          "name": "江口洋介"
+        },
+        {
+          "name": "有森也实"
+        },
+        {
+          "name": "千堂秋穗"
+        }
+      ],
+      "originalTitle": "東京ラブストーリー",
+      "aliases": [
+        "Tokyo Love Story",
+        "东京爱的故事"
+      ],
+      "ids": {
+        "douban": "1438760"
+      }
+    },
+    {
+      "id": "db-24697949",
+      "kind": "tv",
+      "title": "半泽直树",
+      "year": 2013,
+      "rating": 9.2,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2411814194.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "20世纪90年代，背负着悲惨过去的大学毕业生半泽直树（堺雅人 饰）如愿进入产业中央银行，并与同期近藤直弼（泷藤贤一 饰）、渡真利忍（及川光博 饰）朝着各自心中的目标而努力。看似光鲜的银行家们，在泡沫经济衰退前后身心经历着难以想象的折磨。进入21世纪，产业中央银行与东京第 一银行合并为东京中央银行，此时半泽任大阪西分店的融资课课长，坚信人性本善的他在履行银行家职责的同时坚守着普世的道义。高达5亿日元贷款诈骗事件，将半泽逼到事业的悬崖边，也促使他和只重明哲保身、趋炎附势、重利轻义的分行长乃至业内高层彻底决裂，有如螳臂当车、逆流而上的战斗，半泽能否凭一己之力改变这冷漠腐化的现状？\n本片根据池井户润的原著《オレたちバブル入行組》和《オレたち花のバブル組》改编。",
+      "runtime": "45分钟",
+      "episodeCount": 10,
+      "directors": [
+        "福泽克雄",
+        "棚泽孝义",
+        "田中健太"
+      ],
+      "cast": [
+        {
+          "name": "堺雅人"
+        },
+        {
+          "name": "上户彩"
+        },
+        {
+          "name": "香川照之"
+        },
+        {
+          "name": "及川光博"
+        },
+        {
+          "name": "片冈爱之助"
+        },
+        {
+          "name": "泷藤贤一"
+        },
+        {
+          "name": "中岛裕翔"
+        },
+        {
+          "name": "宫川一朗太"
+        }
+      ],
+      "originalTitle": "半沢直樹",
+      "aliases": [
+        "王牌银行员(台)",
+        "Hanzawa Naoki"
+      ],
+      "ids": {
+        "douban": "24697949"
+      }
+    },
+    {
+      "id": "db-27140017",
+      "kind": "tv",
+      "title": "非自然死亡",
+      "year": 2018,
+      "rating": 9.5,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2554348811.jpg",
+      "genres": [
+        "剧情",
+        "悬疑"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "三澄美琴（石原里美 饰）是在民间法医组织“UDI”工作的女法医，该组织专门接收由于非正常原因导致死亡的遗体，对其进行解剖以求找到案件的真相。和美琴一起工作的，还有法医中堂系（井浦新 饰）、记录员九部六郎（洼田正孝 饰）和检查技师东海林夕子（市川实日子 饰）等人。\n中堂系虽然拥有着丰富的临床经验，个性却乖僻古怪，对正义和法律理解不同的美琴和中堂之间，常常产生无法调和的矛盾。其实，中堂有一个无人知晓的秘密，他的女友在一场“意外”中不幸丧生，可种种蛛丝马迹向中堂揭示了，是一名连环杀人犯取走了女友的性命。中堂不畏人言坚定的留在UDI，正是为了找到杀死女友的凶手。",
+      "runtime": "45分钟",
+      "episodeCount": 10,
+      "directors": [
+        "冢原亚由子",
+        "竹村谦太郎",
+        "村尾嘉昭"
+      ],
+      "cast": [
+        {
+          "name": "石原里美"
+        },
+        {
+          "name": "井浦新"
+        },
+        {
+          "name": "洼田正孝"
+        },
+        {
+          "name": "市川实日子"
+        },
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "龙星凉"
+        },
+        {
+          "name": "药师丸博子"
+        },
+        {
+          "name": "北村有起哉"
+        }
+      ],
+      "originalTitle": "アンナチュラル",
+      "aliases": [
+        "不自然死因研究所(港)",
+        "法医女王(台)",
+        "非正常死亡",
+        "不自然",
+        "Unnatural"
+      ],
+      "ids": {
+        "douban": "27140017"
+      }
+    },
+    {
+      "id": "db-7065168",
+      "kind": "tv",
+      "title": "孤独的美食家",
+      "year": 2012,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2135619843.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "井之头五郎(松重丰 饰)独自经营着一家杂货店，他的小店虽然不是实体店，却接到不少客人的订单。每次接单他都亲自登门拜访客户，也因此发现了隐藏在城市里各个角落的美食。每当完成工作任务后，饥肠辘辘的他放下一切，专心地寻找着东京街头巷尾能勾起他食欲的小店，美食总是与他不期而遇。香喷喷的烤鸡肉串、热辣的无汤担担面、一个人的美味烤肉、入口即化的静冈关东煮、香脆可口的炸猪排套餐等等，每当沉浸在一个人享受美食的过程中，井之头五郎内心除了美味心无旁骛，填饱肚子后烦恼也一扫而光。\n本剧是根据久住昌之创作、谷口二郎作画的同名漫画改编而成，运用了类似纪录片的描述方式，其中剧中登场的餐馆全部都是真实存在的，每集之后更有作者亲自走访剧中小店，采访老板并且品尝更多特色美食。",
+      "runtime": "24分钟",
+      "episodeCount": 12,
+      "directors": [
+        "沟口宪司",
+        "宝来忠昭"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "山村美智"
+        },
+        {
+          "name": "宮内順子"
+        },
+        {
+          "name": "有賀さつき"
+        },
+        {
+          "name": "下宫里穗子"
+        },
+        {
+          "name": "安藤亮司"
+        },
+        {
+          "name": "宮前希依"
+        },
+        {
+          "name": "萤雪次朗"
+        }
+      ],
+      "originalTitle": "孤独のグルメ Season1",
+      "aliases": [
+        "孤独的美食家 第一季"
+      ],
+      "ids": {
+        "douban": "7065168"
+      }
+    },
+    {
+      "id": "db-3991933",
+      "kind": "tv",
+      "title": "深夜食堂",
+      "year": 2009,
+      "rating": 9.2,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p1584946881.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "午夜12点，报时钟响起，城市的一隅，属于一家食堂的时间开始了。菜谱只有猪肉套餐，但你想吃的都可以点。这就是老板（小林薰 饰）的经营方针。特殊的风格和怀念的味道，招来了不少的客人。大家喝着小酒，吃着自己钟情的食物，卸下一天的疲惫，谈论着遇到的趣事，或是独自品味忧愁。在食物的香气里，在深夜特有的幽静和食堂内的袅袅暖意间，一出出充满人情味的故事被娓娓道来。有悲有喜，暗合着食物的酸甜苦辣。人生百味，尽在这四方食堂间。\n本剧改编自安倍夜郎的同名漫画。2010年赢得第55届小学馆漫画奖“一般读者类别”奖项，并且获得第39届日本漫画家协会奖大奖。",
+      "runtime": "25分钟",
+      "episodeCount": 10,
+      "directors": [
+        "松冈锭司",
+        "山下敦弘",
+        "及川拓郎",
+        "登坂琢磨"
+      ],
+      "cast": [
+        {
+          "name": "小林薰"
+        },
+        {
+          "name": "须藤理彩"
+        },
+        {
+          "name": "田畑智子"
+        },
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "绫田俊树"
+        },
+        {
+          "name": "安藤玉惠"
+        },
+        {
+          "name": "小田切让"
+        },
+        {
+          "name": "岩松了"
+        }
+      ],
+      "aliases": [
+        "Midnight Diner: Tokyo Stories",
+        "Shinya Shokudo"
+      ],
+      "ids": {
+        "douban": "3991933"
+      }
+    },
+    {
+      "id": "db-26302614",
+      "kind": "tv",
+      "title": "请回答1988",
+      "year": 2015,
+      "rating": 9.7,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2272563445.jpg",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "overview": "故事以1988年汉城（今首尔）奥运会为故事背景，讲述住在首尔市道峰区双门洞的五个家庭的故事，这五个家庭的孩子中，都生于1971年的德善、善宇、东龙、崔泽、正焕，是从小一起长大的好朋友，1988年正处于他们18岁的青春年华，他们有共同的兴趣，还有共同崇拜的偶像，在这五个男女中也有暧昧的男女情愫，在那个纯真的年代，他们共谱了许多美好的记忆。",
+      "runtime": "90分钟",
+      "episodeCount": 20,
+      "directors": [
+        "申元浩"
+      ],
+      "cast": [
+        {
+          "name": "成东日"
+        },
+        {
+          "name": "李一花"
+        },
+        {
+          "name": "罗美兰"
+        },
+        {
+          "name": "金成畇"
+        },
+        {
+          "name": "崔武成"
+        },
+        {
+          "name": "金善映"
+        },
+        {
+          "name": "柳惠英"
+        },
+        {
+          "name": "李惠利"
+        }
+      ],
+      "originalTitle": "응답하라 1988",
+      "aliases": [
+        "回应吧1988",
+        "Reply 1988"
+      ],
+      "ids": {
+        "douban": "26302614"
+      }
+    },
+    {
+      "id": "db-24759014",
+      "kind": "tv",
+      "title": "请回答1994",
+      "year": 2013,
+      "rating": 8.7,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2157182676.jpg",
       "genres": [
         "剧情",
         "爱情"
       ],
       "countries": [
-        "美国"
+        "韩国"
       ],
-      "badges": [
-        "经典",
-        "高分"
+      "overview": "本剧围绕着新村寄宿屋里一群从地方到首都念书的94届寄宿生展开。成娜静（高雅拉 饰）现年39岁，一盘录像带让她的思绪回到了1994年，回到了当年温馨热闹的寄宿屋。\n1994年，成娜静就读于电脑工学系一年级，哥哥“垃圾”（郑宇 饰）是本科三年级医学生，他们一家四口从家乡搬到首尔，开了一家寄宿屋，专门给学生提供宿舍。“张国荣”、“三千浦”、“海太”、“喜滋滋”以及“七峰儿”等人逐一登场，寄宿屋越发热闹，娜静爸妈也希望在这些寄宿生中，找一个合适的女婿。\n本剧由《请回答1997》制作班底申源浩导演和李有静编剧再度携手打造，故事背景设定在1994年的韩国首尔，本剧全面细致地重现了当年的流行文化，再次掀起怀旧热潮。",
+      "runtime": "60分钟",
+      "episodeCount": 21,
+      "directors": [
+        "申元浩"
       ],
-      "originalTitle": "Forrest Gump",
-      "runtime": "142分钟",
       "cast": [
         {
-          "name": "汤姆·汉克斯",
-          "role": "阿甘"
+          "name": "高雅拉"
         },
         {
-          "name": "罗宾·怀特",
-          "role": "珍妮"
+          "name": "柳演锡"
+        },
+        {
+          "name": "正宇"
+        },
+        {
+          "name": "金成畇"
+        },
+        {
+          "name": "成东日"
+        },
+        {
+          "name": "李一花"
+        },
+        {
+          "name": "车善玗"
+        },
+        {
+          "name": "敏度希"
         }
       ],
+      "originalTitle": "응답하라1994",
+      "aliases": [
+        "回应吧1994",
+        "Reply 1994"
+      ],
       "ids": {
-        "douban": "1292720",
-        "tmdb": "13",
-        "imdb": "tt0109830"
+        "douban": "24759014"
       }
     },
     {
-      "id": "matrix",
-      "kind": "movie",
-      "title": "黑客帝国",
-      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
-      "year": 1999,
-      "rating": 9.1,
-      "overview": "程序员尼奥发现自己所处的世界可能只是机器制造的虚拟现实，他决定加入反抗军。",
+      "id": "db-4888230",
+      "kind": "tv",
+      "title": "毛骗",
+      "year": 2010,
+      "rating": 8.8,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2626206668.jpg",
       "genres": [
-        "科幻",
-        "动作"
+        "悬疑",
+        "犯罪"
       ],
       "countries": [
-        "美国",
-        "澳大利亚"
+        "中国大陆"
       ],
-      "badges": [
-        "经典",
-        "科幻"
+      "overview": "此剧讲述了一伙行走在城乡接合部的城市边缘人物，他们有严格的内部纪律，人员分工明确，只骗不偷，他们甚至瞧不起小偷，认为小偷没有艺术含量，只是靠三只手泊来不义之财的走兽而已。几年前，赵宁（赵宁 饰）的父亲就是被骗子骗光所有财产，最后债台高筑被迫自杀，赵宁决定以其人之道还治其人之身，于是小小年纪涉入险恶江湖，集世间各种骗术之大成，组成了一个诈骗团伙。赵宁和小宝（杨羽 饰）、冬冬（邢冬冬 饰）、黎伟（黎伟 饰）和安宁（安宁 饰）形成了一个缺一不可的五指连环，游走在城市的大街小巷、车站码头，钱对他们来说不是问题，问题是他们不知道明天的路在哪......",
+      "runtime": "42分钟",
+      "episodeCount": 20,
+      "directors": [
+        "李洪绸",
+        "车志刚",
+        "于哲"
       ],
-      "originalTitle": "The Matrix",
-      "runtime": "136分钟",
       "cast": [
         {
-          "name": "基努·里维斯",
-          "role": "尼奥"
+          "name": "安宁"
         },
         {
-          "name": "劳伦斯·菲什伯恩",
-          "role": "墨菲斯"
-        }
-      ],
-      "ids": {
-        "douban": "1291843",
-        "tmdb": "603",
-        "imdb": "tt0133093"
-      }
-    },
-    {
-      "id": "titanic",
-      "kind": "movie",
-      "title": "泰坦尼克号",
-      "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
-      "year": 1997,
-      "rating": 9.5,
-      "overview": "豪华客轮泰坦尼克号首航途中，穷画家杰克与贵族女孩露丝相爱，却遭遇了海难。",
-      "genres": [
-        "剧情",
-        "爱情",
-        "灾难"
-      ],
-      "countries": [
-        "美国",
-        "墨西哥"
-      ],
-      "badges": [
-        "经典",
-        "高分"
-      ],
-      "originalTitle": "Titanic",
-      "runtime": "194分钟",
-      "cast": [
-        {
-          "name": "莱昂纳多·迪卡普里奥",
-          "role": "杰克"
+          "name": "赵宁"
         },
         {
-          "name": "凯特·温丝莱特",
-          "role": "露丝"
+          "name": "杨羽"
+        },
+        {
+          "name": "黎伟"
+        },
+        {
+          "name": "邢冬冬"
+        },
+        {
+          "name": "车志刚"
+        },
+        {
+          "name": "汪小壹"
+        },
+        {
+          "name": "高兴建"
         }
       ],
+      "aliases": [
+        "毛骗 第一季",
+        "Moral Peanuts"
+      ],
       "ids": {
-        "douban": "1292722",
-        "tmdb": "597",
-        "imdb": "tt0120338"
+        "douban": "4888230"
       }
     }
   ]

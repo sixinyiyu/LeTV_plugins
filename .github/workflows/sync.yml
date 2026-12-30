@@ -1,9 +1,9 @@
-name: Sync resources
+name: 资源定时同步
 
 on:
   schedule:
-    # Daily at 20:00 UTC (04:00 Asia/Shanghai).
-    - cron: "0 20 * * *"
+    # 每 4 小时运行一次（UTC 00/04/08/12/16/20，即北京时间 08/12/16/20/00/04）
+    - cron: "0 */4 * * *"
   workflow_dispatch:
     inputs:
       live:
@@ -28,51 +28,58 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate repository files
+    name: 校验仓库文件
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Validate repository files
+      - name: 校验仓库文件
         run: node scripts/validate.mjs
 
   live:
-    name: Sync live sources
+    name: 同步直播源
     needs: validate
     if: ${{ github.event_name == 'schedule' || inputs.live == true }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Fetch, probe and filter live sources
+      - name: 拉取、探测并过滤直播源
         run: node scripts/sync-live.mjs
-      - name: Upload live output
+      - name: 上传直播源结果
         uses: actions/upload-artifact@v4
         with:
           name: live-output
           path: |
             live/
+            live.json
             reports/live-status.json
           if-no-files-found: error
 
   music:
-    name: Process music plugins
+    name: 处理音乐插件
     needs: validate
     if: ${{ github.event_name == 'schedule' || inputs.music == true }}
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Process music plugins
+      - name: 处理音乐插件
         run: node scripts/sync-music.mjs
-      - name: Upload music output
+      - name: 上传音乐插件结果
         uses: actions/upload-artifact@v4
         with:
           name: music-output
@@ -80,64 +87,70 @@ jobs:
             plugins/music/
             reports/music-status.json
             index.json
+            music.json
           if-no-files-found: ignore
 
   tvbox:
-    name: Process TVBox configs
+    name: 处理 TVBox 配置
     needs: validate
     if: ${{ github.event_name == 'schedule' || inputs.tvbox == true }}
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Process TVBox configs
+      - name: 处理 TVBox 配置
         run: node scripts/sync-tvbox.mjs
-      - name: Upload TVBox output
+      - name: 上传 TVBox 配置结果
         uses: actions/upload-artifact@v4
         with:
           name: tvbox-output
           path: |
             sources/
+            tvbox.json
             reports/tvbox-status.json
           if-no-files-found: ignore
 
   publish:
-    name: Commit refreshed resources
+    name: 提交刷新后的资源
     needs: [live, music, tvbox]
     if: ${{ !cancelled() && (needs.live.result == 'success' || needs.music.result == 'success' || needs.tvbox.result == 'success') }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Download live output
+      - name: 下载直播源结果
         if: ${{ needs.live.result == 'success' }}
         uses: actions/download-artifact@v4
         with:
           name: live-output
           path: .
-      - name: Download music output
+      - name: 下载音乐插件结果
         if: ${{ needs.music.result == 'success' }}
         uses: actions/download-artifact@v4
         with:
           name: music-output
           path: .
-      - name: Download TVBox output
+      - name: 下载 TVBox 配置结果
         if: ${{ needs.tvbox.result == 'success' }}
         uses: actions/download-artifact@v4
         with:
           name: tvbox-output
           path: .
-      - name: Validate merged repository
+      - name: 校验合并后的仓库
         run: node scripts/validate.mjs
-      - name: Commit changed resources
+      - name: 提交并推送资源变更
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -147,6 +160,9 @@ jobs:
           if [ -d plugins/music ]; then git add plugins/music; fi
           if [ -d sources ]; then git add sources; fi
           git add index.json
+          git add live.json
+          git add music.json
+          git add tvbox.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

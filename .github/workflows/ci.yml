@@ -1,4 +1,4 @@
-name: CI
+name: 仓库校验
 
 on:
   push:
@@ -15,12 +15,14 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate repository files
+    name: 校验仓库文件
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Validate plugins, curated catalogs, live lists and configs
+      - name: 校验插件、Le优选目录、直播源和配置
         run: node scripts/validate.mjs

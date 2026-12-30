@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { buildIndexEntry, buildLeTVPlugin, extractMusicFreeMeta, sha256Hex } from "./lib/musicfree.mjs";
+import { buildMusicAggregate, writeAggregate } from "./lib/aggregate.mjs";
 
 const ROOT = process.cwd();
 const CONFIG_PATH = path.join(ROOT, "config/music-sources.json");
@@ -204,6 +205,8 @@ async function main() {
       process.exitCode = 1;
     }
   }
+
+  writeAggregate(ROOT, "music.json", buildMusicAggregate(ROOT));
 
   report.files = existsSync(PLUGIN_DIR)
     ? readdirSync(PLUGIN_DIR).filter((name) => name.endsWith(".js")).sort()

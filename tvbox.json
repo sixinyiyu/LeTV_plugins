@@ -1,0 +1,70 @@
+{
+  "desc": "聚合 TVBox 配置：TVBox 源（szyyds x） / TVBox 源（ztha GYCK） / TVBox 源（Lightconer 单仓聚合） / TVBox 源（qist jsm） / TVBox 源（anbola clean） / TVBox 源（hebijunge 影视推荐） / TVBox 源（hebijunge yingcang 影视推荐） / TVBox 源（hebijunge fongmi 影视推荐） / TVBox 源（hebijunge ok 影视推荐） / TVBox 源（hebijunge picktv 影视推荐） / TVBox 源（hebijunge zyplayer 影视推荐） / TVBox 源（hebijunge marcomovie 影视推荐） / TVBox 源（hebijunge catvod global c5）",
+  "items": [
+    {
+      "name": "TVBox 源（szyyds x）",
+      "url": "sources/szyyds-x.json",
+      "digest": "sha256:63ebe2ce19218fbb716c3f34c0804abfffc12acf221d2947efe75aed3b7be4ee"
+    },
+    {
+      "name": "TVBox 源（ztha GYCK）",
+      "url": "sources/ztha-gyck.json",
+      "digest": "sha256:d639b1aaa05e43512e6217a6f3930cc26eba270fc412c2b96cf8f629f3b94952"
+    },
+    {
+      "name": "TVBox 源（Lightconer 单仓聚合）",
+      "url": "sources/lightconer-merged.json",
+      "digest": "sha256:eb6cd8777437accded75519537c87bc11b2dfca67afc8b100ef9923a7c7c4cae"
+    },
+    {
+      "name": "TVBox 源（qist jsm）",
+      "url": "sources/qist-jsm.json",
+      "digest": "sha256:408a9343d58e0bec304776d633c7a406d93cdbbf21324ead10eeb0d25abb94a7"
+    },
+    {
+      "name": "TVBox 源（anbola clean）",
+      "url": "sources/anbola-clean.json",
+      "digest": "sha256:7f90598966e1c8358a0eb3ca5a6c84578a47b14c10aa0d9094a7d9b2e015b1b3"
+    },
+    {
+      "name": "TVBox 源（hebijunge 影视推荐）",
+      "url": "sources/hebijunge-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge yingcang 影视推荐）",
+      "url": "sources/hebijunge-yingcang-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge fongmi 影视推荐）",
+      "url": "sources/hebijunge-fongmi-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge ok 影视推荐）",
+      "url": "sources/hebijunge-ok-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge picktv 影视推荐）",
+      "url": "sources/hebijunge-picktv-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge zyplayer 影视推荐）",
+      "url": "sources/hebijunge-zyplayer-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge marcomovie 影视推荐）",
+      "url": "sources/hebijunge-marcomovie-video-recommended.json",
+      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+    },
+    {
+      "name": "TVBox 源（hebijunge catvod global c5）",
+      "url": "sources/hebijunge-catvod-global-c5.json",
+      "digest": "sha256:948f5605e1790d69ea726f50d5b690b3b7c149c51ad64bda86a117e013dfd63e"
+    }
+  ]
+}
