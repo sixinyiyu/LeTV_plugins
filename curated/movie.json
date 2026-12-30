@@ -4,9 +4,205 @@
   "name": "LeTV 优选",
   "version": 2,
   "language": "zh-CN",
-  "description": "LeTV 优选频道：覆盖纪录片、动漫、人文历史、经典动画与高分剧集。",
+  "description": "LeTV 优选频道：覆盖纪录片、动漫、人文历史、经典电影与课堂音乐。",
   "updatedAt": "2026-12-30",
   "channels": [
+    {
+      "id": "home",
+      "title": "首页",
+      "icon": "home",
+      "subjects": [
+        {
+          "id": "word-of-mouth",
+          "title": "口碑榜",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-word-of-mouth",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-37116446",
+                "db-26766869"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "high-score-anime",
+          "title": "高分动漫精选",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-high-score-anime",
+              "widgetType": "video",
+              "itemIds": [
+                "db-1817169",
+                "my-14556",
+                "my-60792",
+                "my-123",
+                "my-1228",
+                "db-27042405",
+                "db-3335371",
+                "db-1300505",
+                "db-1431685"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "decisive-battles",
+          "title": "大决战系列",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-decisive-battles",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-1424552",
+                "db-1424551",
+                "db-1307729"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "classic-films",
+          "title": "老电影",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-classic-films",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-1294007",
+                "db-1300894",
+                "db-1306506",
+                "db-1308038",
+                "db-1307766",
+                "db-1292330",
+                "db-1305103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fresh-indie",
+          "title": "小清新",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-fresh-indie",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-4739952",
+                "db-5960606",
+                "db-1292215"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "koreeda-films",
+          "title": "阅读 · 是枝裕和",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-koreeda-films",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-27622447",
+                "db-25895901",
+                "db-1292337",
+                "db-2222996",
+                "db-26694988"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hidden-documentaries",
+          "title": "冷门纪录片",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-hidden-documentaries",
+              "widgetType": "video",
+              "itemIds": [
+                "db-34447335",
+                "db-1761172",
+                "db-30336875"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jp-kr-films",
+          "title": "精选电影 · 日韩",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-jp-kr-films",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-25814705",
+                "db-25814707",
+                "db-1292286",
+                "db-3011091",
+                "db-1293359",
+                "db-1292220",
+                "db-26259677",
+                "db-4268598"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "western-classics",
+          "title": "精选老电影 · 欧美篇",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-western-classics",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-1293839",
+                "db-1301753"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "classroom-english-songs",
+          "title": "课堂经典欧美歌曲",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-classroom-english-songs",
+              "widgetType": "music",
+              "itemIds": [
+                "music-my-love",
+                "music-big-big-world",
+                "music-yesterday-once-more",
+                "music-seasons-in-the-sun",
+                "music-sometimes",
+                "music-take-me-home-country-roads",
+                "music-pretty-boy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "jitui-dabao",
       "title": "鸡腿大宝",
@@ -197,8 +393,7 @@
               "itemIds": [
                 "my-1313620",
                 "my-314690",
-                "db-35259293",
-                "manual-xiaokonglong-bobi"
+                "db-35259293"
               ]
             }
           ]
@@ -351,6 +546,16 @@
               "widgetType": "tv",
               "itemIds": [
                 "db-7065168",
+                "db-11636402",
+                "db-24700696",
+                "db-25890096",
+                "db-26588676",
+                "db-26947873",
+                "db-30157139",
+                "db-34801559",
+                "db-35488810",
+                "db-35954709",
+                "db-38359420",
                 "db-3991933"
               ]
             }
@@ -413,7 +618,7 @@
       "kind": "tv",
       "title": "风味人间",
       "year": 2018,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://p0.pipi.cn/basicdata/54ecded706d0e12ff7b535a04a9a37e088700.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
         "纪录片",
@@ -432,7 +637,7 @@
       "kind": "tv",
       "title": "早餐中国",
       "year": 2019,
-      "rating": 8.0,
+      "rating": 8,
       "poster": "https://p0.pipi.cn/basicdata/54ecde2fb120e17e1251ba716f8d67d9c1767.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
         "纪录片",
@@ -664,8 +869,47 @@
         "日本"
       ],
       "ids": {
-        "maoyan": "1228"
-      }
+        "maoyan": "1228",
+        "douban": "1291583"
+      },
+      "originalTitle": "天空の城ラピュタ",
+      "overview": "古老帝国拉普达是一座漂浮在空中的巨大的机器岛，传说那里已经无人居住，蕴藏着巨大的财富。因此，无论军方还是海盗，都在找寻着这座传说中的飞行岛。\n矿工巴鲁这天偶遇拉普达继承人希达，两人一见如故。因为希达身上有找寻拉普达帝国的重要物件飞行石，军方和海盗两帮人马都在追杀希达。巴鲁带着希达一起逃亡，最终都没有逃出军方的手中，希达被军队掳走了。\n为救朋友，只能选择与海盗合作。巴鲁与海盗成功救出了希达，同时，他们也发现了军方的邪恶计划。为了阻止军方邪恶计划的实施，他们和海盗一起踏上了寻找拉普达之旅。",
+      "runtime": "125分钟",
+      "directors": [
+        "宫崎骏"
+      ],
+      "cast": [
+        {
+          "name": "田中真弓"
+        },
+        {
+          "name": "横泽启子"
+        },
+        {
+          "name": "初井言荣"
+        },
+        {
+          "name": "寺田农"
+        },
+        {
+          "name": "常田富士男"
+        },
+        {
+          "name": "永井一郎"
+        },
+        {
+          "name": "糸博"
+        },
+        {
+          "name": "鹫尾真知子"
+        }
+      ],
+      "aliases": [
+        "天空之城拉普他",
+        "空中城堡拉普他",
+        "Tenkû no shiro Rapyuta",
+        "Laputa: Castle in the Sky"
+      ]
     },
     {
       "id": "my-123",
@@ -685,7 +929,31 @@
       "originalTitle": "となりのトトロ",
       "ids": {
         "maoyan": "123"
-      }
+      },
+      "overview": "小月和小梅姐妹随父亲搬到乡间居住，母亲因病住院。在这段等待母亲康复的日子里，她们在森林中遇见了只有孩子才能看见的龙猫，并经历了一段温暖而奇妙的夏日冒险。",
+      "runtime": "86分钟",
+      "directors": [
+        "宫崎骏"
+      ],
+      "cast": [
+        {
+          "name": "日高法子"
+        },
+        {
+          "name": "坂本千夏"
+        },
+        {
+          "name": "糸井重里"
+        },
+        {
+          "name": "岛本须美"
+        }
+      ],
+      "aliases": [
+        "となりのトトロ",
+        "My Neighbor Totoro",
+        "龙猫"
+      ]
     },
     {
       "id": "my-1212",
@@ -730,7 +998,7 @@
       "kind": "movie",
       "title": "红辣椒",
       "year": 2006,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://p0.pipi.cn/mediaplus/bigdata_mmdb_mmdbtask/0fa3345c4eae325b2872a9fa3db11ef974aae.jpg?imageMogr2/thumbnail/2500x2500%3E",
       "genres": [
         "剧情"
@@ -975,8 +1243,43 @@
       ],
       "originalTitle": "The Monkey King",
       "ids": {
-        "maoyan": "14556"
-      }
+        "maoyan": "14556",
+        "douban": "1418019"
+      },
+      "overview": "话说在东土傲来国有一座花果山，山上有一尊石猴吸收日精月华化身为一只神猴（邱岳峰 音），统领着山中的猴子猴孙。为求得一件称心的宝贝，神猴孙大圣潜入龙宫，强硬求来大禹治水时的定海神针如意金箍棒。东海龙王（毕克 音）心有不甘，于是上天将此事诉诸玉帝（富润生 音）。玉皇大帝命令太白金星（尚华 音）下界招安，许以爵位。不知有诈的孙大圣欣然前往，却发现只是负责养马的弼马温。得知受骗的猴王反下天庭，与天兵天将在花果山展开大战……\n本片根据古典名著《西游记》中的故事改编，前后历时4年创作，并荣获1962年捷克斯洛伐克卡罗维发利国际电影节短片特别奖、1978年英国伦敦国际电影节年度杰出电影奖、1982年厄瓜多尔第四届国际儿童电影节三等奖、第二届中国电影“百花奖”最佳美术片奖。",
+      "runtime": "113分钟",
+      "directors": [
+        "万籁鸣"
+      ],
+      "cast": [
+        {
+          "name": "邱岳峰"
+        },
+        {
+          "name": "富润生"
+        },
+        {
+          "name": "毕克"
+        },
+        {
+          "name": "尚华"
+        },
+        {
+          "name": "于鼎"
+        },
+        {
+          "name": "李梓"
+        },
+        {
+          "name": "刘广宁"
+        }
+      ],
+      "aliases": [
+        "大闹天宫 上下集",
+        "The Monkey King",
+        "Havoc in Heaven",
+        "Uproar in Heaven"
+      ]
     },
     {
       "id": "my-626",
@@ -1314,7 +1617,31 @@
       "originalTitle": "おまえうまそうだな",
       "ids": {
         "maoyan": "60792"
-      }
+      },
+      "overview": "一只食草恐龙妈妈在河边捡到一颗霸王龙蛋，将其孵化并抚养长大，取名哈特。得知自己身世的哈特离开家人独自生活，后来遇到一只刚孵化的食草小恐龙，被误认为爸爸，从而踏上守护与寻找亲情的旅程。",
+      "runtime": "89分钟",
+      "directors": [
+        "藤森雅也"
+      ],
+      "cast": [
+        {
+          "name": "山口胜平"
+        },
+        {
+          "name": "爱河里花子"
+        },
+        {
+          "name": "加藤清史郎"
+        },
+        {
+          "name": "原田知世"
+        }
+      ],
+      "aliases": [
+        "おまえうまそうだな",
+        "You Are Umasou",
+        "Heart and Yummie"
+      ]
     },
     {
       "id": "my-1515448",
@@ -1523,24 +1850,6 @@
       }
     },
     {
-      "id": "manual-xiaokonglong-bobi",
-      "kind": "tv",
-      "title": "小恐龙波比",
-      "year": 2020,
-      "genres": [
-        "动画",
-        "儿童",
-        "益智"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "poster": "https://bdcdn.littlebobby.com.cn/Public/images/bobi.jpg",
-      "backdrop": "https://bdcdn.littlebobby.com.cn/32c9e9614c465c7bd611384ee744dfcf.png",
-      "overview": "《小恐龙波比》是一部针对3-9岁儿童生活、学习、成长的系列动画片。主人公波比是一只总是背着小书包、戴着护目镜的小恐龙，他和朋友们在天晴小镇彩虹幼儿园里一起游戏、探索，遇到困难时总能一起商量解决。",
-      "episodeCount": 78
-    },
-    {
       "id": "manual-she-wo-qi-shui",
       "kind": "tv",
       "title": "“蛇”我其谁",
@@ -1688,7 +1997,7 @@
       "kind": "tv",
       "title": "恶作剧之吻",
       "year": 2005,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1981190495.jpg",
       "genres": [
         "喜剧",
@@ -2079,7 +2388,7 @@
       "kind": "tv",
       "title": "鹿鼎记",
       "year": 1998,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2540179137.jpg",
       "genres": [
         "剧情",
@@ -2134,7 +2443,7 @@
       "kind": "tv",
       "title": "创世纪",
       "year": 1999,
-      "rating": 9.0,
+      "rating": 9,
       "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2540180375.jpg",
       "genres": [
         "剧情"
@@ -2685,7 +2994,7 @@
     {
       "id": "db-7065168",
       "kind": "tv",
-      "title": "孤独的美食家",
+      "title": "孤独的美食家 第一季",
       "year": 2012,
       "rating": 9.1,
       "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2135619843.jpg",
@@ -2957,6 +3266,2436 @@
       ],
       "ids": {
         "douban": "4888230"
+      }
+    },
+    {
+      "id": "music-beethoven-symphony5",
+      "kind": "music",
+      "title": "Symphony No. 5 in C minor, 1st movement",
+      "artist": "Ludwig van Beethoven",
+      "album": "Symphony No. 5",
+      "artwork": "https://www.mfiles.co.uk/composers/ludwig-van-beethoven-portrait.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/Beethoven-Symphony5-1.mp3"
+    },
+    {
+      "id": "music-beethoven-moonlight",
+      "kind": "music",
+      "title": "Moonlight Sonata, 1st movement",
+      "artist": "Ludwig van Beethoven",
+      "album": "Piano Sonata No. 14",
+      "artwork": "https://www.mfiles.co.uk/composers/ludwig-van-beethoven-portrait.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/moonlight-movement1.mp3"
+    },
+    {
+      "id": "music-beethoven-fur-elise",
+      "kind": "music",
+      "title": "Für Elise",
+      "artist": "Ludwig van Beethoven",
+      "album": "Bagatelle No. 25",
+      "artwork": "https://www.mfiles.co.uk/composers/ludwig-van-beethoven-portrait.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/fur-elise.mp3"
+    },
+    {
+      "id": "music-mozart-symphony40",
+      "kind": "music",
+      "title": "Symphony No. 40 in G minor, 1st movement",
+      "artist": "Wolfgang Amadeus Mozart",
+      "album": "Symphony No. 40",
+      "artwork": "https://www.mfiles.co.uk/composers/wolfgang-amadeus-mozart-portrait-1770-sml.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/mozart-symphony40-1.mp3"
+    },
+    {
+      "id": "music-mozart-piano-concerto21",
+      "kind": "music",
+      "title": "Piano Concerto No. 21, 2nd movement",
+      "artist": "Wolfgang Amadeus Mozart",
+      "album": "Piano Concerto No. 21",
+      "artwork": "https://www.mfiles.co.uk/composers/wolfgang-amadeus-mozart-portrait-1770-sml.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/mozart-piano-concerto-21-2-elvira-madigan.mp3"
+    },
+    {
+      "id": "music-vivaldi-winter",
+      "kind": "music",
+      "title": "Winter (The Four Seasons), Largo",
+      "artist": "Antonio Vivaldi",
+      "album": "The Four Seasons",
+      "artwork": "https://www.mfiles.co.uk/composers/antonio-vivaldi-painting.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/vivaldi-winter-2-violin-piano.mp3"
+    },
+    {
+      "id": "music-bach-cello-suite1",
+      "kind": "music",
+      "title": "Cello Suite No. 1, Prelude",
+      "artist": "Johann Sebastian Bach",
+      "album": "Cello Suite No. 1",
+      "artwork": "https://www.mfiles.co.uk/composers/bach-portrait-head.JPG",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/bach-cello-suite-no1-prelude.mp3"
+    },
+    {
+      "id": "music-chopin-nocturne-op9-no2",
+      "kind": "music",
+      "title": "Nocturne in E-flat major, Op. 9 No. 2",
+      "artist": "Frédéric Chopin",
+      "album": "Nocturnes",
+      "artwork": "https://www.mfiles.co.uk/composers/frederic-chopin-by-maria-wodzinska-sml.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/chopin-nocturne-op9-no2.mp3"
+    },
+    {
+      "id": "music-debussy-clair-de-lune",
+      "kind": "music",
+      "title": "Clair de Lune",
+      "artist": "Claude Debussy",
+      "album": "Suite Bergamasque",
+      "artwork": "https://www.mfiles.co.uk/composers/claude-debussy-photo-sml.jpg",
+      "url": "https://www.mfiles.co.uk/mp3-downloads/debussy-clair-de-lune.mp3"
+    },
+    {
+      "id": "db-37116446",
+      "kind": "movie",
+      "title": "给阿嬷的情书",
+      "year": 2026,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2931851430.jpg",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "潮汕阿嬷叶淑柔一直守着平淡的日子，安享晚年。孙子晓伟因债务缠身，瞒着家人远赴泰国，寻找传闻中的亿万富豪阿公郑木生。然而，晓伟最后却带回了一个震惊整个家族的消息：阿公早已不在人世，那个与阿嬷一直在书信中谈情说爱的，竟是一个陌生人。随着晓伟的调查，一段隐藏了半世纪的感情赫然袭来，击中了阿嬷的心。",
+      "runtime": "118分钟",
+      "directors": [
+        "蓝鸿春"
+      ],
+      "cast": [
+        {
+          "name": "李思潼"
+        },
+        {
+          "name": "王彦桐"
+        },
+        {
+          "name": "吴少卿"
+        },
+        {
+          "name": "郑润奇"
+        },
+        {
+          "name": "王晓慧"
+        },
+        {
+          "name": "赵曙光"
+        },
+        {
+          "name": "李德如"
+        },
+        {
+          "name": "李树浩"
+        }
+      ],
+      "aliases": [
+        "Dear You"
+      ],
+      "ids": {
+        "douban": "37116446"
+      }
+    },
+    {
+      "id": "db-26766869",
+      "kind": "movie",
+      "title": "鹬",
+      "year": 2016,
+      "rating": 9.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2388018826.jpg",
+      "originalTitle": "Piper",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "overview": "晨曦微茫的小岛上，海水轻柔俯视着纤尘不染的沙滩。伴随着浪花的涌动，浮游生物、海藻、海螺、扇贝等海洋生命搁浅在陆地之上，等待它们的则是饥肠辘辘的捕食者。矶鹬（sandpiper）三五成群，鸣叫着落在了湿漉漉的沙滩上，啄食着可口的扇贝。许是经过了多年的历练，每当新一波潮水涌过来时，它们便第一时间轻盈地躲开，绝不会沾湿半根羽毛。不远处的灌木丛里，一只破壳未久的小矶鹬窥伺着父母的一举一动。少顷，妈妈飞回巢穴，小家伙一如既往张开嘴巴等着喂食，不过妈妈似乎决意要让孩子独立，自顾自将扇贝肉吃到肚子里。没有办法，小矶鹬只能走向海边。然而海水是那么讨厌，一波一波扑向这个未谙世事的小家伙。这时，一个意外突然发生……\n本片为《海底总动员2》的贴片动画。",
+      "runtime": "6分03秒",
+      "directors": [
+        "艾伦·巴利拉罗"
+      ],
+      "aliases": [
+        "小鹬初登场(台)",
+        "派珀历险记",
+        "鸟瞰世界",
+        "鹞",
+        "Yù"
+      ],
+      "ids": {
+        "douban": "26766869"
+      }
+    },
+    {
+      "id": "db-1817169",
+      "kind": "tv",
+      "title": "邋遢大王奇遇记",
+      "year": 1987,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2520057783.jpg",
+      "genres": [
+        "动画",
+        "儿童"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "有一个外号邋遢大王的小男孩，他特别邋遢，不讲卫生，信奉“不干不净，吃了没病”。这天，鼠王想征服人类、称霸世界，于是想找个人来当他的细菌武器的试验品。鼠国密探看中了邋遢大王，因为只有他会吃不干净的东西，于是，邋遢大王喝了被老鼠下了药的橘子水后，身子变成了和老鼠一样大小，被老鼠密探骗到了老鼠王国！来到老鼠王国后，邋遢大王真正感到后悔了，想回家却又无奈被关了起来。幸好邋遢大王认识的好友小猫小狗把鼠博士准备在他身上做实验的换掉了，邋遢大王才逃过一劫。邋遢大王最终能否逃出鼠国？",
+      "runtime": "10分钟",
+      "episodeCount": 13,
+      "directors": [
+        "钱运达",
+        "阎善春"
+      ],
+      "cast": [
+        {
+          "name": "丁建华"
+        }
+      ],
+      "aliases": [
+        "Dirty King Adventure"
+      ],
+      "ids": {
+        "douban": "1817169"
+      }
+    },
+    {
+      "id": "db-27042405",
+      "kind": "movie",
+      "title": "大坏狐狸的故事",
+      "year": 2017,
+      "rating": 8.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2515632084.jpg",
+      "originalTitle": "Le Grand Méchant Renard et autres contes...",
+      "genres": [
+        "喜剧",
+        "动画",
+        "冒险"
+      ],
+      "countries": [
+        "法国",
+        "比利时"
+      ],
+      "overview": "电影分为三个可爱的小故事。\n一天，在风景怡人的农场里，小猪、兔子和鸭子见到了一个人类的小宝宝。负责护送小宝宝的鹈鹕拜托三只小动物将宝宝平安的送到他的人类母亲的手中，就这样，三只有些脱线的动物踏上了旅途。\n大坏狐狸一心想要将肥美的母鸡当做自己的盘中餐，无奈母鸡太过强大，狐狸根本不是她的对手。既然打不过母鸡，狐狸将“魔爪”伸向了母鸡正在孵的三枚鸡蛋，狐狸决定将这三只小鸡孵出来养大之后再把他们一一吃掉。然而，三只小鸡似乎将狐狸当成了他们的妈妈，亦以为他们自己也是狐狸。\n圣诞节就快要来了，农场里的动物们都欢天喜地的准备迎接圣诞老人的到来。然而，鸭子和兔子却在一场意外之中“杀死”的圣诞老人。",
+      "runtime": "83分钟",
+      "directors": [
+        "本杰明·雷内",
+        "帕特里克·英伯特"
+      ],
+      "cast": [
+        {
+          "name": "纪尧姆·达尔诺"
+        },
+        {
+          "name": "席琳·荣特"
+        },
+        {
+          "name": "达米安·维特卡"
+        },
+        {
+          "name": "安托万·苏姆斯基"
+        },
+        {
+          "name": "卡梅尔·阿卜德萨多克"
+        },
+        {
+          "name": "克里斯多夫·勒莫因"
+        },
+        {
+          "name": "纪尧姆·布谢德"
+        },
+        {
+          "name": "鲍里斯·雷林格"
+        }
+      ],
+      "aliases": [
+        "谁是大坏狐(台)",
+        "坏蛋狐狸的故事(港)",
+        "大坏狐狸的动物童话",
+        "大坏狐狸与其他童话",
+        "大坏狐狸与其他故事",
+        "The Big Bad Fox and Other Tales..."
+      ],
+      "ids": {
+        "douban": "27042405"
+      }
+    },
+    {
+      "id": "db-1300505",
+      "kind": "movie",
+      "title": "鹬蚌相争",
+      "year": 1984,
+      "rating": 8.2,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2608336611.jpg",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "本美术片为水墨动画片，改编自《战国策•燕策》中的寓言故事“鹬蚌相持”，拍竣荣获多个国际奖项，包括1984年第34届（西）柏林国际电影节最佳短片银熊奖等。\n老渔翁在湖中钓鱼时，先后被鹬和蚌吸引，想将它们捕获，没有成功。翠鸟口中的鱼被鹬夺去，它又找到一条蚯蚓，不想又被蚌抢走，蚌正欲食用，哪知又被看准时机下手的鹬吞下肚。后来，鹬捉来一条鱼儿走到蚌身旁欲赔礼，蚌不理它这一套，相反进行了报复，鹬蚌开始大打出手，老渔翁在一旁看得乐开了花。",
+      "runtime": "10分钟",
+      "directors": [
+        "胡进庆"
+      ],
+      "cast": [
+        {
+          "name": "陆汝浩"
+        }
+      ],
+      "aliases": [
+        "Snipe -Clam Grapple"
+      ],
+      "ids": {
+        "douban": "1300505"
+      }
+    },
+    {
+      "id": "db-1431685",
+      "kind": "movie",
+      "title": "猴子捞月",
+      "year": 1981,
+      "rating": 8.2,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2609857589.jpg",
+      "genres": [
+        "动画",
+        "短片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "一群猴子在森林中各自玩耍时，蓝猴抬头看到了又圆又亮的月亮，梦想拥有它，于是吹了一声口哨把大伙召来，它们采用接竹竿的形式摘起月亮来，无奈竹竿接再长，月亮仍高高在上。黄猴看到井水中月亮的倒影时，也兴奋地吹起口哨召来大伙，蓝猴搔搔脑袋再生一计，大伙又一个接一个倒挂金钩捞起月亮来，可是月亮果然被捞进脸盆里时，它们又为谁拥有它打起架来，结果，脸盆落地，月亮“碎”成一片，真应了“水中捞月一场空”。\n值得一提的是，导演周克勤针对儿童观赏的心理特点，采用“简单、明快、生动、有趣”的样式格调和具有中国民间水墨拉毛的猴子造型，这让该动画片在今天看来，也不失强烈的儿童情趣。",
+      "runtime": "11分钟",
+      "directors": [
+        "周克勤"
+      ],
+      "aliases": [
+        "Fishing the Moon from the Pool"
+      ],
+      "ids": {
+        "douban": "1431685"
+      }
+    },
+    {
+      "id": "db-1424552",
+      "kind": "movie",
+      "title": "大决战之辽沈战役",
+      "year": 1991,
+      "rating": 9.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2461997775.jpg",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "1945年8月，日本帝国主义宣布投降，饱经战乱之苦的中华民族在短暂的胜利喜悦过后，即将迎来决定民族命运的重要时刻。随着蒋介石（赵恒多 饰）撕毁停战协定，国共两党内战全面爆发。经过两年的正面对决，国共双方的差距逐渐缩小，战局终于迎来决定性的时刻。1948年初，毛泽东（古月 饰）、周恩来、任弼时等共产党重要领导人离开陕北根据地，与刘少奇、朱德率领的中央工作委员会在河北会合。经过一番审慎的考量与讨论，领导人们命令林彪（马绍信 饰）所率领的五十万东北野战军全面发起夺取东北辽沈战役。对东北去留举棋不定的蒋介石被迫应战，中华民族的命运之战拉开序幕……\n本片为中国共产党诞生七十周年纪念作品，是大决战三部曲的第一部。",
+      "runtime": "222分钟",
+      "directors": [
+        "李俊",
+        "杨光远"
+      ],
+      "cast": [
+        {
+          "name": "古月"
+        },
+        {
+          "name": "苏林"
+        },
+        {
+          "name": "赵恒多"
+        },
+        {
+          "name": "吴志远"
+        },
+        {
+          "name": "路希"
+        },
+        {
+          "name": "秦昭"
+        },
+        {
+          "name": "谢钢"
+        },
+        {
+          "name": "陈学刚"
+        }
+      ],
+      "aliases": [
+        "大决战第一部：辽沈战役",
+        "Decisive Engagement: The Liaoxi Shenyang Campaign"
+      ],
+      "ids": {
+        "douban": "1424552"
+      }
+    },
+    {
+      "id": "db-1424551",
+      "kind": "movie",
+      "title": "大决战之淮海战役",
+      "year": 1991,
+      "rating": 9.1,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2529748124.jpg",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "1948年9—10月间，辽沈战役和济南战役相继胜利，标志着解放战争决定性转折点的到来。在此危急关头，蒋介石（赵恒多 饰）紧急调配旗下三个兵团17万人的优势兵力固守中原，同年11月，华东野战军向黄百韬（许还山 饰）兵团发动攻击，最大规模的淮海战役正式打响。地下党员何张防线的临场起义，为时间占下风的粟裕（谢伟才 饰）赢得战机，顺利切断了黄百韬的退路。在此之后，国共双方调兵遣将，各逞其能，中原战场顿时变成规模宏大、破坏力极强的巨大漩涡，淮海战役朝向令人始料未及的规模迅速扩大。这是一场决定中华民族命运的关键战役，势将永远载入史册……\n本片为中国共产党诞生七十周年纪念作品，是大决战三部曲的第二部。",
+      "runtime": "219分钟",
+      "directors": [
+        "李俊",
+        "蔡继渭",
+        "韦廉",
+        "杨光远",
+        "景慕逵",
+        "翟俊杰"
+      ],
+      "cast": [
+        {
+          "name": "古月"
+        },
+        {
+          "name": "苏林"
+        },
+        {
+          "name": "卢奇"
+        },
+        {
+          "name": "傅学诚"
+        },
+        {
+          "name": "刘锡田"
+        },
+        {
+          "name": "谢伟才"
+        },
+        {
+          "name": "鲍海鸣"
+        },
+        {
+          "name": "吴志远"
+        }
+      ],
+      "aliases": [
+        "大决战第二部：淮海战役",
+        "淮海战役",
+        "Decisive Engagement: Huai-hai Campaign"
+      ],
+      "ids": {
+        "douban": "1424551"
+      }
+    },
+    {
+      "id": "db-1307729",
+      "kind": "movie",
+      "title": "大决战之平津战役",
+      "year": 1992,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2523612693.jpg",
+      "genres": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "20世纪40年代末，古老的中华民族迎来了决定命运的重要时刻。国共两党的抗争进入攻坚阶段，辽沈战役和淮海战役后，蒋介石（赵恒多 饰）受到极大触动，意图撤回华北六十万国军进入淮海，构筑一条坚固的江淮防线。在此危急关头，毛泽东主席（古月 饰）在西柏坡发出指令，授意林彪（马绍信 饰）率领东北野战军秘密跨越长城，会同聂荣臻的华北野战军发起平津战役，分割傅作义（李定保 饰）军团以作各个歼灭。傅一面婉拒美国势力入住华北的请求，一面说服总统打消军队南撤的念头，顺利在华北取得空前的权力。谁知在此期间，解放军已悄悄完成对平津的包围。傅作义感到大势已去，决定通过身为共产党员的女儿冬菊（陈红梅 饰）与对手和谈。只是和平的果实来之不易，在此之前还要经受更多的考验……\n本片为中国共产党诞生七十周年纪念作品，是大决战三部曲的第三部。",
+      "runtime": "218分钟",
+      "directors": [
+        "李俊",
+        "韦廉"
+      ],
+      "cast": [
+        {
+          "name": "古月"
+        },
+        {
+          "name": "苏林"
+        },
+        {
+          "name": "马绍信"
+        },
+        {
+          "name": "鲁继先"
+        },
+        {
+          "name": "史崇仁"
+        },
+        {
+          "name": "赵恒多"
+        },
+        {
+          "name": "李定保"
+        },
+        {
+          "name": "吉叶墨"
+        }
+      ],
+      "aliases": [
+        "大决战第三部：平津战役",
+        "平津战役",
+        "Decisive Engagement: Beiping Tianjin Campaign"
+      ],
+      "ids": {
+        "douban": "1307729"
+      }
+    },
+    {
+      "id": "db-1294007",
+      "kind": "movie",
+      "title": "我的父亲母亲",
+      "year": 1999,
+      "rating": 8.2,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p871456694.jpg",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "一个男子（孙红雷饰）得知父亲去世的消息后回到家乡，年迈的母亲说起和父亲的往事。\n30多年前，城市青年骆长余（郑昊饰）从师范学校毕业后自愿来到了三合屯当小学教师，方圆十几里出了名的美人招娣（章子怡饰）暗自喜欢上了他，从此少女的心便不再安宁。由于学校还未盖好，村里人给建学校的人送“公饭”，招娣换着样儿做好饭菜，特意用一个青瓷碗盛好送去，满心希望教师能吃上她做的饭菜。后来骆长余终于知道了青瓷碗，明白了姑娘的心事，二人由此迸出了爱情的火花。\n学校建好了，听到教室里的念书声，招娣觉得那是有生以来最好听的声音。到后来，村里已经没有人再听了，只有招娣还听，一听就是四十多年……",
+      "runtime": "89分钟",
+      "directors": [
+        "张艺谋"
+      ],
+      "cast": [
+        {
+          "name": "章子怡"
+        },
+        {
+          "name": "郑昊"
+        },
+        {
+          "name": "孙红雷"
+        },
+        {
+          "name": "李滨"
+        },
+        {
+          "name": "嵇波"
+        },
+        {
+          "name": "宋运成"
+        },
+        {
+          "name": "张钟熙"
+        }
+      ],
+      "aliases": [
+        "The Road Home",
+        "My Father and Mother"
+      ],
+      "ids": {
+        "douban": "1294007"
+      }
+    },
+    {
+      "id": "db-1300894",
+      "kind": "movie",
+      "title": "城南旧事",
+      "year": 1983,
+      "rating": 9.1,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2579147845.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "本片根据林海音的同名短篇小说改编。\n小女孩林英子（沈洁 饰）住在五十年前的北京南城，在他们家院子附近住着一个疯女人秀珍（张闽 饰），秀珍的丈夫因参与学生运动被杀，孩子也不知所踪，因此落下了疯病，时常把英子当做自己的孩子“小桂子”看待，英子也喜欢秀珍，答应帮她找回小桂子。英子有个苦命的小伙伴妞儿，学戏时常遭干爹打骂，英子偶然发现妞儿有小桂子的胎记，帮助她们母女相认。英子上小学后，一家人搬到了厂甸。在家门口荒废的院落里，英子发现了一个小偷（张丰毅 饰）藏赃的草堆，小偷为了供弟弟读书只得干不光彩的勾当，英子却不把他看作是坏人。不久，女佣宋妈返乡，父亲去世，英子的童年，彷佛一下结束了……",
+      "runtime": "88分钟",
+      "directors": [
+        "吴贻弓"
+      ],
+      "cast": [
+        {
+          "name": "沈洁"
+        },
+        {
+          "name": "张丰毅"
+        },
+        {
+          "name": "张闽"
+        },
+        {
+          "name": "郑振瑶"
+        },
+        {
+          "name": "严翔"
+        },
+        {
+          "name": "田春奎"
+        },
+        {
+          "name": "史原"
+        },
+        {
+          "name": "徐才根"
+        }
+      ],
+      "aliases": [
+        "My Memories of Old Beijing",
+        "South of the old"
+      ],
+      "ids": {
+        "douban": "1300894"
+      }
+    },
+    {
+      "id": "db-1306506",
+      "kind": "movie",
+      "title": "阿Q正传",
+      "year": 1981,
+      "rating": 8.8,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2700219205.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "身形猥琐、其貌不扬的阿Q（严顺开 饰）是未庄一个靠打短工度日的小人物。他家徒四壁，穷得连姓都没有。虽然如此，阿Q却始终自我感觉良好，或瞧不起装模作样的假洋鬼子，或与地主赵太爷攀亲。当然换来的往往不是尊敬，而是鄙夷甚至一顿毒打。好在阿Q有着一套自我安慰的“精神胜利法”，所以肉体上吃亏的他最终能在精神上得到满足。自从被赵太爷打和调戏吴妈受罚之后，阿Q的日子愈加难过。万般无奈之下，他只得进城谋求生路。阴差阳错的一些事，竟让阿Q在未庄人眼里成了手握重权的革命党，这个憋屈半辈子的小人物总算暂时抖了起来……\n根据鲁迅同名小说改编，并荣获瑞士第2届国际喜剧电影节最佳男演员奖。",
+      "runtime": "121分钟",
+      "directors": [
+        "岑范"
+      ],
+      "cast": [
+        {
+          "name": "严顺开"
+        },
+        {
+          "name": "王苏娅"
+        },
+        {
+          "name": "李纬"
+        },
+        {
+          "name": "孙道临"
+        },
+        {
+          "name": "李定保"
+        },
+        {
+          "name": "六小龄童"
+        },
+        {
+          "name": "温锡莹"
+        },
+        {
+          "name": "梁明"
+        }
+      ],
+      "aliases": [
+        "The True Story of Ah Q"
+      ],
+      "ids": {
+        "douban": "1306506"
+      }
+    },
+    {
+      "id": "db-1308038",
+      "kind": "movie",
+      "title": "牧马人",
+      "year": 1982,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2517627958.jpg",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "1970年代末，在西北敕勒川牧场做了小半辈子牧马人的小学教师许灵均（朱时茂）一路风尘来到北京饭店，与30年未曾谋面的父亲、旅美华侨企业家许景由（刘琼）见面。当年，追求个人自由的许景由无法忍受与妻子的错误婚姻，丢下妻儿去了美国。此次归来，他有心带许灵均回美国继承事业。\n交谈中，许灵均不认为将自己融在集体中、时时以国家利益为重的行为是思想陈旧的表现，对于父亲的舒适生活，他并不艳羡。\n回顾自己几十年来所走的道路，虽有幼年成为弃儿、青年被打成右派下放牧场的悲惨经历，却也数次从牧区质朴、善良的乡民身上感受到人间温情，而在艰难岁月中与四川苦命女李秀芝（丛珊）结为夫妻后，许灵均更是尝到苦尽甘来的心酸与甜美。他认为，国家在好不容易迈过“文革”这个大坎之后，个人更应该同亲朋一起，不离不弃地跟着她走向新生。",
+      "runtime": "99分钟",
+      "directors": [
+        "谢晋"
+      ],
+      "cast": [
+        {
+          "name": "朱时茂"
+        },
+        {
+          "name": "丛珊"
+        },
+        {
+          "name": "刘琼"
+        },
+        {
+          "name": "牛犇"
+        },
+        {
+          "name": "雷仲谦"
+        },
+        {
+          "name": "奇梦石"
+        },
+        {
+          "name": "陈肖依"
+        },
+        {
+          "name": "虞桂春"
+        }
+      ],
+      "aliases": [
+        "The Herdsman"
+      ],
+      "ids": {
+        "douban": "1308038"
+      }
+    },
+    {
+      "id": "db-1307766",
+      "kind": "movie",
+      "title": "那山那人那狗",
+      "year": 1999,
+      "rating": 8.8,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p798810224.jpg",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "儿子（刘烨）高考落榜不得已回到大山中的家后，做了大半辈子山村邮递员的父亲（滕汝骏）提前退休，安排儿子接下自己的工作。儿子上班第一天，父亲千叮咛万嘱咐之后仍不放心，带上长年在其左右的忠实老狗决定陪儿子再走一趟送信之旅。\n起初，父子两人因为长期隔膜只默默走路，渐渐地，通过与不同村民尤其一个漂亮女孩（陈好）的接触，两人渐渐打开话匣，对彼此有了深一层的认识和了解。秀美如画的风景中，儿子慢慢明白了父亲工作的辛苦和意义，父亲也渐渐体会到他二十几年来对家庭的亏欠。",
+      "runtime": "93分钟",
+      "directors": [
+        "霍建起"
+      ],
+      "cast": [
+        {
+          "name": "滕汝骏"
+        },
+        {
+          "name": "刘烨"
+        },
+        {
+          "name": "赵秀丽"
+        },
+        {
+          "name": "陈好"
+        },
+        {
+          "name": "龚业珩"
+        },
+        {
+          "name": "党浩予"
+        }
+      ],
+      "aliases": [
+        "那山、那人、那狗",
+        "那山，那人，那狗",
+        "Postmen In The Mountains"
+      ],
+      "ids": {
+        "douban": "1307766"
+      }
+    },
+    {
+      "id": "db-1292330",
+      "kind": "movie",
+      "title": "恋恋风尘",
+      "year": 1986,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p743473590.jpg",
+      "originalTitle": "戀戀風塵",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "中国台湾"
+      ],
+      "overview": "初中毕业后，因家境不许，15岁的农村少年阿远（王晶文）放弃学业来台北做事，初尝人生的辛苦，却仍为自己的理想努力着。一年后，阿远青梅竹马的恋人阿云（辛树芬）也来到台北，了解到现实的台北同阿远信里所描述的，是两个世界。可是困顿的环境并没减少他们的快乐，因为他们拥有彼此。\n阿远服兵役时，因为有每日抵达的书信，孤身在台北的阿云起初并没感到有多孤独。然而日子久了，遥远恋人的纸上诉情总比不过现实生活中鲜活男孩的低声耳语，加上对未来怀有的恐慌，阿云在阿远退伍前选择了嫁作他人妇。伤心虽有，阿远也只能选择抑压。",
+      "runtime": "109分钟",
+      "directors": [
+        "侯孝贤"
+      ],
+      "cast": [
+        {
+          "name": "李天禄"
+        },
+        {
+          "name": "辛树芬"
+        },
+        {
+          "name": "王晶文"
+        },
+        {
+          "name": "柯宇纶"
+        }
+      ],
+      "aliases": [
+        "Dust in the Wind"
+      ],
+      "ids": {
+        "douban": "1292330"
+      }
+    },
+    {
+      "id": "db-1305103",
+      "kind": "movie",
+      "title": "四渡赤水",
+      "year": 1983,
+      "rating": 8.9,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2529754358.jpg",
+      "genres": [
+        "战争"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "遵义会议以后，确定了毛泽东（古月 饰）在红军中的领导地位。1935年1月，正是南方一年中最湿冷的季节，长途跋涉的红军来到赤水河边。前后有敌人的夹击，毛泽东与周恩来（苏林 饰）、刘伯承（傅学成 饰）认真分析敌情，作出一渡赤水入滇。蒋介石（赵恒多 饰）得知派王道之（金安歌 饰）率四十万大军围堵扎西地区，而我红军借敌黔北兵力空虚二渡赤水，巧夺渡口，红军趁敌不备，率精兵奇袭娄山关，挥师遵义，解放了周边广大地区。蒋介石闻听即愤怒又懊恼，他严惩执法不力的军官，再次布重兵追剿红军，准备把红军消灭在乌江岸边，毛泽东审时度势，令红军三渡赤水然后迅速再渡赤水，将敌人远远甩在了身后......",
+      "runtime": "156分钟",
+      "directors": [
+        "谷德显",
+        "蔡继渭"
+      ],
+      "cast": [
+        {
+          "name": "古月"
+        },
+        {
+          "name": "苏林"
+        },
+        {
+          "name": "刘怀正"
+        },
+        {
+          "name": "傅学诚"
+        },
+        {
+          "name": "卢志启"
+        },
+        {
+          "name": "唐国强"
+        },
+        {
+          "name": "赵恒多"
+        },
+        {
+          "name": "金安歌"
+        }
+      ],
+      "aliases": [
+        "Crossing the Chishui River Four Times"
+      ],
+      "ids": {
+        "douban": "1305103"
+      }
+    },
+    {
+      "id": "db-4739952",
+      "kind": "movie",
+      "title": "初恋这件小事",
+      "year": 2010,
+      "rating": 8.5,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1505312273.jpg",
+      "originalTitle": "สิ่งเล็กเล็กที่เรียกว่า...รัก",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "泰国"
+      ],
+      "overview": "初中生小水相貌平平，家境一般，所以在学校里并不受重视。但是她心地善良，又有一群死党，日子过得倒也开心。某天，她遇见了帅气的学长阿亮（马里奥·毛瑞尔 Mario Maurer 饰），春心萌动，无 法遏制。她喜欢看他踢足球，看他拍照，如痴如狂。上英语课时，她不停地给死党传纸条 表达对阿亮的爱慕。然而，英语老师则指出她除了英语一无是处。回到家，叔叔从美国捎来了父亲的消息，说如果她能考全校第一，就可以去美国。于是，她按下决心要努力加油。某天，小水等人在买饮料时，碰到篮球队员蛮横插队。阿亮挺身而出，为她们教训了对方，并挨了校长的责骂。小水也第一次听说，阿亮的父亲因为射失点球而退役的事情，理解了他心中的隐痛。由于舞蹈队是给美女准备的，所以小水等一干姐妹准备在话剧社大展身手，没想到学长也来到这个社团。两人还扮演王子公主，他们的恋情会由此展开么？……",
+      "runtime": "118分钟",
+      "directors": [
+        "普特鹏·普罗萨卡·那·萨克那卡林",
+        "华森·波克彭"
+      ],
+      "cast": [
+        {
+          "name": "平采娜·乐维瑟派布恩"
+        },
+        {
+          "name": "马里奥·毛瑞尔"
+        },
+        {
+          "name": "苏达拉·布查蓬"
+        },
+        {
+          "name": "雅尼卡·桑普蕾舞"
+        },
+        {
+          "name": "诺特·阿查拉那·阿瑞亚卫考"
+        },
+        {
+          "name": "皮拉瓦特·赫拉巴特"
+        },
+        {
+          "name": "普特鹏·普罗萨卡·那·萨克那卡林"
+        },
+        {
+          "name": "华森·波克彭"
+        }
+      ],
+      "aliases": [
+        "初恋那件小事(港)",
+        "暗恋那点小事",
+        "叫做爱的小事",
+        "Sing lek lek tee reak wa rak",
+        "A Little Thing Called Love",
+        "First Love"
+      ],
+      "ids": {
+        "douban": "4739952"
+      }
+    },
+    {
+      "id": "db-5960606",
+      "kind": "movie",
+      "title": "再见我们的幼儿园",
+      "year": 2011,
+      "rating": 8.7,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2173712235.jpg",
+      "originalTitle": "さよならぼくたちのようちえん",
+      "genres": [
+        "剧情",
+        "儿童"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "好朋友洋武因病退学，无法参加毕园典礼。与他同在朝阳幼儿园紫罗兰组的康娜（芦田爱菜 饰）、拓实（佐藤瑠生亮 饰）、美琴（本田望结 饰）、俊佑（黑田博之 饰）、优衣（庵原凉香 饰）偷偷溜出幼儿园，从新宿搭上了开往高尾的中央线列车，去寻找他们的好朋友。他们在换乘站不慎和优衣失散，还遭遇了会把人变成玉米的流浪汉大叔（岸部一德 饰）。总之，漫漫的旅途中充满了快乐与艰险，他们纯真的友情也经受着考验。\n与此同时，幼儿园和家长方面急作一团，担任紫罗兰组老师的万里（满岛光 饰）从优衣那里得到线索，独自踏上了寻找的旅程……",
+      "runtime": "105分钟",
+      "directors": [
+        "水田伸生"
+      ],
+      "cast": [
+        {
+          "name": "芦田爱菜"
+        },
+        {
+          "name": "满岛光"
+        },
+        {
+          "name": "桥本智哉"
+        },
+        {
+          "name": "本田望结"
+        },
+        {
+          "name": "黑田博之"
+        },
+        {
+          "name": "庵原凉香"
+        },
+        {
+          "name": "佐藤瑠生亮"
+        },
+        {
+          "name": "岸部一德"
+        }
+      ],
+      "aliases": [
+        "再见了，我们的幼稚园",
+        "Goodbye to Our Kindergarten",
+        "Sayonara bokutachi no youchien"
+      ],
+      "ids": {
+        "douban": "5960606"
+      }
+    },
+    {
+      "id": "db-1292215",
+      "kind": "movie",
+      "title": "天使爱美丽",
+      "year": 2001,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2447590313.jpg",
+      "originalTitle": "Le Fabuleux destin d'Amélie Poulain",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "法国",
+        "德国"
+      ],
+      "overview": "艾米莉（奥黛丽·塔图 Audrey Tautou 饰）有着别人看来不幸的童年——父亲给她做健康检查时，发现她心跳过快，便断定她患上心脏病，从此艾米莉与学校绝缘。随后因为一桩意外，母亲在她眼前突然死去。这一切都毫不影响艾米莉对生活的豁达乐观。\n1997年，戴安娜王妃的去世让她倍感人生的孤独脆弱，艾米莉从此开始了一系列助人计划，包括自闭忧郁的邻居老人，被老板刻薄的菜摊伙计、遗失了童年器物的旧房东、爱情失意的咖啡店同事。但她万万想不到，成人录象带商店店员尼诺（马修·卡索维 Mathieu Kassovitz 饰），竟成为她的棘手对象，艾米莉开始了令人哭笑不得的另类计划……",
+      "runtime": "122分钟",
+      "directors": [
+        "让-皮埃尔·热内"
+      ],
+      "cast": [
+        {
+          "name": "奥黛丽·塔图"
+        },
+        {
+          "name": "马修·卡索维茨"
+        },
+        {
+          "name": "吕菲斯"
+        },
+        {
+          "name": "洛莱拉·克拉沃塔"
+        },
+        {
+          "name": "塞尔·梅林"
+        },
+        {
+          "name": "贾梅尔·杜布兹"
+        },
+        {
+          "name": "克洛蒂尔德·莫莱特"
+        },
+        {
+          "name": "克莱尔·莫里耶"
+        }
+      ],
+      "aliases": [
+        "艾蜜莉的异想世界(台)",
+        "天使艾米莉",
+        "天使艾美丽",
+        "阿梅丽的奇妙命运",
+        "艾蜜丽",
+        "Amelie"
+      ],
+      "ids": {
+        "douban": "1292215"
+      }
+    },
+    {
+      "id": "db-27622447",
+      "kind": "movie",
+      "title": "小偷家族",
+      "year": 2018,
+      "rating": 8.7,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2530599636.jpg",
+      "originalTitle": "万引き家族",
+      "genres": [
+        "剧情",
+        "家庭",
+        "犯罪"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "东京的都市丛林中央，残存着一栋古旧寒酸的老房子，这里局促地生活着柴田一家五口人。在工地当临时工的男人阿治（Lily Franky 饰）经常带着儿子祥太（城桧吏 饰）到超市盗窃生活用品，这一天，他们回家路上遇到了独自待在户外的四岁女孩由里（佐佐木美结 饰）。妻子信代（安藤樱 饰）起初极力主张将女孩送回父母身边，但当看到女孩原生家庭的状况时又心生恻隐。原本柴田家就靠着老奶奶初枝（树木希林 饰）的养老金度日，而今多了一口人，自然更艰辛了几分。包括信代的妹妹亚纪（松冈茉优 饰）在内，虽然一家人游走在贫困和违法的边缘，但笃深的羁绊将他们紧紧联系在一起，使他们的心不会随着冰冷的都市而寒冷下去……\n本片荣获第71届戛纳电影节金棕榈",
+      "runtime": "117分钟",
+      "directors": [
+        "是枝裕和"
+      ],
+      "cast": [
+        {
+          "name": "中川雅也"
+        },
+        {
+          "name": "安藤樱"
+        },
+        {
+          "name": "松冈茉优"
+        },
+        {
+          "name": "城桧吏"
+        },
+        {
+          "name": "佐佐木美结"
+        },
+        {
+          "name": "树木希林"
+        },
+        {
+          "name": "绪形直人"
+        },
+        {
+          "name": "池松壮亮"
+        }
+      ],
+      "aliases": [
+        "Shoplifters",
+        "Une Affaire de Famille",
+        "Manbiki kazoku"
+      ],
+      "ids": {
+        "douban": "27622447"
+      }
+    },
+    {
+      "id": "db-25895901",
+      "kind": "movie",
+      "title": "海街日记",
+      "year": 2015,
+      "rating": 8.8,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2242546753.jpg",
+      "originalTitle": "海街diary",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "临海古都镰仓，顺山而成的小镇，不起眼的角落里生活着香田家四姐妹。她们的父亲早年和情人离家出走，母亲则干脆将女儿们抛给了外婆照顾。外婆去世后，外孙女们继承了这栋有着悠久历史的大房子。过早担负起家庭重任的大姐香田幸（绫濑遥 饰），尽心尽力照顾着两个妹妹佳乃（长泽雅美 饰）、千佳（夏帆 饰）健康成长。这一天，父亲去世的消息传到姐妹手中。她们结伴而行参加了父亲的葬礼，并且结识了从未谋面的异母妹妹浅野铃（广濑丝丝 饰）。许是血缘中的亲近之感，幸在临行前邀请铃搬来镰仓同住。未过多久，抱着对姐姐们的憧憬，铃迈入了父亲曾经生活过的房子。四季流转，姐妹们的故事悄然上演……\n本片根据吉田秋生的同名漫画改编。",
+      "runtime": "127分钟",
+      "directors": [
+        "是枝裕和"
+      ],
+      "cast": [
+        {
+          "name": "绫濑遥"
+        },
+        {
+          "name": "长泽雅美"
+        },
+        {
+          "name": "夏帆"
+        },
+        {
+          "name": "广濑铃"
+        },
+        {
+          "name": "大竹忍"
+        },
+        {
+          "name": "堤真一"
+        },
+        {
+          "name": "加濑亮"
+        },
+        {
+          "name": "风吹淳"
+        }
+      ],
+      "aliases": [
+        "海街女孩日记(港)",
+        "Kamakura Diary",
+        "Umimachi Diary",
+        "Our Little Sister"
+      ],
+      "ids": {
+        "douban": "25895901"
+      }
+    },
+    {
+      "id": "db-1292337",
+      "kind": "movie",
+      "title": "无人知晓",
+      "year": 2004,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p661160053.jpg",
+      "originalTitle": "誰も知らない",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "新搬来公寓的这家人是母亲惠子（You饰）带着四个孩子：明（柳乐优弥饰）、京子、茂、雪。但母亲却得对周围的人们撒谎说丈夫去海外工作，自己与长子两个人在一起生活。事实是其它三名弟妹是“黑孩子”，因为四个孩子有着各自不同的父亲。他们一直呆在家中，没有去学校上学。\n在母亲去百货商店工作时，年纪尚小的明就在家中代替母亲行使家长的职责。突然有一天母亲不见了，她把手中仅有的20万日元现金和一张短短的便条留给了孩子们，把弟妹托付给明看管后，就悄然地离家出走。\n无亲无故，对外面几乎一无所知的四个孩子们，要开始面对新的生活，那实在不是件容易的事情……",
+      "runtime": "141分钟",
+      "directors": [
+        "是枝裕和"
+      ],
+      "cast": [
+        {
+          "name": "柳乐优弥"
+        },
+        {
+          "name": "北浦爱"
+        },
+        {
+          "name": "木村飞影"
+        },
+        {
+          "name": "清水萌萌子"
+        },
+        {
+          "name": "韩英惠"
+        },
+        {
+          "name": "江原由希子"
+        },
+        {
+          "name": "串田和美"
+        },
+        {
+          "name": "冈元夕纪子"
+        }
+      ],
+      "aliases": [
+        "谁知赤子心(港)",
+        "无人知晓的夏日清晨(台)",
+        "Nobody Knows",
+        "Dare mo shiranai"
+      ],
+      "ids": {
+        "douban": "1292337"
+      }
+    },
+    {
+      "id": "db-2222996",
+      "kind": "movie",
+      "title": "步履不停",
+      "year": 2008,
+      "rating": 8.8,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2375245718.jpg",
+      "originalTitle": "歩いても 歩いても",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "“人生路上步履不停，为何总是慢一拍”。\n位于偏远小镇的横山一家，生活平静祥和。父亲恭平（原田芳雄 饰）是业已退休的医生，却时时牵挂小镇诊所内的事务。长子纯平继承了父亲的事业，却在15年前为救落水儿童而溺水身亡。次子良多（阿部宽 饰）与父亲意见相左，执意前往异地当起了绘画修复师。多年的打拼换来的却是失业，困顿的良多与带着孩子的由香里（夏川结衣 饰）结婚，相互扶持，继续生活。\n又逢纯平的忌日，良多和姐姐千奈美（YOU 饰）带着家人分别赶回家中。平静的横山家再次热闹起来……\n本片荣获2009年蓝丝带最佳导演奖和最佳女配角奖（树木希林）、2008年报知电影和2009年电影旬报最佳女配角（树木希林）、2009年每日电影奖最佳男主角（阿部宽）、2008年马塔布拉塔国际电影节评审团大奖和最佳影片。",
+      "runtime": "115分钟",
+      "directors": [
+        "是枝裕和"
+      ],
+      "cast": [
+        {
+          "name": "阿部宽"
+        },
+        {
+          "name": "夏川结衣"
+        },
+        {
+          "name": "江原由希子"
+        },
+        {
+          "name": "高桥和也"
+        },
+        {
+          "name": "田中祥平"
+        },
+        {
+          "name": "野本萤"
+        },
+        {
+          "name": "林凌雅"
+        },
+        {
+          "name": "寺岛进"
+        }
+      ],
+      "aliases": [
+        "横山家之味(港/台)",
+        "步伐不停",
+        "即使你走啊走",
+        "安静的行走",
+        "Still Walking",
+        "Even If You Walk and Walk"
+      ],
+      "ids": {
+        "douban": "2222996"
+      }
+    },
+    {
+      "id": "db-26694988",
+      "kind": "movie",
+      "title": "比海更深",
+      "year": 2016,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2454274023.jpg",
+      "originalTitle": "海よりもまだ深く",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "邋遢潦倒的中年大叔筱田良多（阿部宽 饰）是一名私家侦探，早年间他作为作家出道，然而自从处女作之后就再也没有令人称道的作品问世。他满腹牢骚，自视清高，绝不愿为了钱去创作没有“灵魂”的作品。现实生活中处处为钱发愁，拿到钱后又转瞬扔进赌场，全然没有指望。母亲淑子（树木希林 饰）独自住在团地，在老人家的眼里，再差劲的儿子也有别人无可比拟的优点。良多原本拥有美满的家庭，只不过前妻白石响子（真木阳子 饰）再也无法忍受他的作为，离婚后带着儿子真吾（吉泽太阳 饰）另外过活。好不容易与儿子见上一面，良多父子以及随后赶到的响子在淑子家中团聚。台风袭来，他们被迫留在充满着往昔回忆的奶奶家过夜。\n喧闹却又平静的夜晚，有些事情悄然改变……",
+      "runtime": "117分钟",
+      "directors": [
+        "是枝裕和"
+      ],
+      "cast": [
+        {
+          "name": "阿部宽"
+        },
+        {
+          "name": "真木阳子"
+        },
+        {
+          "name": "小林聪美"
+        },
+        {
+          "name": "树木希林"
+        },
+        {
+          "name": "中川雅也"
+        },
+        {
+          "name": "池松壮亮"
+        },
+        {
+          "name": "桥爪功"
+        },
+        {
+          "name": "中村友理"
+        }
+      ],
+      "aliases": [
+        "比海还深(港/台)",
+        "亲情比海深",
+        "After the Storm",
+        "Umi yori mo mada fukaku"
+      ],
+      "ids": {
+        "douban": "26694988"
+      }
+    },
+    {
+      "id": "db-1761172",
+      "kind": "movie",
+      "title": "幼儿园",
+      "year": 2004,
+      "rating": 8.7,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2910045042.jpg",
+      "genres": [
+        "纪录片",
+        "儿童"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "湖北武汉一家全托制寄宿幼儿园，一群天真无邪的可爱孩子在镜头前展现他们最真实的一面。他们会为了对父母的依恋而大声哭闹、会为了和小朋友偶然的争执大打出手、会为了穿不上衣服以及摆不好椅子而脾气大发、也会为了星期四和星期五的先后顺序讨论不休。孩子的心中没有对错，就如同一张等待书写的白纸却又不可避免地被强加了许多来自大人的既定价值观。孩子无所顾忌的言语，似乎也折射出一些不难捉摸的意味……\n本片2001年5月开始筹拍，经过3、4个月观察和准备于当年9月正式拍摄，历时14个月前期拍摄工作结束，于2004年3月正式完成后期制作，影片荣获第十届上海国际电视节最佳人文纪录片创意奖、2004年广州国际纪录片大会纪录片大奖。",
+      "runtime": "70分钟",
+      "directors": [
+        "张以庆"
+      ],
+      "aliases": [
+        "Kindergarten"
+      ],
+      "ids": {
+        "douban": "1761172"
+      }
+    },
+    {
+      "id": "db-34447335",
+      "kind": "movie",
+      "title": "关口知宏之中国铁道大纪行",
+      "year": 2007,
+      "rating": 9.6,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2561076037.jpg",
+      "originalTitle": "関口知宏の中国鉄道大紀行",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "《关口知宏之中国铁道大纪行》，该纪录片分为“春季篇”和“秋季篇”两部分，于NHK旗下的NHKhBShi高清频道播放。“春季篇”于2007年4月8日至6月10日间播放，而“秋季篇”则于9月2日至11月18日间播放。纪录片播出后在日本国内引起强烈反响。本片还出版了DVD。",
+      "runtime": "108分钟",
+      "directors": [
+        "关口知宏"
+      ],
+      "cast": [
+        {
+          "name": "关口知宏"
+        }
+      ],
+      "ids": {
+        "douban": "34447335"
+      }
+    },
+    {
+      "id": "db-30336875",
+      "kind": "tv",
+      "title": "乘着绿皮车去旅行",
+      "year": 2018,
+      "rating": 7.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2537867959.jpg",
+      "genres": [
+        "纪录片"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "overview": "绿皮车，从城市开往乡村。一探村庄的万象更迭，一睹人世的质朴从容，晨兴理荒秽，带月荷锄归，变与不变之间，重温故园乡情。\n第一集《大凉山下的慢火车》\n第二集《新疆漫记》\n第三集《嘉阳小火车》\n第四集《从鹤乡到猎乡》\n第五集《从山城到古镇》\n第六集《邂逅 山西》",
+      "runtime": "25分钟",
+      "episodeCount": 6,
+      "directors": [
+        "刘卫阳",
+        "王雪营",
+        "赵若楠",
+        "赵宁",
+        "陈涛",
+        "王家乾"
+      ],
+      "cast": [
+        {
+          "name": "尼亚孜艾力"
+        },
+        {
+          "name": "祁峰"
+        },
+        {
+          "name": "齐栋"
+        },
+        {
+          "name": "马昊"
+        },
+        {
+          "name": "谢小川"
+        },
+        {
+          "name": "李雪岺"
+        },
+        {
+          "name": "张超"
+        },
+        {
+          "name": "朱雨溪"
+        }
+      ],
+      "aliases": [
+        "乘着绿皮车去旅行"
+      ],
+      "ids": {
+        "douban": "30336875"
+      }
+    },
+    {
+      "id": "db-25814705",
+      "kind": "movie",
+      "title": "小森林 夏秋篇",
+      "year": 2014,
+      "rating": 9.0,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2232317770.jpg",
+      "originalTitle": "リトル・フォレスト 夏・秋",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "平凡女孩市子（桥本爱 饰）自幼生长在位于日本东北地区的村庄小森。这里远离都市的喧嚣和浮躁，为青山绿水所环绕，俨然一个幽静怡然的世外桃源。村民们日出而作，日落而息，依靠一双勤劳的双手经营渺小却舒适的生活，与世无争。市子曾经前往东京闯荡，只不过她终究无法适应都市快节奏的步伐，最终回到了妈妈早已不在的老宅。童年时妈妈福子利用山川田野各种食材做出胡乱命名的美食，实心眼的市子在感叹受骗之余，也将美好的回忆留在了味蕾深处。仿佛遵循着母亲的步伐，她将对故乡的热爱融入了美食的烹制中。在朋友佑太（三浦贵大 饰）和吉子（松冈茉优 饰）的环绕下，享受着无忧无虑的人生……\n本片根据五十岚大介的漫画改编。",
+      "runtime": "111分钟",
+      "directors": [
+        "森淳一"
+      ],
+      "cast": [
+        {
+          "name": "桥本爱"
+        },
+        {
+          "name": "三浦贵大"
+        },
+        {
+          "name": "松冈茉优"
+        },
+        {
+          "name": "温水洋一"
+        },
+        {
+          "name": "桐岛加恋"
+        }
+      ],
+      "aliases": [
+        "小森食光/夏秋篇(台)",
+        "Little Forest Summer & Autumn"
+      ],
+      "ids": {
+        "douban": "25814705"
+      }
+    },
+    {
+      "id": "db-25814707",
+      "kind": "movie",
+      "title": "小森林 冬春篇",
+      "year": 2015,
+      "rating": 9.0,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2258078370.jpg",
+      "originalTitle": "リトル・フォレスト 冬・春",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "于无法融入喧嚣吵闹的大城市，平凡女孩市子（桥本爱 饰）选择回到自幼生长的老家——位于日本东北地区的小森村。这里没有过多时尚文明的色彩，当地人过着日出而作日落而息的传统生活，他们靠天吃饭，靠着双手经营人生。生活虽不富裕，心中则是满满的充实和欢喜。受妈妈（桐島かれん 饰） 影响，市子似乎对亲手制作各种美味而廉价的料理有着格外浓厚的兴趣。妈妈失踪已经很久，对料理的回忆与再现成为母女间别具特色的交流方式。更何况还有取自大自然的各种食材，又怎能暴殄天物浪费了大好的韶光？在好友纪子（松冈茉优 饰）和裕太（三浦贵大 饰）的陪伴下，市子静静地走过了春夏秋冬……\n本片根据漫画家五十岚大介的原作改编。",
+      "runtime": "120分钟",
+      "directors": [
+        "森淳一"
+      ],
+      "cast": [
+        {
+          "name": "桥本爱"
+        },
+        {
+          "name": "三浦贵大"
+        },
+        {
+          "name": "松冈茉优"
+        },
+        {
+          "name": "温水洋一"
+        },
+        {
+          "name": "桐岛加恋"
+        }
+      ],
+      "aliases": [
+        "小森食光/冬春篇(台)",
+        "Little Forest: Winter & Spring"
+      ],
+      "ids": {
+        "douban": "25814707"
+      }
+    },
+    {
+      "id": "db-1292286",
+      "kind": "movie",
+      "title": "我的野蛮女友",
+      "year": 2001,
+      "rating": 8.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p489336497.jpg",
+      "originalTitle": "엽기적인 그녀",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "overview": "牵牛（车太贤饰）第一次与她（全智贤饰）邂逅，就毫无浪漫感可言。在地铁上她就语出惊人，喝的醉醺醺的她大声训斥不自觉给老人让座的人，吐完之后就软趴趴地倒了下来。善良的牵牛上前接住，于是就只好背着她到旅馆投宿了。但是好心不一定有好报，牵牛正在好好洗澡时就被冲进来的警察带走了。\n然而这两个人却从此开始约会了。她很霸道很任性，然而当她用那张可爱的面孔对着你笑时，你也忍不住心软。于是牵牛也心甘情愿地被她折磨。渐渐的，牵牛感觉到她的内心受伤了，他用尽全力去呵护去保护，她仍然缺乏安全感。虽然在一起很快乐也很感动，她却仍然提出了一个难以接受的约定：让我们先分开吧……",
+      "runtime": "123分钟",
+      "directors": [
+        "郭在容"
+      ],
+      "cast": [
+        {
+          "name": "车太贤"
+        },
+        {
+          "name": "全智贤"
+        },
+        {
+          "name": "金仁文"
+        },
+        {
+          "name": "宋钰宿"
+        },
+        {
+          "name": "韩振熙"
+        },
+        {
+          "name": "玄淑熙"
+        },
+        {
+          "name": "金一宇"
+        },
+        {
+          "name": "Soon-cheol Yoo"
+        }
+      ],
+      "aliases": [
+        "我的淘气女友",
+        "猎奇女友",
+        "My Sassy Girl",
+        "我的野蛮女友"
+      ],
+      "ids": {
+        "douban": "1292286"
+      }
+    },
+    {
+      "id": "db-3011091",
+      "kind": "movie",
+      "title": "忠犬八公的故事",
+      "year": 2009,
+      "rating": 9.4,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2587099240.jpg",
+      "originalTitle": "Hachi: A Dog's Tale",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "美国",
+        "英国"
+      ],
+      "overview": "八公（Forest 饰）是一条谜一样的犬，因为没有人知道它从哪里来。教授帕克（理查·基尔 Richard Gere 饰）在小镇的火车站拣到一只走失的小狗，冥冥中似乎注定小狗和帕克教授有着某种缘分，帕克一抱起这只小狗就再也放不下来，最终，帕克对小狗八公的疼爱感化了起初极力反对养狗的妻子卡特（琼·艾伦 Joan Allen 饰）。八公在帕克的呵护下慢慢长大，帕克上班时八公会一直把他送到车站，下班时八公也会早早便爬在车站等候，八公的忠诚让小镇的人家对它更加疼爱。有一天，八公在帕克要上班时表现异常，居然玩起了以往从来不会的捡球游戏，八公的表现让帕克非常满意，可是就是在那天，帕克因病去世。帕克的妻子、女儿安迪（萨拉·罗默尔 Sarah Roemer 饰）及女婿迈克尔（罗比·萨布莱特 Robbie Sublett 饰）怀着无比沉痛的心情埋葬了帕克，可是不明就里的八公却依然每天傍晚五点准时守候在小站的门前，等待着主人归来……\n本片根据上个世纪30年代发生在日本的真实故事改编，1987年在日本拍成电影后创造了40亿日元的票房。",
+      "runtime": "93分钟",
+      "directors": [
+        "拉斯·霍尔斯道姆"
+      ],
+      "cast": [
+        {
+          "name": "理查·基尔"
+        },
+        {
+          "name": "莎拉·罗默尔"
+        },
+        {
+          "name": "琼·艾伦"
+        },
+        {
+          "name": "罗比·萨布莱特"
+        },
+        {
+          "name": "艾瑞克·阿瓦利"
+        },
+        {
+          "name": "田川洋行"
+        },
+        {
+          "name": "杰森·亚历山大"
+        },
+        {
+          "name": "罗伯特·卡普荣"
+        }
+      ],
+      "aliases": [
+        "秋田犬八千(港)",
+        "忠犬小八(台)",
+        "忠犬传奇",
+        "忠犬八公的故事"
+      ],
+      "ids": {
+        "douban": "3011091"
+      }
+    },
+    {
+      "id": "db-1293359",
+      "kind": "movie",
+      "title": "菊次郎的夏天",
+      "year": 1999,
+      "rating": 8.9,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2620392435.jpg",
+      "originalTitle": "菊次郎の夏",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "暑假到来，自幼丧父的小学三年级学生正男（关口雄介饰），如今和奶奶生活在一起，暑假特别无聊。他拿出母亲从外地寄回的信，准备自己一个人去爱知县丰桥市看望母亲。\n邻居阿姨（岸本加世子饰）发现后，决定帮正男完成心愿。她拿出一笔钱做为旅费，还安排游手好闲的老公菊次郎（北野武饰）陪伴正男一起踏上寻母之途。可是在第一天，菊次郎就把老婆给的钱全部输光，于是两个人只好步行前往爱知。\n一路搭顺风车，惹了不少麻烦后，菊次郎终于带着正男到了他母亲的家，但小男孩却十分沮丧。归途中，菊次郎努力安慰他，二人过得十分愉快，夏天就这么过去了。",
+      "runtime": "121分钟",
+      "directors": [
+        "北野武"
+      ],
+      "cast": [
+        {
+          "name": "北野武"
+        },
+        {
+          "name": "关口雄介"
+        },
+        {
+          "name": "岸本加世子"
+        },
+        {
+          "name": "吉行和子"
+        },
+        {
+          "name": "细川典江"
+        },
+        {
+          "name": "大家由祐子"
+        },
+        {
+          "name": "磨赤儿"
+        },
+        {
+          "name": "铃木忠幸"
+        }
+      ],
+      "aliases": [
+        "菊次郎之夏",
+        "Kikujirô no natsu",
+        "Kikujiro"
+      ],
+      "ids": {
+        "douban": "1293359"
+      }
+    },
+    {
+      "id": "db-1292220",
+      "kind": "movie",
+      "title": "情书",
+      "year": 1995,
+      "rating": 8.9,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2648230660.jpg",
+      "originalTitle": "Love Letter",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "日本神户某个飘雪的冬日，渡边博子（中山美穗）在前未婚夫藤井树的两周年祭日上又一次悲痛到不能自已。正因为无法抑制住对已逝恋人的思念，渡边博子在其中学同学录里发现“藤井树” 在小樽市读书时的地址时，依循着寄发了一封本以为是发往天国的情书。\n不想不久渡边博子竟然收到署名为“藤井树（酒井美纪）”的回信，经过进一步了解，她知晓此藤井树是一个同她年纪相仿的女孩，且还是男友藤井树（柏原崇）少年时代的同班同学。为了多了解一些昔日恋人在中学时代的情况，渡边博子开始与女性藤井树书信往来。而藤井树在不断的回忆中，渐渐发现少年时代与她同名同姓的那个藤井树曾对自己藏了一腔柔情。",
+      "runtime": "117分钟",
+      "directors": [
+        "岩井俊二"
+      ],
+      "cast": [
+        {
+          "name": "中山美穗"
+        },
+        {
+          "name": "丰川悦司"
+        },
+        {
+          "name": "酒井美纪"
+        },
+        {
+          "name": "柏原崇"
+        },
+        {
+          "name": "范文雀"
+        },
+        {
+          "name": "篠原胜之"
+        },
+        {
+          "name": "铃木庆一"
+        },
+        {
+          "name": "田口智朗"
+        }
+      ],
+      "aliases": [
+        "When I Close My Eyes",
+        "Letters of Love"
+      ],
+      "ids": {
+        "douban": "1292220"
+      }
+    },
+    {
+      "id": "db-26259677",
+      "kind": "movie",
+      "title": "垫底辣妹",
+      "year": 2015,
+      "rating": 8.4,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2329080834.jpg",
+      "originalTitle": "ビリギャル",
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "长相甜美的高中女孩工藤沙耶加（有村架纯 饰）在家并不受父亲待见，父亲一心要把弟弟培养成棒球手，而疏于对女儿们的呵护。沙耶加所在的高中有内部升学的制度，因此她终日和小姐妹们吃喝玩乐，学习掉到了全年级倒数第一也毫不为意。温柔勤苦的妈妈（吉田羊 饰）经常被校方找去说教，她为女儿的未来焦虑万分，因此将沙耶加送到了坪田（伊藤淳史 饰）所开办的补习班。经过水平测试，沙耶加实际只有小学四年级的水平，不过开朗自信的坪田不以为意，他以特有的方式打开女孩的心防，两人很快成为好朋友。在坪田的帮助下，沙耶加对学习的态度逐渐浓厚，后来更立下了考取庆应大学的宏愿。这是丑小鸭绝地逆袭的真实故事……\n本片根据《年级倒数第一的辣妹一年内偏差值提升40以上并考入庆应大学的故事》改编，该书取材自真人真事，由担任影片女主角原型小林沙耶加的私塾教师坪田信贵撰写。",
+      "runtime": "117分钟",
+      "directors": [
+        "土井裕泰"
+      ],
+      "cast": [
+        {
+          "name": "有村架纯"
+        },
+        {
+          "name": "伊藤淳史"
+        },
+        {
+          "name": "吉田羊"
+        },
+        {
+          "name": "田中哲司"
+        },
+        {
+          "name": "野村周平"
+        },
+        {
+          "name": "安田显"
+        },
+        {
+          "name": "阿部菜渚美"
+        },
+        {
+          "name": "中村靖日"
+        }
+      ],
+      "aliases": [
+        "奇迹补习社(港)",
+        "奇迹补习班",
+        "垫底女生",
+        "Biri Girl",
+        "Flying Colors"
+      ],
+      "ids": {
+        "douban": "26259677"
+      }
+    },
+    {
+      "id": "db-4268598",
+      "kind": "movie",
+      "title": "告白",
+      "year": 2010,
+      "rating": 8.8,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p689520756.jpg",
+      "genres": [
+        "剧情",
+        "悬疑"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "一所平凡的中学，1年B组即将迎来春假。不知天高地厚的学生们肆意吵闹，殊不知一场绵亘数月的风暴正向他们袭来。级任教师森口悠子（松隆子 饰）全然无视这片混乱，静静地向学生们做出最后的告白。这个单亲妈妈独自抚养着可爱的女儿（芦田爱菜 饰），然而女儿最终在游泳池中溺水身亡。警察 认定这是一起意外，森口则认定女儿死于班上两个学生之手。她不动声色地指责着犯人A和B，并宣布用自己的方式进行复仇。在此之后，森口辞去教师职务，1年B班的学生也心怀惴惴迎来了春假。新学期开始，残酷的风暴袭向了这群无知无畏的少男少女……\n本片根据湊かなえ的原作改编，并成为2010年电影旬报十佳影片；第34届日本电影学院奖最佳作品、最佳导演、最佳剧本和最佳剪辑4项大奖。",
+      "runtime": "106分钟",
+      "directors": [
+        "中岛哲也"
+      ],
+      "cast": [
+        {
+          "name": "松隆子"
+        },
+        {
+          "name": "冈田将生"
+        },
+        {
+          "name": "木村佳乃"
+        },
+        {
+          "name": "西井幸人"
+        },
+        {
+          "name": "桥本爱"
+        },
+        {
+          "name": "芦田爱菜"
+        },
+        {
+          "name": "三吉彩花"
+        },
+        {
+          "name": "藤原薰"
+        }
+      ],
+      "aliases": [
+        "自白",
+        "母亲",
+        "Kokuhaku",
+        "Confessions"
+      ],
+      "ids": {
+        "douban": "4268598"
+      }
+    },
+    {
+      "id": "db-1293839",
+      "kind": "movie",
+      "title": "罗马假日",
+      "year": 1953,
+      "rating": 9.1,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2189265085.jpg",
+      "originalTitle": "Roman Holiday",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "overview": "欧洲某国的安妮公主（奥黛丽·赫本 Audrey Hepburn 饰）到访罗马，国务烦身，但她又厌倦繁文缛节。一天晚上，身心俱疲的她偷偷来到民间欣赏夜景，巧遇报社记者乔（格里高利·派克 Gregory Peck 饰）。二人把手同游，相当快乐。公主更是到乔的家中作客并在那过夜。\n不料乔无意中发现了公主的真实身份，他决定炮制一个独家新闻，于是乔和朋友、摄影师欧文（埃迪·艾伯特 Eddie Albert 饰）一起带公主同游罗马，并且偷拍了公主的很多生活照。然而，在接下来与公主的相处中，乔不知不觉恋上了公主。为了保护公主的形象，乔只能忍痛抛弃功成名就的良机，将照片送予了公主。\n安妮公主在经历了罗马一日假期后，反而体验了自己对国家的责任，毅然返回了大使馆，为了本身的责任而果断抛弃了爱情。",
+      "runtime": "118分钟",
+      "directors": [
+        "威廉·惠勒"
+      ],
+      "cast": [
+        {
+          "name": "奥黛丽·赫本"
+        },
+        {
+          "name": "格利高里·派克"
+        },
+        {
+          "name": "埃迪·艾伯特"
+        },
+        {
+          "name": "哈特利·鲍尔"
+        },
+        {
+          "name": "哈考特·威廉姆斯"
+        },
+        {
+          "name": "玛格丽特·罗林斯"
+        },
+        {
+          "name": "托里奥·卡米纳提"
+        },
+        {
+          "name": "保罗·卡利尼"
+        }
+      ],
+      "aliases": [
+        "金枝玉叶(港)",
+        "罗马假期(台)",
+        "罗马的假日"
+      ],
+      "ids": {
+        "douban": "1293839"
+      }
+    },
+    {
+      "id": "db-1301753",
+      "kind": "movie",
+      "title": "狮子王",
+      "year": 1994,
+      "rating": 9.1,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p726659067.jpg",
+      "originalTitle": "The Lion King",
+      "genres": [
+        "动画",
+        "歌舞",
+        "冒险"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "overview": "辛巴是狮子王国的小王子，他的父亲穆法沙是一个威严的国王。然而叔叔刀疤却对穆法沙的王位觊觎已久。\n要想坐上王位宝座，刀疤必须除去小王子。于是，刀疤利用种种借口让辛巴外出，然后伺机大开杀戒，无奈被穆法沙即时来救。在反复的算计下，穆法沙惨死在刀疤手下，刀疤别有用心的劝辛巴离开，一方面派人将他赶尽杀绝。\n辛巴逃亡中遇到了机智的丁满和善良的彭彭，他们抚养辛巴长成雄壮的大狮子，鼓励他回去森林复国。在接下来一场复国救民的斗争中，辛巴真正长成一个坚强的男子汉，领会了责任的真谛。",
+      "runtime": "89 分钟",
+      "directors": [
+        "罗杰·阿勒斯",
+        "罗伯·明可夫"
+      ],
+      "cast": [
+        {
+          "name": "乔纳森·泰勒·托马斯"
+        },
+        {
+          "name": "马修·布罗德里克"
+        },
+        {
+          "name": "杰瑞米·艾恩斯"
+        },
+        {
+          "name": "詹姆斯·厄尔·琼斯"
+        },
+        {
+          "name": "莫伊拉·凯利"
+        },
+        {
+          "name": "内森·连恩"
+        },
+        {
+          "name": "尼基塔·卡兰姆"
+        },
+        {
+          "name": "埃林·萨贝拉"
+        }
+      ],
+      "aliases": [
+        "狮子王3D"
+      ],
+      "ids": {
+        "douban": "1301753"
+      }
+    },
+    {
+      "id": "music-my-love",
+      "kind": "music",
+      "title": "My Love",
+      "artist": "Westlife",
+      "album": "My Love",
+      "artwork": "https://p2.music.126.net/6ZEc1YX2Slq2JLpK7054NA==/845524441804237.jpg",
+      "duration": "03:51",
+      "url": "https://music.163.com/song/media/outer/url?id=2081191.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-big-big-world",
+      "kind": "music",
+      "title": "Big Big World",
+      "artist": "Emilia",
+      "album": "剧力万钧 高收视主题曲精选",
+      "artwork": "https://p1.music.126.net/bhVggcHY4nhmL1Ve4xxWgQ==/107752139538365.jpg",
+      "duration": "03:22",
+      "url": "https://music.163.com/song/media/outer/url?id=4874999.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-yesterday-once-more",
+      "kind": "music",
+      "title": "Yesterday Once More",
+      "artist": "Carpenters",
+      "album": "Now & Then",
+      "artwork": "https://p1.music.126.net/8JQMq_zXHYhbxCQb7tjTVw==/109951169249288275.jpg",
+      "duration": "03:53",
+      "url": "https://music.163.com/song/media/outer/url?id=2116175256.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-seasons-in-the-sun",
+      "kind": "music",
+      "title": "Seasons in the Sun",
+      "artist": "Westlife",
+      "album": "I Have A Dream",
+      "artwork": "https://p2.music.126.net/26eAGHMyuVwZpwHIbb0YqQ==/18435511463184496.jpg",
+      "duration": "04:08",
+      "url": "https://music.163.com/song/media/outer/url?id=2081236.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-sometimes",
+      "kind": "music",
+      "title": "Sometimes",
+      "artist": "Britney Spears",
+      "album": "Sometimes",
+      "artwork": "https://p2.music.126.net/Qv-p4a1duzX8oP6NvHLbog==/855420046463437.jpg",
+      "duration": "03:56",
+      "url": "https://music.163.com/song/media/outer/url?id=2187703.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-take-me-home-country-roads",
+      "kind": "music",
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "album": "The Very Best Of John Denver",
+      "artwork": "https://p2.music.126.net/gWZhu7RV5bg47y4udk8d1g==/6620159511719251.jpg",
+      "duration": "03:10",
+      "url": "https://music.163.com/song/media/outer/url?id=27126411.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-pretty-boy",
+      "kind": "music",
+      "title": "Pretty Boy",
+      "artist": "M2M",
+      "album": "Pretty Boy",
+      "artwork": "https://p1.music.126.net/jRN0UJzlSKmSJywKLGOqZw==/109951172914594524.jpg",
+      "duration": "04:41",
+      "url": "https://music.163.com/song/media/outer/url?id=3361263889.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "db-11636402",
+      "kind": "tv",
+      "title": "孤独的美食家 第二季",
+      "year": 2012,
+      "rating": 9.2,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1824246903.jpg",
+      "originalTitle": "孤独のグルメ Season2",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "前方注意，一大波美食跟随着名为井之头五郎（松重丰 饰）的吃货大叔正在逼近！个体户五郎的足迹因为工作的关系正在逐步扩大。去四处拜访顾客，为顾客找寻满意的物件，五郎在和不同的人和事的接触过程中，也邂逅了各类美食。每当工作完成，肚子就会开始指使五郎跟随自己的心意追寻理想的美食。好吃的食物并不只存在于高档酒店，精致布局，它可能就是一份便宜的天妇罗定食、引得人人欢呼的鸡汁土豆泥、商店街的小吃、海边小镇随意的鱼料理……但它们就是有魔力消除一天的疲惫和心中的不快，然后在饱腹和暖意中让人怀着笑意继续前行。\n本片是根据由久住昌之创作，谷口二郎绘画的同名漫画改编的电视剧第二季。新的一季延续了第一季的风格和脉络，在此基础上，加入了甜品的部分，可谓美食加倍。原作者还会在正片后亲自带领大家前往片中出现的真实小店参观和了解。",
+      "runtime": "34分钟",
+      "episodeCount": 12,
+      "directors": [
+        "溝口憲司",
+        "宝来忠昭"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "齐藤晓"
+        },
+        {
+          "name": "おぼんこぼん"
+        },
+        {
+          "name": "佐藤蓝子"
+        },
+        {
+          "name": "柳乐健一"
+        }
+      ],
+      "ids": {
+        "douban": "11636402"
+      }
+    },
+    {
+      "id": "db-24700696",
+      "kind": "tv",
+      "title": "孤独的美食家 第三季",
+      "year": 2013,
+      "rating": 9.3,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2154710501.jpg",
+      "originalTitle": "孤独のグルメ Season3",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "久违的吃货五郎又回来了！个体杂货商店的老板井之头五郎（松重丰 Yutaka Matsushige 饰）将在这个夏天不仅继续为千奇百怪的客人搜寻各种稀奇古怪的玩意儿，更将在工作间隙再次带领大家深入日本的大街小巷饱尝各色令人垂涎欲滴的美食。从重磅出击的奶油水果三明治早餐，到浓郁醇香的黑咖啡，到油光锃亮的鳗鱼配上晶莹剔透的米饭，再到百吃不厌的中华料理，五郎虽然还是一个人吃饭，可是却将那种一个人的忘我和悠然发挥得更加淋漓尽致。大快朵颐后的满足不禁不断让人感受到生活中简单的美好，更让我们看到其实并不“孤独”的民间美食家井之头五郎。\n本片是根据由久住昌之创作，谷口二郎绘画的同名漫画改编的第三季电视剧。本季延续了前两季的纪录片风格，同时在每集结束仍有原作者实地探访片中店铺的片段，让观众得以更加深入片中料理背后的故事。",
+      "runtime": "35分钟",
+      "episodeCount": 12,
+      "directors": [
+        "溝口憲司",
+        "井川尊史",
+        "宝来忠昭"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        }
+      ],
+      "aliases": [
+        "Kodokunogurume Season 3"
+      ],
+      "ids": {
+        "douban": "24700696"
+      }
+    },
+    {
+      "id": "db-25890096",
+      "kind": "tv",
+      "title": "孤独的美食家 第四季",
+      "year": 2014,
+      "rating": 9.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2197340465.jpg",
+      "originalTitle": "孤独のグルメ Season4",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "美食漫画《孤独的美食家》在改编真人日剧后大受欢迎，现在日剧《孤独的美食家4》宣布将从7月9日起在东京电视台播出，主人公井之头五郎继续由演员松重丰饰演。",
+      "runtime": "33分钟",
+      "episodeCount": 12,
+      "directors": [
+        "沟口宪司",
+        "井川尊史"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        }
+      ],
+      "aliases": [
+        "Kodoku no Gurume 4",
+        "Solitary Gourmet 4"
+      ],
+      "ids": {
+        "douban": "25890096"
+      }
+    },
+    {
+      "id": "db-26588676",
+      "kind": "tv",
+      "title": "孤独的美食家 第五季",
+      "year": 2015,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2270051519.jpg",
+      "originalTitle": "孤独のグルメ Season5",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "松重丰饰演的主人公井之头五郎，借工作之便在出差地周边的美食店驻足，自由享用想吃的美食并度过自在时光。《孤独的美食家 第五季》就是这样的一档美食纪录片。\n五郎叔的食相实在是太诱人，即便是在深夜播出也激起了不少观众的食欲，可谓是典型的“深夜报社”系列。自2012年1月第一季播出以来，收视率一季更比一季高，终于于今年迎来了万众瞩目的第五季，让我们拭目以待！",
+      "runtime": "28分钟",
+      "episodeCount": 12,
+      "directors": [
+        "溝口憲司",
+        "井川尊史"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "浅野温子 Atsuko Asano"
+        }
+      ],
+      "ids": {
+        "douban": "26588676"
+      }
+    },
+    {
+      "id": "db-26947873",
+      "kind": "tv",
+      "title": "孤独的美食家 第六季",
+      "year": 2017,
+      "rating": 9.3,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2460556666.jpg",
+      "originalTitle": "孤独のグルメ Season6",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "由久住昌之创作、谷口治郎作画，从1994年到1996年在扶桑社《月刊PANJA》杂志上连载的漫画。\n讲述的是一名个人经营进口杂货商店的男子井之头五郎，在工作间隙前往餐馆当中吃饭的场景的故事。作品中登场的餐馆全部都是实际存在的，其中一个重要的特点就在于基本上都是一些大众化的餐馆，只不过作品中并不是单纯地描述食文化，而是着重表现主人公吃饭的场景以及心理描写。",
+      "runtime": "30分钟",
+      "episodeCount": 12,
+      "directors": [
+        "溝口憲司",
+        "井川尊史",
+        "北畑龙一"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        }
+      ],
+      "ids": {
+        "douban": "26947873"
+      }
+    },
+    {
+      "id": "db-30157139",
+      "kind": "tv",
+      "title": "孤独的美食家 第七季",
+      "year": 2018,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2518507118.jpg",
+      "originalTitle": "孤独のグルメ Season7",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "2012年1月，深夜开始悄悄播放的“孤独的美食家”终于迎来第7季了！众所周知，上季season 6从大阪的味道开始播出，但这次season 7重返初心，并开始与市井中不为人知的奇妙美食相遇。在“孤独的美食家”中，除了会有最强菜品的肉料理和最受欢迎的中华料理等丰富多彩的菜单外，必不可少的日本料理将继续登场，并且还有出差篇等，节目魅力十足。另一方面，我们还将带来新的惊喜，带来不同的挑战，比如我们还没有推出的美食类型的外观，或者合并新产品。 敬请期待。",
+      "runtime": "30分钟",
+      "episodeCount": 12,
+      "directors": [
+        "井川尊史",
+        "沟口宪司"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "田畑智子"
+        },
+        {
+          "name": "山上贤治"
+        },
+        {
+          "name": "木野花"
+        }
+      ],
+      "ids": {
+        "douban": "30157139"
+      }
+    },
+    {
+      "id": "db-34801559",
+      "kind": "tv",
+      "title": "孤独的美食家 第八季",
+      "year": 2019,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2569195583.jpg",
+      "originalTitle": "孤独のグルメ Season8",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "第8季将围绕“勿忘初心”，挑战甜点特辑和美食剪辑等全新的主题，一定会让你大吃一惊。另外，那些藏在名不见经传的街头巷尾的美食也不容错过。备受瞩目的第一集将从那个热闹的地方启程。前所未有的美食类型和多年来追求的至上美味接连登场。看着看着肚子就饿了。",
+      "runtime": "34分钟",
+      "episodeCount": 12,
+      "directors": [
+        "井川尊史"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "曾少宗"
+        },
+        {
+          "name": "八岛智人"
+        },
+        {
+          "name": "上白石萌音"
+        },
+        {
+          "name": "中尾美枝"
+        },
+        {
+          "name": "岸谷五朗"
+        },
+        {
+          "name": "室井滋"
+        },
+        {
+          "name": "池谷伸枝"
+        }
+      ],
+      "aliases": [
+        "Kodokunogurume Season8"
+      ],
+      "ids": {
+        "douban": "34801559"
+      }
+    },
+    {
+      "id": "db-35488810",
+      "kind": "tv",
+      "title": "孤独的美食家 第九季",
+      "year": 2021,
+      "rating": 9.3,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2661926148.jpg",
+      "originalTitle": "孤独のグルメ Season9",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "时隔两年终于回归。《孤独的美食家》宣布将推出第九季，7月开播！主演松重丰直言疫情之下餐饮行业不容易。",
+      "runtime": "40分钟",
+      "episodeCount": 12,
+      "directors": [
+        "井川尊史",
+        "北畑龙一",
+        "北尾賢人",
+        "佐々木豪"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        }
+      ],
+      "ids": {
+        "douban": "35488810"
+      }
+    },
+    {
+      "id": "db-35954709",
+      "kind": "tv",
+      "title": "孤独的美食家 第十季",
+      "year": 2022,
+      "rating": 9.2,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2932516381.jpg",
+      "originalTitle": "孤独のグルメ Season10",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "从事进口家具杂货的独来独往男子，利用到日本各地洽谈生意或拜访亲友的空档，吃遍日本和异国美食。",
+      "runtime": "30分钟",
+      "episodeCount": 12,
+      "directors": [
+        "井川尊史",
+        "北畑龙一",
+        "佐佐木豪",
+        "中山大晖"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "石田光"
+        },
+        {
+          "name": "胁知弘"
+        },
+        {
+          "name": "相田翔子"
+        },
+        {
+          "name": "江成一树"
+        },
+        {
+          "name": "片桐入"
+        },
+        {
+          "name": "宍户美和公"
+        },
+        {
+          "name": "星野真里"
+        }
+      ],
+      "ids": {
+        "douban": "35954709"
+      }
+    },
+    {
+      "id": "db-38359420",
+      "kind": "tv",
+      "title": "孤独的美食家 第十一季",
+      "year": 2026,
+      "rating": 8.5,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2930746515.jpg",
+      "originalTitle": "孤独のグルメ Season11",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "日本"
+      ],
+      "overview": "《孤独的美食家》 第11季宣布回归，定档4月3日开播。\n这也是继2022年10月第10季播出以来，该系列时隔三年半再次推出新一季。\n面对这次回归，松重丰表示，在经历了10季剧集、衍生剧以及电影版后，本来是深成身退的最佳时机，但由于种种缘由决定继续出演。他感叹顺应命运、吃完眼前的料理也是人生。",
+      "runtime": "29分钟",
+      "episodeCount": 12,
+      "directors": [
+        "北畑龙一",
+        "井川尊史",
+        "北尾賢人",
+        "中山大晖",
+        "田尾彩美"
+      ],
+      "cast": [
+        {
+          "name": "松重丰"
+        },
+        {
+          "name": "户田菜穗"
+        },
+        {
+          "name": "小梅太夫"
+        },
+        {
+          "name": "中井友望"
+        },
+        {
+          "name": "须永庆"
+        },
+        {
+          "name": "观月亚理莎"
+        },
+        {
+          "name": "金田明夫"
+        },
+        {
+          "name": "丘光子"
+        }
+      ],
+      "ids": {
+        "douban": "38359420"
       }
     }
   ]
