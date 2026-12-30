@@ -29,37 +29,37 @@
     {
       "name": "QQ音乐",
       "url": "plugins/music/mf-qq.js",
-      "digest": "sha256:abe9d77c85b48dec1a7fb0c2602e577e79541675ea53e10622ff1cf588820419"
+      "digest": "sha256:6cd70c515ba24abac7027002dbab63338851042234c9dfa1221832bad7133625"
     },
     {
       "name": "酷我音乐",
       "url": "plugins/music/mf-kuwo.js",
-      "digest": "sha256:1939b55165c53a3cb77bee4ecd76cbb0683d156e57363a2274aa3c80d5b27837"
+      "digest": "sha256:82604845d936d3d4caf67f8d233e8256b4c53cb5ab2a9d88aba94390ae460325"
     },
     {
       "name": "酷狗音乐",
       "url": "plugins/music/mf-kugou.js",
-      "digest": "sha256:87d5eff537cf3ea3b00eeb9938686835134abd69af9924e94da5ed51d0ef02d3"
+      "digest": "sha256:56fd01dc61bf944e0188ee706acdb3855b71ffbbe899097ae072b4c8ac9123b7"
     },
     {
       "name": "咪咕音乐",
       "url": "plugins/music/mf-migu.js",
-      "digest": "sha256:abcfe4472bd6551aa9e911e8a179314cca6c91d06cc1a7b110c99324312e53cc"
+      "digest": "sha256:51362578b0530705f85d65160061e9aaaf2de4087750361002248436a9712f68"
     },
     {
       "name": "网易云音乐",
       "url": "plugins/music/mf-netease.js",
-      "digest": "sha256:2a46d14dd4a6d5814c5ad2f5c70639df0e40c9ea26340bcbd8616d7dc858f4be"
+      "digest": "sha256:411a05de1bf5ebeee8eb647e83292c889e5dcbf4a6466ccde07a1179d1ebbb56"
     },
     {
       "name": "汽水音乐",
       "url": "plugins/music/mf-qishui.js",
-      "digest": "sha256:17f6ef572d31702806ece97ce05b6bb85627b953dc4592541b896d7e26d102e9"
+      "digest": "sha256:f9dd7949fd14af6de3df711cc44cf3d3d59b6358e84900dcd606eb76334b031e"
     },
     {
       "name": "B站",
       "url": "plugins/music/mf-bilibili.js",
-      "digest": "sha256:a7a1e616b474a6cf0235a8adea091f861596a7f11fd31b4a6eced760db3cd662"
+      "digest": "sha256:b352add37ad47b317664f66f7106ddcfd339bc5ff7a546b9a9f676b113a2e7b9"
     }
   ]
 }
