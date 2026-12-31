@@ -215,6 +215,22 @@
               ]
             }
           ]
+        },
+        {
+          "id": "douban-high-score-films-2026",
+          "title": "豆瓣高分电影节选-2026年",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-douban-high-score-films-2026",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-37116612",
+                "db-36847425"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6247,6 +6263,56 @@
       "url": "https://music.163.com/song/media/outer/url?id=185811.mp3",
       "headers": {
         "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "db-37116612",
+      "kind": "movie",
+      "title": "世界的主人",
+      "year": 2025,
+      "rating": 9.0,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2924183583.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "runtime": "119分钟",
+      "overview": "开朗的17岁少女珠仁（徐粹彬 饰）因拒绝参与抵制性侵罪犯出狱的校园联名请愿，被迫揭开童年往事。在舆论非议中，她拒绝被标签定义，在破碎家庭、校园风波与内心阴影中完成自我和解与生命重建。一部兼具社会深度与人文温度的青春成长佳作。导演尹佳恩跳出悲情控诉和复仇叙事，以克制细腻的日常镜头呈现创伤幸存者最真实的生存状态——不渲染痛苦、不放大罪恶，只凝视这个少女如何带着伤痕继续前行。片名即宣言：伤痛无法抹去，但人生主导权始终掌握在自己手中。本片荣获第62届百想艺术大赏电影部门最佳导演及最佳新人女演员奖。",
+      "originalTitle": "세계의 주인",
+      "aliases": [
+        "若问世界谁无伤(港)",
+        "世界之主",
+        "The World of Love"
+      ],
+      "ids": {
+        "douban": "37116612"
+      }
+    },
+    {
+      "id": "db-36847425",
+      "kind": "movie",
+      "title": "可能的爱情",
+      "year": 2026,
+      "rating": 8.6,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935488630.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "runtime": "164分钟",
+      "overview": "影片讲述了两对已婚人士在不同命运与隐秘欲望下的情感交织。美玉（全度妍 饰）与失业的丈夫浩锡（薛景求 饰）及年幼的儿子过着平静的生活。直到一场葬礼，他们结识了记录失业工人的纪录片导演艺智（赵汝贞 饰）与她的丈夫尚宇（赵寅成 饰），这对夫妇的优渥生活与他们形成鲜明对比。随着两个世界的碰撞，他们日常生活的裂隙开始显现。",
+      "originalTitle": "가능한 사랑",
+      "aliases": [
+        "可能的爱",
+        "假如爱有如果(台)",
+        "Possible Love"
+      ],
+      "ids": {
+        "douban": "36847425"
       }
     }
   ]
