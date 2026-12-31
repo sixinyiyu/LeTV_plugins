@@ -22,6 +22,7 @@
               "id": "w-recent-updates",
               "widgetType": "tv",
               "itemIds": [
+                "db-36403370",
                 "db-36640248",
                 "db-36678425"
               ]
@@ -7054,6 +7055,31 @@
           "url": "http://61.136.172.236:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
         }
       ]
+    },
+    {
+      "id": "db-36403370",
+      "kind": "tv",
+      "title": "我们生活在南京",
+      "year": 2026,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938725688.jpg",
+      "genres": [
+        "剧情",
+        "科幻"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "45分钟",
+      "overview": "2045年，南京沦为被荒野吞噬的末日孤城，少女半夏靠一台725短波电台向世界呼叫，寻找其他幸存者。2024年，高中生白杨意外接收到她的信号，并逐渐证实她真的来自未来。于是，二人开始了跨时空对话，上演了一场末日求生大考验，他们也逐渐建立起信任和友谊，在相互救赎中共同面对末日天灾。改编自天瑞说符同名小说。",
+      "episodeCount": 12,
+      "aliases": [
+        "我们生活在南京(剧版)",
+        "Echoes of Encounter",
+        "We Live in Nanjing"
+      ],
+      "ids": {
+        "douban": "36403370"
+      }
     }
   ]
 }
