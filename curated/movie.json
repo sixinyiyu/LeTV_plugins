@@ -22,7 +22,8 @@
               "id": "w-recent-updates",
               "widgetType": "tv",
               "itemIds": [
-                "db-36640248"
+                "db-36640248",
+                "db-36678425"
               ]
             }
           ]
@@ -6193,6 +6194,31 @@
       "episodeCount": 34,
       "ids": {
         "douban": "36640248"
+      }
+    },
+    {
+      "id": "db-36678425",
+      "kind": "tv",
+      "title": "新聊斋",
+      "year": 2026,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938311030.jpg",
+      "genres": [
+        "剧情",
+        "爱情",
+        "奇幻"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "45分钟",
+      "overview": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。",
+      "episodeCount": 40,
+      "aliases": [
+        "聊斋新编",
+        "聊斋"
+      ],
+      "ids": {
+        "douban": "36678425"
       }
     }
   ]
