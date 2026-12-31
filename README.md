@@ -101,7 +101,7 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 
 - `CI`：push / pull_request / 手动触发时运行 `node scripts/validate.mjs`，校验聚合摘要、占位条目和本地/私网地址等静态问题。
 - `资源定时同步`：每 4 小时定时运行一次；直播源相关配置或脚本变更推送到 `main` 时也会触发直播源探测与过滤；也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox`、`curated` 任务。
-  - `curated`：按 `config/curated-sources.json` 刷新 Le优选条目中的 AcFun 播放地址（如《关口知宏之中国铁道大纪行》），校验 m3u8 可访问后写回 `curated/movie.json`。
+  - `curated`：按 `config/curated-sources.json` 刷新 Le优选条目中的可配置播放地址，校验 m3u8 可访问后写回 `curated/movie.json`；未配置源时跳过。
   - `live`：抓取上游直播源，过滤“更新时间”等非频道占位条目，并发探测播放地址，失败线路不写入输出文件，并更新 `live.json`。
   - `live-check`：读取 `live` 产出的状态报告，检查配置的直播源上游是否拉取失败（如 404）；失败时在 Actions 中标注错误并让该任务失败，不阻断其他成功资源发布。
   - `tvbox`：抓取 `config/tvbox-sources.json` 中的上游配置，规范化后写入 `sources/*.json`，并更新 `tvbox.json`。

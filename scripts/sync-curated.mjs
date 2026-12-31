@@ -84,7 +84,7 @@ export function pickPlayUrl(videoInfo) {
   return url;
 }
 
-/** "关口知宏中国铁道大纪行4.吉安-西安" -> "第4集 吉安-西安". */
+/** "示例节目4.吉安-西安" -> "第4集 吉安-西安". */
 export function normalizeEpisodeName(title, index) {
   const text = typeof title === "string" ? title.trim() : "";
   const match = /(\d+)\s*[.、．]\s*(.+)$/.exec(text);
