@@ -176,7 +176,18 @@ function validateCurated() {
       for (const subject of channel.subjects) {
         if (!subject || !Array.isArray(subject.widgets)) continue;
         for (const widget of subject.widgets) {
-          for (const id of widget?.itemIds || []) {
+          const referenced = [...(widget?.itemIds || [])];
+          for (const collection of widget?.collections || []) {
+            if (!collection || typeof collection.id !== "string" || !collection.id) {
+              error(`${rel}: widget ${widget.id || "?"} has a collection without id`);
+              continue;
+            }
+            if (typeof collection.title !== "string" || !collection.title) {
+              error(`${rel}: collection ${collection.id} is missing title`);
+            }
+            referenced.push(...(collection.itemIds || []));
+          }
+          for (const id of referenced) {
             if (!itemIds.has(id)) {
               error(`${rel}: widget ${widget.id || "?"} references missing item ${id}`);
             }

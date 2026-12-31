@@ -68,18 +68,34 @@
           ]
         },
         {
-          "id": "decisive-battles",
-          "title": "大决战系列",
-          "type": "grid",
-          "columns": 4,
+          "id": "nostalgic-collections",
+          "title": "怀旧经典-合集",
+          "type": "collections",
           "widgets": [
             {
-              "id": "w-decisive-battles",
-              "widgetType": "movie",
-              "itemIds": [
-                "db-1424552",
-                "db-1424551",
-                "db-1307729"
+              "id": "w-nostalgic-collections",
+              "widgetType": "collections",
+              "collections": [
+                {
+                  "id": "dajuezhan",
+                  "title": "大决战系列",
+                  "kind": "movie",
+                  "itemIds": [
+                    "db-1424552",
+                    "db-1424551",
+                    "db-1307729"
+                  ]
+                },
+                {
+                  "id": "fir",
+                  "title": "F.I.R（飞儿乐团）",
+                  "kind": "music",
+                  "itemIds": [
+                    "music-wo-men-de-ai",
+                    "music-lydia",
+                    "music-qian-nian-zhi-lian"
+                  ]
+                }
               ]
             }
           ]
@@ -6313,6 +6329,45 @@
       ],
       "ids": {
         "douban": "36847425"
+      }
+    },
+    {
+      "id": "music-wo-men-de-ai",
+      "kind": "music",
+      "title": "我们的爱",
+      "artist": "F.I.R.",
+      "album": "飞儿乐团",
+      "artwork": "https://p1.music.126.net/JOEEbWGRxTrUu-WbYYz_lQ==/109951167320242838.jpg",
+      "duration": "04:47",
+      "url": "https://music.163.com/song/media/outer/url?id=354593.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-lydia",
+      "kind": "music",
+      "title": "Lydia",
+      "artist": "F.I.R.",
+      "album": "飞儿乐团",
+      "artwork": "https://p1.music.126.net/JOEEbWGRxTrUu-WbYYz_lQ==/109951167320242838.jpg",
+      "duration": "03:59",
+      "url": "https://music.163.com/song/media/outer/url?id=354588.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-qian-nian-zhi-lian",
+      "kind": "music",
+      "title": "千年之恋",
+      "artist": "F.I.R.",
+      "album": "无限",
+      "artwork": "https://p1.music.126.net/6oL6XlxPvHLW3tH8xtarEA==/109951167896041950.jpg",
+      "duration": "03:48",
+      "url": "https://music.163.com/song/media/outer/url?id=354500.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
       }
     }
   ]
