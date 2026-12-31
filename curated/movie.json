@@ -5,7 +5,7 @@
   "version": 2,
   "language": "zh-CN",
   "description": "LeTV 优选频道：覆盖纪录片、动漫、人文历史、经典电影与课堂音乐。",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "channels": [
     {
       "id": "home",
@@ -136,8 +136,7 @@
               "widgetType": "video",
               "itemIds": [
                 "db-34447335",
-                "db-1761172",
-                "db-30336875"
+                "db-1761172"
               ]
             }
           ]
@@ -272,9 +271,7 @@
                 "my-1212614",
                 "my-1466879",
                 "my-371406",
-                "db-36218994",
-                "my-371578",
-                "my-1845813"
+                "my-371578"
               ]
             }
           ]
@@ -1135,25 +1132,6 @@
       }
     },
     {
-      "id": "db-36218994",
-      "kind": "tv",
-      "title": "奇妙中国",
-      "year": 2023,
-      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2886701535.jpg",
-      "genres": [
-        "纪录片"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "overview": "由央视频出品，开年特别策划推出的系列纪实短视频节目《奇妙中国》，于1月11日-1月20日每晚19:55档在CCTV-9播出，并在央视频、央视网全网首播。节目由总台记者王冰冰为超级工程倾情代言，以讲述者的视角，带观众踏上这场“科学精神的奇妙之旅”。",
-      "runtime": "5",
-      "episodeCount": 10,
-      "ids": {
-        "douban": "36218994"
-      }
-    },
-    {
       "id": "my-371578",
       "kind": "tv",
       "title": "故宫100",
@@ -1172,24 +1150,6 @@
       ],
       "ids": {
         "maoyan": "371578"
-      }
-    },
-    {
-      "id": "my-1845813",
-      "kind": "tv",
-      "title": "门捷列夫很忙（第二季）",
-      "poster": "https://p0.pipi.cn/mediaplus/bigdata_crawler_media/e429586e4ea77ebf887f07782fcd81e2c58f7.jpg?imageMogr2/thumbnail/2500x2500%3E",
-      "genres": [
-        "纪录片"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "aliases": [
-        "门捷列夫很忙 第二季"
-      ],
-      "ids": {
-        "maoyan": "1845813"
       }
     },
     {
@@ -4472,64 +4432,47 @@
       ],
       "ids": {
         "douban": "34447335"
-      }
-    },
-    {
-      "id": "db-30336875",
-      "kind": "tv",
-      "title": "乘着绿皮车去旅行",
-      "year": 2018,
-      "rating": 7.3,
-      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2537867959.jpg",
-      "genres": [
-        "纪录片"
-      ],
-      "countries": [
-        "中国大陆"
-      ],
-      "overview": "绿皮车，从城市开往乡村。一探村庄的万象更迭，一睹人世的质朴从容，晨兴理荒秽，带月荷锄归，变与不变之间，重温故园乡情。\n第一集《大凉山下的慢火车》\n第二集《新疆漫记》\n第三集《嘉阳小火车》\n第四集《从鹤乡到猎乡》\n第五集《从山城到古镇》\n第六集《邂逅 山西》",
-      "runtime": "25分钟",
-      "episodeCount": 6,
-      "directors": [
-        "刘卫阳",
-        "王雪营",
-        "赵若楠",
-        "赵宁",
-        "陈涛",
-        "王家乾"
-      ],
-      "cast": [
+      },
+      "episodeCount": 8,
+      "playlines": [
         {
-          "name": "尼亚孜艾力"
-        },
-        {
-          "name": "祁峰"
-        },
-        {
-          "name": "齐栋"
-        },
-        {
-          "name": "马昊"
-        },
-        {
-          "name": "谢小川"
-        },
-        {
-          "name": "李雪岺"
-        },
-        {
-          "name": "张超"
-        },
-        {
-          "name": "朱雨溪"
+          "name": "AcFun",
+          "episodes": [
+            {
+              "name": "第1集 拉萨-成都",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/abae13a5d57efbee-0fe892d94d7ce8d3398d6fead6637533-hls_540p_2.m3u8?pkey=ABCmEkWslIGDQW47NZcYbUh6lqN9QsIXmkdT3NgS-ivuFTwh5rqoZA8OWzviXg3t1OWDjBS3aB0kfgHglcN854dQU8Q0X4EyF9vZGjfhdXNu_wz6Pqc5ZdLzvSy3Q6w6hpV2AnBanfJUeBm15NYMgZdbc39SUcqlPOJ8Yz4VF_7I_LKktCkkrJogj2-WP0CRV-tNGOaAGJITvGJor-FoqCml677LUXATTC_-EzUiBMOkYg&safety_id=AAI99SJ6sbdurWihSmk80CsY"
+            },
+            {
+              "name": "第2集 成都-桂林",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/70e2365785b0cb35-bc654f9ad039e1b1197d4fa1eebdb7a3-hls_540p_2.m3u8?pkey=ABDxghk8MFFX6w1DqaD-_6gbn20xOKEoTqisWNB2fl2nOSQizCettzPIgzkKcEd-F0yLBS8taC3Jp8ZMnkd8v83ibuegBdufgieX8thUU-bx8EfVjlSPTnMRN9eZDr8eXXLWUQi-LQJ9d3LCwUQd2_d31qFTdVNzXxp7nVRJZwPeavgIzWIDditmP6CQHpk941MbYAeCBIjNg2DNlerQA0aTTTBompMJgBGtTY7_gYKgKw&safety_id=AALbRrXzPdOErpCyA2GAMt6Z"
+            },
+            {
+              "name": "第3集 桂林-吉安",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/5db932d6deee3d84-061643b281d43e6ca1568c90d7dd4f18-hls_540p_2.m3u8?pkey=ABAWjyaiRP2yq8M40jiWiKYa7KIs6qXrcif-m1dShs2p9HI5t4GYUHcdtBDteASJ-Ba4HP9a4kX2bE64zcnP-ZaM9UVND7TxRoy_YktxN7sYI8mqIssd4O7kUcbmdwq1HRx60Pgh3Hb-2x5B2nMsyYnjJ73vJy7tBxOgaWsM8ltzhhpIBtkFpFHBd-D58txpuCIIUn1xhulHDrWZg7q9yVULbrDOj-zuIjfbu6rFBtrlyQ&safety_id=AAL5zdneOAih0OV-CbqfTcdz"
+            },
+            {
+              "name": "第4集 吉安-西安",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/bd9164f3d6a19c8a-e8917154d39f711604676e3fbdf9b7bd-hls_540p_2.m3u8?pkey=ABAMytdAU7i9jL7kqNWyv3lQzPXsJVGz3g04RS0RwOXvjWqHGvo2jAiknCnhP1RO7FvN0lL-aSPFaTHIu2fMILurGQ68S5rmPt8KCGH2_-fNSBGKPG0if-087wADMSyzVSQu7nPMQoqBKKF4UFTg33FhmkcmeAoHz9VavnmL_r60XX7S_bTxYsVBgdeS8KZDItwkFyr9rNvsZ0JDfgRwA7g-Di4tebxBofkxtIjDrerY_g&safety_id=AAJeNlGhBSmZJufz2nXbh88g"
+            },
+            {
+              "name": "第5集 西安-天津",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/445b0eaa8281cc0f-dddec2e418d12225b86d2a869eb79120-hls_540p_2.m3u8?pkey=ABCeSVKphD81WKNUb_0BpfvDDRWIAFPAUmVzjGbL9pyjQusOe6qrN-DmU8n93_p44Uf79q9id-B3-FEwd9FZ2YWox5MB2hLINc7cSsCttJU5uAf9NaWNLWw2gjiSz12ovtIaDz1XXsofYywj8DJsh6k9rE1iiLV3SWMPhgc2Yh5gUzPif76y_6Ie-9Hz7aeyQ81soGm-ERw0A4NvQMf0bLNrku1Eq97Bpr7xDqjfrBLqGg&safety_id=AALTXtGFvrbxHplJJLpFaatO"
+            },
+            {
+              "name": "第6集 天津-沈阳",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/a02134b7b9b62a02-8fddd56cd94066f80262fda73107232b-hls_540p_2.m3u8?pkey=ABB7S8sjSixQdZdLzRg1ogwSCvr7vCyVoZIWiQb-FCVi8o6fMHKF4SsO6ovj4LFvYscJlYZiCYujaiPuBhjk67IplH1zdqA5e92jmhqoK1q4b89I63p3KvxfPd5GMCQ3u9zqbyVDDmi0nyn9epfXyMPgkWDqoafzH2kAMbCqlnj232R8Kf_HUmZzKX2y_wvhr5Bu86uabr4g3rSc9KE4d3OFA4B0mx8HnjEJT_5p9MAe5Q&safety_id=AALH2Lb8N5PMOkZI00eYXuzu"
+            },
+            {
+              "name": "第7集 沈阳-呼和浩特",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/c6c229d1242b8a62-8ae0f498b9b0df79d7a48df561d650b4-hls_540p_2.m3u8?pkey=ABDZSL3OV9bNMOcjX7003m6xnhsnqwLfa05lzftQOTgEvCqGu9MGrLAg5VC1VHsdnS5TbUEZ7TYLW_W4wIbNBogLKYhED7lS-EyV-NZlXNItC5ovV_8ya04y72CMan9rwpn2GmlWvIZyQL0W9YERQM9BayVYyMe7oUH0_zp8BDLiaNHpXqJIxTqJ_EgwYZgfenJXHVaD430QB82NZM8L9R5-Wsh-JL9yPI8ZoMggvKtB7g&safety_id=AAKnEH9U5YoTcf9J9DfWKjTD"
+            },
+            {
+              "name": "第8集 呼和浩特-喀什",
+              "url": "https://tx-safety-video.acfun.cn/mediacloud/acfun/acfun_video/b78851c7d3e95b40-b7056cafcdc09bb5b00e0c38cd638977-hls_540p_2.m3u8?pkey=ABAYLsJdoGEMSqUt2bwtmBqoAjFmjkwCYJxTR4zZGNdvqs6avVAI35kB42fyWtpSHjj5_rUEzTkKG4PvQIgw4Y78dsIEwcwxgx2p5u9OY5wMU3F8rIDi4G9fJwts3uH1oka4nX7zHDsHi5X5hiRrtei9Zzv1ZMradq2ghuV6s0JE5S9xafEEslwFkOLLMbCznHpcgutWd5LkL9ai5cmgjZpE2sYyO1QnQ8XR5wKTkK56jg&safety_id=AAI6Qrbs5y009fn94KTm1FjP"
+            }
+          ]
         }
-      ],
-      "aliases": [
-        "乘着绿皮车去旅行"
-      ],
-      "ids": {
-        "douban": "30336875"
-      }
+      ]
     },
     {
       "id": "db-25814705",
