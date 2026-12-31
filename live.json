@@ -4,27 +4,27 @@
     {
       "name": "直播源（zbds iptv4）",
       "url": "live/zbds-iptv4.m3u",
-      "digest": "sha256:d1c427e33030ca0581f044f56a0708d1e091c247eaa53ed97656383562bf4833"
+      "digest": "sha256:c1fba0a34edaa2fd800b1dd008af0f748123ec0c16eee96bff0dfdd57bd640d5"
     },
     {
       "name": "直播源（Guovin iptv-api）",
       "url": "live/guovin-result.m3u",
-      "digest": "sha256:ab724d63d891b190e33c8bbaa75e9f3f48cd43a60403b7db215d9f4ce22b1e0e"
+      "digest": "sha256:022321c3d602818a87f2fd28935841da917edad4da1261019bc7244e6f5c6e1c"
     },
     {
       "name": "直播源（游魂网）",
       "url": "live/iyouhun-zb.txt",
-      "digest": "sha256:a3c42176c091a52fc222341a9caeb216930b054bed2857560d45e7e56353add5"
+      "digest": "sha256:5045eabb3a9a0a8c14ae24c573c65ca19882f405ef5a803cc0c832744c649a3a"
     },
     {
       "name": "直播源（anbola main）",
       "url": "live/anbola-main.m3u",
-      "digest": "sha256:3a516590f28c8063086ad8a95d2168869c3c984e0d9a78e85c20f6ef6eaa6484"
+      "digest": "sha256:e3694bc8655fe69893459434a351b4e373db9f79cb5d0ef47bd64934ac441855"
     },
     {
       "name": "直播源（anbola public）",
       "url": "live/anbola-public.m3u",
-      "digest": "sha256:cec21c54918fe5671e1f6890f938c49498c951bfcb03ea792c9c51b6a376a43e"
+      "digest": "sha256:8e0aeec7867f2a056c0b2438c06807e8260f64bcd580cccd35f4cf3c7147a556"
     }
   ]
 }
