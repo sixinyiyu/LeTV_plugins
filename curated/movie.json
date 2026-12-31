@@ -439,6 +439,23 @@
               ]
             }
           ]
+        },
+        {
+          "id": "korean-drama-picks",
+          "title": "精选韩剧",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-korean-drama-picks",
+              "widgetType": "tv",
+              "itemIds": [
+                "db-27602137",
+                "db-33464863",
+                "db-35049544"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -5737,6 +5754,80 @@
       ],
       "ids": {
         "douban": "2213550"
+      }
+    },
+    {
+      "id": "db-27602137",
+      "kind": "tv",
+      "title": "我的大叔",
+      "year": 2018,
+      "rating": 9.4,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2891113171.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "runtime": "70分钟",
+      "overview": "韩国tvN于2018年3月21日起播出的水木连续剧，由《Signal》金元锡导演执导与《又，吴海英》朴惠英作家合作打造。此剧以拥有相同沉重的生活负担40岁男人与20岁女人出发，讲述他们互相观察并治愈对方的故事。",
+      "episodeCount": 16,
+      "originalTitle": "나의 아저씨",
+      "aliases": [
+        "My Mister"
+      ],
+      "ids": {
+        "douban": "27602137"
+      }
+    },
+    {
+      "id": "db-33464863",
+      "kind": "tv",
+      "title": "机智医生生活",
+      "year": 2020,
+      "rating": 9.5,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2586800409.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "runtime": "90分钟",
+      "overview": "此剧以医院急诊室为背景，讲述医生、护士和患者之间，围绕着生命进行拼死奋斗的温馨故事。",
+      "episodeCount": 12,
+      "originalTitle": "슬기로운 의사생활",
+      "aliases": [
+        "机智的医生生活",
+        "Hospital Playlist"
+      ],
+      "ids": {
+        "douban": "33464863"
+      }
+    },
+    {
+      "id": "db-35049544",
+      "kind": "tv",
+      "title": "机智医生生活 第二季",
+      "year": 2021,
+      "rating": 9.5,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2649727974.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "韩国"
+      ],
+      "runtime": "90分钟",
+      "overview": "在医院里，每位病人及每件事都至关重要，身为医生同时也是平凡人的五人帮，将在此面对人生的起起落落。",
+      "episodeCount": 12,
+      "originalTitle": "슬기로운 의사생활 시즌2",
+      "aliases": [
+        "机智的医生生活第二季",
+        "Hospital Playlist 2"
+      ],
+      "ids": {
+        "douban": "35049544"
       }
     }
   ]
