@@ -12,6 +12,8 @@ on:
       - scripts/sync-live.mjs
       - scripts/lib/playlist.mjs
       - scripts/lib/probe.mjs
+      - config/curated-sources.json
+      - scripts/sync-curated.mjs
   workflow_dispatch:
     inputs:
       live:
@@ -24,6 +26,10 @@ on:
         default: true
       tvbox:
         description: "处理 TVBox 配置"
+        type: boolean
+        default: true
+      curated:
+        description: "刷新 Le优选播放地址"
         type: boolean
         default: true
 
@@ -122,10 +128,34 @@ jobs:
             reports/tvbox-status.json
           if-no-files-found: ignore
 
+  curated:
+    name: 刷新 Le优选播放地址
+    needs: validate
+    if: ${{ github.event_name == 'schedule' || inputs.curated == true }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 刷新 AcFun 播放地址
+        run: node scripts/sync-curated.mjs
+      - name: 上传 Le优选结果
+        uses: actions/upload-artifact@v4
+        with:
+          name: curated-output
+          path: |
+            curated/
+            reports/curated-status.json
+          if-no-files-found: error
+
   publish:
     name: 提交刷新后的资源
-    needs: [live, music, tvbox]
-    if: ${{ !cancelled() && (needs.live.result == 'success' || needs.music.result == 'success' || needs.tvbox.result == 'success') }}
+    needs: [live, music, tvbox, curated]
+    if: ${{ !cancelled() && (needs.live.result == 'success' || needs.music.result == 'success' || needs.tvbox.result == 'success' || needs.curated.result == 'success') }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -156,6 +186,12 @@ jobs:
         with:
           name: tvbox-output
           path: .
+      - name: 下载 Le优选结果
+        if: ${{ needs.curated.result == 'success' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: curated-output
+          path: .
       - name: 校验合并后的仓库
         run: node scripts/validate.mjs
       - name: 提交并推送资源变更
@@ -171,6 +207,7 @@ jobs:
           git add live.json
           git add music.json
           git add tvbox.json
+          git add curated
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

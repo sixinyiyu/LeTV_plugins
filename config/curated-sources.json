@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "id": "guankou-acfun",
+      "file": "curated/movie.json",
+      "mediaId": "db-34447335",
+      "lineName": "AcFun",
+      "pageUrl": "https://www.acfun.cn/v/ac40520577"
+    }
+  ]
+}

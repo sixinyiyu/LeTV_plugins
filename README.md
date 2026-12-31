@@ -10,12 +10,14 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 │  ├─ ci.yml                  # 静态校验
 │  └─ sync.yml                # 定时巡检与筛选（支持 workflow_dispatch 选择任务）
 ├─ config/
+│  ├─ curated-sources.json    # Le优选定时刷新的播放源配置
 │  ├─ live-sources.json       # 直播源上游列表
 │  ├─ live-sync.json          # 直播探测参数
 │  ├─ music-sources.json      # MusicFree 插件订阅列表
 │  └─ tvbox-sources.json      # TVBox 订阅列表（6 个上游）
 ├─ scripts/
 │  ├─ validate.mjs            # 静态校验入口
+│  ├─ sync-curated.mjs        # 刷新 Le优选内 AcFun 的签名播放地址
 │  ├─ sync-live.mjs           # 直播源抓取、探测与筛选
 │  ├─ sync-music.mjs          # 拉取 MusicFree 订阅并转换为 LeTV 音乐插件
 │  ├─ sync-tvbox.mjs          # TVBox 配置抓取与规范化
@@ -98,7 +100,8 @@ LeTV 插件与优选资源集仓库。当前按类别分别存放文件，暂不
 ## GitHub Actions
 
 - `CI`：push / pull_request / 手动触发时运行 `node scripts/validate.mjs`，校验聚合摘要、占位条目和本地/私网地址等静态问题。
-- `资源定时同步`：每 4 小时定时运行一次；直播源相关配置或脚本变更推送到 `main` 时也会触发直播源探测与过滤；也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox` 任务。
+- `资源定时同步`：每 4 小时定时运行一次；直播源相关配置或脚本变更推送到 `main` 时也会触发直播源探测与过滤；也支持 `workflow_dispatch` 分别选择 `live`、`music`、`tvbox`、`curated` 任务。
+  - `curated`：按 `config/curated-sources.json` 刷新 Le优选条目中的 AcFun 播放地址（如《关口知宏之中国铁道大纪行》），校验 m3u8 可访问后写回 `curated/movie.json`。
   - `live`：抓取上游直播源，过滤“更新时间”等非频道占位条目，并发探测播放地址，失败线路不写入输出文件，并更新 `live.json`。
   - `tvbox`：抓取 `config/tvbox-sources.json` 中的上游配置，规范化后写入 `sources/*.json`，并更新 `tvbox.json`。
   - `music`：抓取 `config/music-sources.json` 中的 MusicFree 订阅索引，下载并校验上游插件，转换为自包含的 LeTV 音乐插件写入 `plugins/music/mf-*.js`，同时更新 `index.json` 和 `music.json`；超过 500 KB 的源码会压缩内嵌以符合客户端的 512 KB 插件下载限制。
