@@ -538,7 +538,9 @@
                 "music-ru-yuan",
                 "music-ni-de-yan-jing-bei-pan-le-ni-de-xin",
                 "music-wu-lai",
-                "music-wo-ji-de-ni-yan-li-de-yi-lian"
+                "music-wo-ji-de-ni-yan-li-de-yi-lian",
+                "music-dong-feng-po",
+                "music-qing-hua-ci"
               ]
             }
           ]
@@ -6219,6 +6221,32 @@
       ],
       "ids": {
         "douban": "36678425"
+      }
+    },
+    {
+      "id": "music-dong-feng-po",
+      "kind": "music",
+      "title": "东风破",
+      "artist": "周杰伦",
+      "album": "叶惠美",
+      "artwork": "https://p1.music.126.net/ZGffiDQZrGj5s_hnR1CNbg==/109951165566379710.jpg",
+      "duration": "05:15",
+      "url": "https://music.163.com/song/media/outer/url?id=186018.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-qing-hua-ci",
+      "kind": "music",
+      "title": "青花瓷",
+      "artist": "周杰伦",
+      "album": "我很忙",
+      "artwork": "https://p2.music.126.net/STWQpRLgUBOcXQIDPoEL_A==/109951163533011733.jpg",
+      "duration": "03:59",
+      "url": "https://music.163.com/song/media/outer/url?id=185811.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
       }
     }
   ]
