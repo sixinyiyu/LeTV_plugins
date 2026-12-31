@@ -468,7 +468,61 @@
               "widgetType": "movie",
               "itemIds": [
                 "db-1291818",
-                "db-1296015"
+                "db-1296015",
+                "db-1756073"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "open-air-classic-movies",
+          "title": "露天老电影",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-open-air-classic-movies",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-1301830",
+                "db-3080195",
+                "db-1308741"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "western-classic-movies",
+          "title": "欧美经典",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-western-classic-movies",
+              "widgetType": "movie",
+              "itemIds": [
+                "db-1292722"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nostalgic-classic-songs",
+          "title": "怀旧经典歌曲",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-nostalgic-classic-songs",
+              "widgetType": "music",
+              "itemIds": [
+                "music-dao-xiang",
+                "music-hong-dou",
+                "music-rong-yi-shou-shang-de-nu-ren",
+                "music-ru-yuan",
+                "music-ni-de-yan-jing-bei-pan-le-ni-de-xin",
+                "music-wu-lai",
+                "music-wo-ji-de-ni-yan-li-de-yi-lian"
               ]
             }
           ]
@@ -5894,6 +5948,217 @@
       ],
       "ids": {
         "douban": "1296015"
+      }
+    },
+    {
+      "id": "db-1756073",
+      "kind": "movie",
+      "title": "我们俩",
+      "year": 2005,
+      "rating": 8.8,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2173725381.jpg",
+      "genres": [
+        "剧情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "88分钟",
+      "overview": "冬天，在某个四合院孤孤单单生活的老太（金雅琴）迎来一个来北京求学的外地女孩（宫哲）。女孩想租老太离学校很近的房子，但嫌老太要价太高，老太一脸爱住不住的表情坚决不降价，女孩无奈租了下来，两人开始磕磕绊绊争吵不休的主客生活。无论是安装电话、缴纳电话费，还是点电炉、借用电冰箱，女孩都觉得老太在处处算计她，心里十分委屈，老太看她，也是一百个不顺眼。但日久生情，两人渐渐成了彼此的依靠。日子溜过春天、夏天，老太眼见女孩生活尤其恋爱中的喜怒哀乐，她晚年的孤独因为有女孩的陪伴冲淡了不少。秋天来临，女孩找到更好的住处，要离开老太，老太的精神一下子垮了下来。",
+      "aliases": [
+        "You and Me"
+      ],
+      "ids": {
+        "douban": "1756073"
+      }
+    },
+    {
+      "id": "db-1301830",
+      "kind": "movie",
+      "title": "巧哥儿",
+      "year": 1983,
+      "rating": 7.8,
+      "poster": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2726421461.jpg",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "85分钟",
+      "overview": "二柱（廖京生 饰）的家境十分贫寒，还要照顾和他并没有血缘关系的生病的养母。善良的二柱曾经救过巧哥儿（傅丽莉 饰）的父亲，令巧哥儿喜欢上了他。为了撮合这两人，乡亲们从家里搬来了各种家具，把二柱原本家徒四壁的家打扮的漂漂亮亮。二柱的母亲得知巧哥儿想要嫁进一个富裕的家庭中，为了不拖累儿子，她想到了自杀，所幸被二柱及时制止了，二柱为了保护母亲，宁愿退婚。聪慧勤劳的巧哥儿帮助二柱种树、干农活，在她的操持之下，二柱家渐渐富了起来。就在一切都在好转的节骨眼上，村里的大款孙兴光（李宝安 饰）看上了巧哥儿。",
+      "originalTitle": "Qiao Geer",
+      "aliases": [
+        "Qiao Geer"
+      ],
+      "ids": {
+        "douban": "1301830"
+      }
+    },
+    {
+      "id": "db-3080195",
+      "kind": "movie",
+      "title": "快乐的单身汉",
+      "year": 1983,
+      "rating": 7.6,
+      "poster": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2579110223.jpg",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "106分钟",
+      "overview": "1980年代初，上海某造船厂锻压车间有一群已到结婚年龄但仍无女朋友的光棍汉，他们在班长石奇龙（刘信义）的带领下，有时会聚餐发泄一下当工人的种种不好——钱少、地位低、无女孩瞧得上之类，并做出一些痞气的行为，但总体来讲，他们是快乐的。性情温良的刘铁（马晓伟）虽生活在他们中间，但多少显得有些不合群，一因他的文化程度相比较高，有了空闲时间就会读书、写有关技术改进的文章，二因他自称是坚定的单身主义者。",
+      "originalTitle": "The Happy Bachelors",
+      "aliases": [
+        "The Happy Bachelors"
+      ],
+      "ids": {
+        "douban": "3080195"
+      }
+    },
+    {
+      "id": "db-1308741",
+      "kind": "movie",
+      "title": "独自等待",
+      "year": 2004,
+      "rating": 8.2,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p486667524.jpg",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "countries": [
+        "中国大陆"
+      ],
+      "runtime": "107分钟",
+      "overview": "繁华都市之中，年轻的陈文（夏雨饰）和他的一班好友怀揣各自的梦想，终日徘徊在等待与寻觅的地平线上。在偶然邂逅理想中的爱情目标刘荣（李冰冰饰）之后，陈文渴望爱情的激情被瞬间点燃。在好友们（高旗、吴超、高亚麟等饰）的百般怂恿之下，经由绰号“孙子”（涂松岩饰）的所谓“恋爱专家”点拨，陈文不顾一切地是展出五花八门的求爱攻略，演绎出一幕幕颇具喜剧色彩的浪漫情节。然而此时，在他身旁暗中相助的多年玩伴李静（龚蓓苾饰），却在心中默默隐藏着对陈文的真爱。 在独自等待的人生旅途中，每一个青涩生命不断努力实践着梦想，在不知不觉中体味到成长的真实滋味……",
+      "originalTitle": "Waiting Alone",
+      "aliases": [
+        "Waiting Alone"
+      ],
+      "ids": {
+        "douban": "1308741"
+      }
+    },
+    {
+      "id": "db-1292722",
+      "kind": "movie",
+      "title": "泰坦尼克号",
+      "year": 1997,
+      "rating": 9.5,
+      "poster": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p457760035.jpg",
+      "genres": [
+        "剧情",
+        "爱情",
+        "灾难"
+      ],
+      "countries": [
+        "美国"
+      ],
+      "runtime": "194分钟",
+      "overview": "1912年4月10日，号称 “世界工业史上的奇迹”的豪华客轮泰坦尼克号开始了它完工后的首次商业航行，从英国的南安普顿出发驶往美国纽约。富家少女罗丝（凯特·温丝莱特）与母亲及未婚夫卡尔坐上了头等舱；另一边，放荡不羁的少年画家杰克（莱昂纳多·迪卡普里奥）也在码头的一场赌博中 赢得了下等舱的船票。罗丝厌倦了上流社会虚伪的生活，不愿嫁给卡尔，打算投海自尽，被杰克救起。很快，美丽活泼的罗丝与英俊开朗的杰克相爱，杰克带罗丝参加下等舱的舞会、为她画像，二人的感情逐渐升温。1912年4月14日，星期天晚上，一个风平浪静的夜晚。泰坦尼克号撞上了冰山，“永不沉没的”泰坦尼克号面临沉船的命运，罗丝和杰克刚萌芽的爱情也将经历生死的考验。",
+      "originalTitle": "Titanic",
+      "aliases": [
+        "铁达尼号(港/台)"
+      ],
+      "ids": {
+        "douban": "1292722"
+      }
+    },
+    {
+      "id": "music-dao-xiang",
+      "kind": "music",
+      "title": "稻香",
+      "artist": "周杰伦",
+      "album": "魔杰座",
+      "artwork": "https://p2.music.126.net/HBanuZpt8SD2kf15AFa6Og==/109951163200234839.jpg",
+      "duration": "03:43",
+      "url": "https://music.163.com/song/media/outer/url?id=185709.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-hong-dou",
+      "kind": "music",
+      "title": "红豆",
+      "artist": "王菲",
+      "album": "唱游",
+      "artwork": "https://p2.music.126.net/W6MDlem6_FsymbnxKc_BKQ==/109951171530948990.jpg",
+      "duration": "04:16",
+      "url": "https://music.163.com/song/media/outer/url?id=299936.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-rong-yi-shou-shang-de-nu-ren",
+      "kind": "music",
+      "title": "容易受伤的女人",
+      "artist": "王菲",
+      "album": "阿菲正传",
+      "artwork": "https://p2.music.126.net/4Ln6P1iMVWNyDeKgvVH_Cg==/109951169124297468.jpg",
+      "duration": "04:19",
+      "url": "https://music.163.com/song/media/outer/url?id=298880.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ru-yuan",
+      "kind": "music",
+      "title": "如愿",
+      "artist": "王菲",
+      "album": "如愿",
+      "artwork": "https://p2.music.126.net/SvTfw8UsSPbt6bk-i0n3IQ==/109951166537609949.jpg",
+      "duration": "04:25",
+      "url": "https://music.163.com/song/media/outer/url?id=1888381008.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ni-de-yan-jing-bei-pan-le-ni-de-xin",
+      "kind": "music",
+      "title": "你的眼睛背叛了你的心",
+      "artist": "郑中基",
+      "album": "左右为难",
+      "artwork": "https://p2.music.126.net/W-mQqpGy6rb_VyA8Olcq2A==/109951167581565713.jpg",
+      "duration": "04:27",
+      "url": "https://music.163.com/song/media/outer/url?id=191789.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-wu-lai",
+      "kind": "music",
+      "title": "无赖",
+      "artist": "郑中基",
+      "album": "正宗K 新曲+精选",
+      "artwork": "https://p1.music.126.net/2vFBKWUmF_jiWGaBgO6RaA==/17648261137761966.jpg",
+      "duration": "04:03",
+      "url": "https://music.163.com/song/media/outer/url?id=191171.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-wo-ji-de-ni-yan-li-de-yi-lian",
+      "kind": "music",
+      "title": "我记得你眼里的依恋",
+      "artist": "万芳",
+      "album": "真情",
+      "artwork": "https://p2.music.126.net/CbGY5Z8eIw1JVS64PomiwQ==/109951163346541676.jpg",
+      "duration": "04:23",
+      "url": "https://music.163.com/song/media/outer/url?id=298540.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
       }
     }
   ]
