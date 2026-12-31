@@ -79,6 +79,26 @@ jobs:
             reports/live-status.json
           if-no-files-found: error
 
+  live-check:
+    name: 检查直播源状态
+    needs: [live]
+    if: ${{ !cancelled() && needs.live.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 下载直播源结果
+        uses: actions/download-artifact@v4
+        with:
+          name: live-output
+          path: .
+      - name: 检查直播源拉取状态
+        run: node scripts/check-live-status.mjs
+
   music:
     name: 处理音乐插件
     needs: validate

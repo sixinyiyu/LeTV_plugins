@@ -209,12 +209,6 @@ async function main() {
     writeFileSync(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`, { flag: "a" });
   }
 
-  const fetchFailed = report.sources.filter((source) => source.status === "fetch_failed");
-  for (const source of fetchFailed) {
-    // Surface single-source upstream failures in the Actions summary instead of only keeping the old file.
-    console.log(`::error::直播源 ${source.id} 拉取失败：${source.error}`);
-  }
-
   if (report.sources.length > 0 && report.sources.every((source) => source.status === "fetch_failed")) {
     process.exitCode = 1;
   }
