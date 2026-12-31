@@ -19,7 +19,7 @@
     {
       "name": "qist jsm",
       "url": "sources/qist-jsm.json",
-      "digest": "sha256:408a9343d58e0bec304776d633c7a406d93cdbbf21324ead10eeb0d25abb94a7"
+      "digest": "sha256:b871cbbc1bc1484c23203a0f5c3375c33e0aaa24142b8f3955480ebcdd2a0edc"
     },
     {
       "name": "anbola clean",
@@ -29,37 +29,37 @@
     {
       "name": "影视推荐",
       "url": "sources/hebijunge-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "yingcang 影视推荐",
       "url": "sources/hebijunge-yingcang-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "fongmi 影视推荐",
       "url": "sources/hebijunge-fongmi-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "OK 影视推荐",
       "url": "sources/hebijunge-ok-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "picktv 影视推荐",
       "url": "sources/hebijunge-picktv-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "zyplayer 影视推荐",
       "url": "sources/hebijunge-zyplayer-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "marcomovie 影视推荐",
       "url": "sources/hebijunge-marcomovie-video-recommended.json",
-      "digest": "sha256:2052a21dd177f1b2c258f72e0f71583346599b7ed61cca578aab7aa274f3a4e9"
+      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
     },
     {
       "name": "catvod global c5",
