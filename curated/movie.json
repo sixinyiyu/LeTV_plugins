@@ -426,6 +426,25 @@
               ]
             }
           ]
+        },
+        {
+          "id": "jitui-music-collection",
+          "title": "音乐合集",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-jitui-music-collection",
+              "widgetType": "music",
+              "itemIds": [
+                "music-rang-wo-men-dang-qi-shuang-jiang",
+                "music-ge-sheng-yu-wei-xiao",
+                "music-chun-tian-zai-na-li",
+                "music-tong-nian",
+                "music-qing-chun-xiu-lian-shou-ce"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -462,6 +481,30 @@
                 "db-2123622",
                 "db-1431718",
                 "db-3335371"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "xiaobao-bus-playlist",
+          "title": "小宝巴士",
+          "type": "grid",
+          "columns": 4,
+          "widgets": [
+            {
+              "id": "w-xiaobao-bus-playlist",
+              "widgetType": "music",
+              "itemIds": [
+                "music-wo-de-hao-ma-ma",
+                "music-ba-luo-bo",
+                "music-ai-wo-ni-jiu-bao-bao-wo",
+                "music-xiao-tu-zi-guai-guai",
+                "music-shi-shang-zhi-you-ma-ma-hao",
+                "music-shang-xue-ge",
+                "music-ba-ba-ma-ma-ting-wo-shuo",
+                "music-fen-shua-jiang",
+                "music-wo-niu-yu-huang-li-niao",
+                "music-qi-se-guang"
               ]
             }
           ]
@@ -6366,6 +6409,201 @@
       "artwork": "https://p1.music.126.net/6oL6XlxPvHLW3tH8xtarEA==/109951167896041950.jpg",
       "duration": "03:48",
       "url": "https://music.163.com/song/media/outer/url?id=354500.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-wo-de-hao-ma-ma",
+      "kind": "music",
+      "title": "我的好妈妈",
+      "artist": "贝乐虎儿歌",
+      "album": "贝乐虎儿歌",
+      "artwork": "https://p2.music.126.net/iRYGuWbKdsA5kD3fLnXSdg==/109951164640698111.jpg",
+      "duration": "01:08",
+      "url": "https://music.163.com/song/media/outer/url?id=1417892370.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ba-luo-bo",
+      "kind": "music",
+      "title": "拔萝卜",
+      "artist": "贝乐虎儿歌",
+      "album": "贝乐虎儿歌",
+      "artwork": "https://p2.music.126.net/iRYGuWbKdsA5kD3fLnXSdg==/109951164640698111.jpg",
+      "duration": "01:44",
+      "url": "https://music.163.com/song/media/outer/url?id=1417885743.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ai-wo-ni-jiu-bao-bao-wo",
+      "kind": "music",
+      "title": "爱我你就抱抱我",
+      "artist": "段丽阳lilia",
+      "album": "儿童流行歌",
+      "artwork": "https://p2.music.126.net/eqX-hhsFbcLh21Q5fsP2JA==/109951164998308691.jpg",
+      "duration": "03:11",
+      "url": "https://music.163.com/song/media/outer/url?id=1449107781.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-xiao-tu-zi-guai-guai",
+      "kind": "music",
+      "title": "小兔子乖乖",
+      "artist": "贝乐虎儿歌",
+      "album": "贝乐虎儿歌",
+      "artwork": "https://p2.music.126.net/iRYGuWbKdsA5kD3fLnXSdg==/109951164640698111.jpg",
+      "duration": "01:48",
+      "url": "https://music.163.com/song/media/outer/url?id=1417885726.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-shi-shang-zhi-you-ma-ma-hao",
+      "kind": "music",
+      "title": "世上只有妈妈好",
+      "artist": "贝乐虎儿歌",
+      "album": "贝乐虎儿歌",
+      "artwork": "https://p2.music.126.net/iRYGuWbKdsA5kD3fLnXSdg==/109951164640698111.jpg",
+      "duration": "02:13",
+      "url": "https://music.163.com/song/media/outer/url?id=1417892368.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-shang-xue-ge",
+      "kind": "music",
+      "title": "上学歌",
+      "artist": "儿歌多多",
+      "album": "儿歌多多经典儿歌2",
+      "artwork": "https://p2.music.126.net/Dmybz1Wuc5ylotG10PLHrw==/109951168912172234.jpg",
+      "duration": "01:11",
+      "url": "https://music.163.com/song/media/outer/url?id=2082153078.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ba-ba-ma-ma-ting-wo-shuo",
+      "kind": "music",
+      "title": "爸爸妈妈听我说",
+      "artist": "段丽阳lilia",
+      "album": "儿童流行歌",
+      "artwork": "https://p2.music.126.net/eqX-hhsFbcLh21Q5fsP2JA==/109951164998308691.jpg",
+      "duration": "03:25",
+      "url": "https://music.163.com/song/media/outer/url?id=1449110772.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-fen-shua-jiang",
+      "kind": "music",
+      "title": "粉刷匠",
+      "artist": "儿歌多多",
+      "album": "儿歌多多经典儿歌",
+      "artwork": "https://p2.music.126.net/bz0WYV5KyQ62jtwyeQsuag==/109951165021298881.jpg",
+      "duration": "02:30",
+      "url": "https://music.163.com/song/media/outer/url?id=1451401318.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-wo-niu-yu-huang-li-niao",
+      "kind": "music",
+      "title": "蜗牛与黄鹂鸟",
+      "artist": "儿歌多多",
+      "album": "儿歌多多经典儿歌",
+      "artwork": "https://p2.music.126.net/bz0WYV5KyQ62jtwyeQsuag==/109951165021298881.jpg",
+      "duration": "02:36",
+      "url": "https://music.163.com/song/media/outer/url?id=1451396964.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-qi-se-guang",
+      "kind": "music",
+      "title": "七色光",
+      "artist": "小蓓蕾组合",
+      "album": "童歌经典-欢乐颂",
+      "artwork": "https://p2.music.126.net/erReexhZcePGemLDxR8bjg==/109951163450203647.jpg",
+      "duration": "02:01",
+      "url": "https://music.163.com/song/media/outer/url?id=1300381686.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-rang-wo-men-dang-qi-shuang-jiang",
+      "kind": "music",
+      "title": "让我们荡起双桨",
+      "artist": "中央人民广播电台少年广播合唱团",
+      "album": "中国电影百年歌曲精萃（三）",
+      "artwork": "https://p2.music.126.net/QGy3w6YJ79Yo62UnVZtwgw==/109951166982658698.jpg",
+      "duration": "02:24",
+      "url": "https://music.163.com/song/media/outer/url?id=5264062.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-ge-sheng-yu-wei-xiao",
+      "kind": "music",
+      "title": "歌声与微笑",
+      "artist": "童声合唱",
+      "album": "歌声飘扬60年——向新中国成立六十周年献礼（第十五集）",
+      "artwork": "https://p2.music.126.net/-PVDHsGEJLhduCr61f-QOg==/109951163438972733.jpg",
+      "duration": "01:55",
+      "url": "https://music.163.com/song/media/outer/url?id=1298514980.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-chun-tian-zai-na-li",
+      "kind": "music",
+      "title": "春天在哪里",
+      "artist": "天使之声童声合唱团",
+      "album": "金色童年经典儿歌系列四",
+      "artwork": "https://p2.music.126.net/0vPkwctCfMxz0CIqC1VEUg==/109951170415500749.jpg",
+      "duration": "02:29",
+      "url": "https://music.163.com/song/media/outer/url?id=2676260499.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-tong-nian",
+      "kind": "music",
+      "title": "童年",
+      "artist": "罗大佑",
+      "album": "之乎者也",
+      "artwork": "https://p2.music.126.net/GR6OSPO_tYmk_U9g0OhR_A==/109951172346449536.jpg",
+      "duration": "03:55",
+      "url": "https://music.163.com/song/media/outer/url?id=109530.mp3",
+      "headers": {
+        "Referer": "https://music.163.com/"
+      }
+    },
+    {
+      "id": "music-qing-chun-xiu-lian-shou-ce",
+      "kind": "music",
+      "title": "青春修炼手册",
+      "artist": "云朵唱儿歌",
+      "album": "青春修炼手册",
+      "artwork": "https://p2.music.126.net/rvUvddwsrPvoLIjzt6cxxg==/109951173602015320.jpg",
+      "duration": "02:03",
+      "url": "https://music.163.com/song/media/outer/url?id=3409211563.mp3",
       "headers": {
         "Referer": "https://music.163.com/"
       }
