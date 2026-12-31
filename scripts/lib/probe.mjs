@@ -205,8 +205,10 @@ export async function probeUrl(rawUrl, headers, opts) {
   const attempts = 1 + Math.max(0, Number(opts.retries ?? 0));
   let last = fail("request_error");
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    const startedAt = performance.now();
     last = await requestOnce(parsed.toString(), headers || {}, opts);
-    if (last.status === "ok" || last.status === "skipped") return last;
+    if (last.status === "ok") return { ...last, latencyMs: Math.max(0, Math.round(performance.now() - startedAt)) };
+    if (last.status === "skipped") return last;
     if (attempt < attempts) await new Promise((resolve) => setTimeout(resolve, 250));
   }
   return last;

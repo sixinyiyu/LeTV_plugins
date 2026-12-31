@@ -2,7 +2,10 @@
   "concurrency": 48,
   "timeoutMs": 6000,
   "retries": 1,
+  "fetchRetries": 3,
   "maxRedirects": 5,
   "maxBytes": 65536,
-  "minRetentionRatio": 0.05
+  "minRetentionRatio": 0.05,
+  "maxLinesPerChannel": 5,
+  "mergedOutput": "live/merged.m3u"
 }

@@ -12,6 +12,7 @@ on:
       - scripts/sync-live.mjs
       - scripts/lib/playlist.mjs
       - scripts/lib/probe.mjs
+      - scripts/lib/live-merge.mjs
       - config/curated-sources.json
       - scripts/sync-curated.mjs
   workflow_dispatch:
@@ -67,7 +68,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: 拉取、探测并过滤直播源
+      - name: 拉取、探测、过滤并聚合直播源
         run: node scripts/sync-live.mjs
       - name: 上传直播源结果
         uses: actions/upload-artifact@v4

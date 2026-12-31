@@ -225,9 +225,16 @@ function isPrivateHost(hostname) {
 }
 
 function validateLive() {
+  const liveOptions = readJson(path.join(ROOT, "config/live-sync.json")) ?? {};
+  const mergedOutput = typeof liveOptions.mergedOutput === "string" && liveOptions.mergedOutput.trim()
+    ? liveOptions.mergedOutput.trim()
+    : "live/merged.m3u";
+  const maxLinesPerChannel = Math.max(1, Math.floor(Number(liveOptions.maxLinesPerChannel ?? 5)));
+
   for (const file of walk(path.join(ROOT, "live"), null)) {
     if (!file.endsWith(".m3u") && !file.endsWith(".txt")) continue;
     const rel = path.relative(ROOT, file);
+    const relPosix = rel.split(path.sep).join("/");
     const text = readFileSync(file, "utf8");
     const parsed = parsePlaylist(text);
     const entries = playlistEntries(parsed);
@@ -239,6 +246,22 @@ function validateLive() {
     const excludedGroups = (parsed.groups ?? []).filter((group) => isExcludedLiveGroup(group.group));
     if (excludedGroups.length > 0) {
       error(`${rel}: contains excluded metadata group "${excludedGroups[0].group}"`);
+    }
+    if (relPosix === mergedOutput) {
+      const lineCounts = new Map();
+      const seenUrls = new Map();
+      for (const entry of entries) {
+        const key = `${entry.group ?? ""}\u0000${entry.name ?? ""}`;
+        lineCounts.set(key, (lineCounts.get(key) ?? 0) + 1);
+        const urls = seenUrls.get(key) ?? new Set();
+        if (urls.has(entry.url)) error(`${rel}: duplicate stream URL in channel ${entry.name}`);
+        urls.add(entry.url);
+        seenUrls.set(key, urls);
+      }
+      const over = [...lineCounts.values()].filter((count) => count > maxLinesPerChannel);
+      if (over.length > 0) {
+        error(`${rel}: ${over.length} channel(s) exceed ${maxLinesPerChannel} lines`);
+      }
     }
     for (const entry of entries) {
       try {
