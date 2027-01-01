@@ -29,37 +29,37 @@
     {
       "name": "影视推荐",
       "url": "sources/hebijunge-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "yingcang 影视推荐",
       "url": "sources/hebijunge-yingcang-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "fongmi 影视推荐",
       "url": "sources/hebijunge-fongmi-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "OK 影视推荐",
       "url": "sources/hebijunge-ok-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "picktv 影视推荐",
       "url": "sources/hebijunge-picktv-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "zyplayer 影视推荐",
       "url": "sources/hebijunge-zyplayer-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "marcomovie 影视推荐",
       "url": "sources/hebijunge-marcomovie-video-recommended.json",
-      "digest": "sha256:fd366c70efe9ca8474f8e12e3742de310b999f68740f4745263b44b9b7f59116"
+      "digest": "sha256:0a81d35b56cbac3104013617c25a920acfe9b079a384de984881d8f4e7446a4e"
     },
     {
       "name": "catvod global c5",
