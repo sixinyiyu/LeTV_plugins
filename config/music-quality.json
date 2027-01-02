@@ -1,0 +1,27 @@
+{
+  "songs": [
+    { "title": "我们的爱", "artist": "F.I.R.飞儿乐团", "duration": 284, "durationTolerance": 45 },
+    { "title": "晴天", "artist": "周杰伦", "duration": 269, "durationTolerance": 45 },
+    { "title": "稻香", "artist": "周杰伦", "duration": 223, "durationTolerance": 45 },
+    { "title": "夜曲", "artist": "周杰伦", "duration": 226, "durationTolerance": 45 },
+    { "title": "七里香", "artist": "周杰伦", "duration": 299, "durationTolerance": 45 },
+    { "title": "后来", "artist": "刘若英", "duration": 341, "durationTolerance": 45 },
+    { "title": "童话", "artist": "光良", "duration": 244, "durationTolerance": 45 },
+    { "title": "演员", "artist": "薛之谦", "duration": 261, "durationTolerance": 45 }
+  ],
+  "plugins": [
+    { "id": "music-lx-merged", "name": "六源合一（全部）", "file": "plugins/music/lx-merged.js", "config": { "source": "all" } },
+    { "id": "music-mf-qq", "name": "QQ音乐", "file": "plugins/music/mf-qq.js" },
+    { "id": "music-mf-netease", "name": "网易云音乐", "file": "plugins/music/mf-netease.js" },
+    { "id": "music-mf-kugou", "name": "酷狗音乐", "file": "plugins/music/mf-kugou.js" },
+    { "id": "music-mf-kuwo", "name": "酷我音乐", "file": "plugins/music/mf-kuwo.js" },
+    { "id": "music-mf-migu", "name": "咪咕音乐", "file": "plugins/music/mf-migu.js" },
+    { "id": "music-mf-qishui", "name": "汽水音乐", "file": "plugins/music/mf-qishui.js" }
+  ],
+  "limits": {
+    "searchTimeoutMs": 15000,
+    "mediaTimeoutMs": 10000,
+    "probeTimeoutMs": 10000,
+    "pluginTimeoutMs": 180000
+  }
+}

@@ -1,0 +1,51 @@
+name: 音乐源质量评测
+
+on:
+  schedule:
+    # 每天 UTC 02:30（北京时间 10:30）评测一次，观察外部音乐接口的可用性变化。
+    - cron: "30 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - plugins/music/**
+      - scripts/music-quality.mjs
+      - scripts/lib/music-quality-worker.mjs
+      - config/music-quality.json
+      - .github/workflows/music-quality.yml
+  pull_request:
+    paths:
+      - plugins/music/**
+      - scripts/music-quality.mjs
+      - scripts/lib/music-quality-worker.mjs
+      - config/music-quality.json
+      - .github/workflows/music-quality.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: letv-music-quality-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  music-quality:
+    name: 评测音乐源匹配与播放
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 运行音乐源质量评测
+        run: node scripts/music-quality.mjs --output reports/music-quality.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: 上传评测报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: music-quality-report
+          path: reports/music-quality.json
+          if-no-files-found: warn
