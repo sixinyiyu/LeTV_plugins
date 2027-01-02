@@ -1,6 +1,6 @@
 // Runs one music plugin in an isolated process with the small host surface the plugins use
 // (http, config, crypto/util helpers), then evaluates the configured songs and writes results.
-import { createCipheriv, createHash, constants, publicEncrypt, randomBytes } from "node:crypto";
+import { createCipheriv, createDecipheriv, createHash, constants, publicEncrypt, randomBytes } from "node:crypto";
 import { readFile, unlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -73,19 +73,70 @@ globalThis.util = {
   },
 };
 
+function decodeEncoding(value, encoding = "utf8") {
+  const kind = String(encoding || "utf8").toLowerCase();
+  if (kind === "base64" || kind === "base64url") return Buffer.from(String(value || ""), "base64");
+  if (kind === "hex") return Buffer.from(String(value || ""), "hex");
+  if (kind === "latin1" || kind === "binary") return Buffer.from(String(value || ""), "latin1");
+  return Buffer.from(String(value || ""), "utf8");
+}
+
+function encodeEncoding(buffer, encoding = "base64") {
+  const kind = String(encoding || "base64").toLowerCase();
+  if (kind === "utf8") return buffer.toString("utf8");
+  if (kind === "hex") return buffer.toString("hex");
+  if (kind === "latin1" || kind === "binary") return buffer.toString("latin1");
+  return buffer.toString("base64");
+}
+
+function nodeCipherName(name, keyLength) {
+  const raw = String(name || "aes-128-cbc").toLowerCase();
+  if (raw === "aes-cbc" || raw === "aes-ecb") {
+    const bits = keyLength === 32 ? 256 : keyLength === 24 ? 192 : 128;
+    return `aes-${bits}-${raw.endsWith("ecb") ? "ecb" : "cbc"}`;
+  }
+  return raw;
+}
+
 const hostCrypto = {
   randomBytes(size, encoding = "hex") {
-    return randomBytes(Math.max(1, Number(size) || 16)).toString(encoding === "utf8" ? "utf8" : "hex");
+    const buffer = randomBytes(Math.max(1, Number(size) || 16));
+    if (encoding === "utf8") return buffer.toString("utf8");
+    if (encoding === "base64") return buffer.toString("base64");
+    return buffer.toString("hex");
   },
   encrypt(options = {}) {
-    const cipherName = String(options.cipher || "aes-128-cbc");
-    const key = Buffer.from(String(options.key || ""), "base64");
-    const iv = options.iv ? Buffer.from(String(options.iv), "base64") : null;
-    const data = Buffer.from(String(options.data || ""), "base64");
-    const cipher = createCipheriv(cipherName, key, iv);
-    if (String(options.padding || "").toLowerCase().startsWith("none")) cipher.setAutoPadding(false);
+    const encodings = options.encoding || {};
+    const key = decodeEncoding(options.key, encodings.key || "utf8");
+    const iv = options.iv ? decodeEncoding(options.iv, encodings.iv || "utf8") : null;
+    const data = decodeEncoding(options.data, encodings.data || "utf8");
+    const cipher = createCipheriv(nodeCipherName(options.cipher, key.length), key, iv);
+    const pad = String(options.padding || "").toLowerCase();
+    if (pad.startsWith("none")) cipher.setAutoPadding(false);
+    else if (pad === "zero") {
+      const block = 16;
+      const padded = Buffer.alloc(Math.ceil(data.length / block) * block);
+      data.copy(padded);
+      const zeroCipher = createCipheriv(nodeCipherName(options.cipher, key.length), key, iv);
+      zeroCipher.setAutoPadding(false);
+      const output = Buffer.concat([zeroCipher.update(padded), zeroCipher.final()]);
+      return encodeEncoding(output, encodings.output || "base64");
+    }
     const output = Buffer.concat([cipher.update(data), cipher.final()]);
-    return output.toString(String(options.output || "base64").toLowerCase() === "hex" ? "hex" : "base64");
+    return encodeEncoding(output, encodings.output || "base64");
+  },
+  decrypt(options = {}) {
+    const encodings = options.encoding || {};
+    const key = decodeEncoding(options.key, encodings.key || "utf8");
+    const iv = options.iv ? decodeEncoding(options.iv, encodings.iv || "utf8") : null;
+    const data = decodeEncoding(options.data, encodings.data || "base64");
+    const decipher = createDecipheriv(nodeCipherName(options.cipher, key.length), key, iv);
+    if (String(options.padding || "").toLowerCase().startsWith("none")) decipher.setAutoPadding(false);
+    const output = Buffer.concat([decipher.update(data), decipher.final()]);
+    return encodeEncoding(output, encodings.output || "utf8");
+  },
+  convert(text, from = "utf8", to = "utf8") {
+    return encodeEncoding(decodeEncoding(text, from), to);
   },
   rsaEncrypt(options = {}) {
     const data = Buffer.from(String(options.data || ""), "base64");

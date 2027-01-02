@@ -67,6 +67,11 @@ async function main() {
     let failedPlugins = 0;
 
     for (const source of sources) {
+      const excludedPlatforms = new Set(
+        (Array.isArray(source.excludePlatforms) ? source.excludePlatforms : [])
+          .map((name) => String(name || "").trim().toLowerCase())
+          .filter(Boolean),
+      );
       const sourceResult = {
         id: source.id,
         name: source.name,
@@ -94,6 +99,13 @@ async function main() {
             status: "unknown",
             changed: false,
           };
+          // Mainstream platforms are maintained in music-src/ and built by build-music-plugins.mjs.
+          if (excludedPlatforms.has(String(fallback || "").trim().toLowerCase())) {
+            pluginResult.status = "skipped";
+            pluginResult.reason = "maintained by build-music-plugins.mjs";
+            sourceResult.plugins.push(pluginResult);
+            continue;
+          }
           try {
             if (!entry || typeof entry.url !== "string" || !/^https?:\/\//i.test(entry.url)) {
               throw new Error("plugin entry has no http(s) url");
@@ -149,8 +161,10 @@ async function main() {
           }
           sourceResult.plugins.push(pluginResult);
         }
-        if (sourceSuccess === 0) {
+        if (sourceSuccess === 0 && sourceResult.plugins.some((item) => item.status !== "skipped")) {
           sourceResult.status = "fetch_failed";
+        } else if (sourceSuccess === 0) {
+          sourceResult.status = "skipped";
         } else if (sourceResult.plugins.some((item) => item.status === "fetch_failed")) {
           sourceResult.status = "partial";
         } else {
@@ -167,10 +181,17 @@ async function main() {
     }
 
     if (!report.sources.every((source) => source.status === "fetch_failed")) {
-      const isGeneratedEntry = (entry) =>
-        typeof entry?.url === "string" &&
-        entry.url.startsWith("plugins/music/") &&
-        managedPrefixes.some((prefix) => path.basename(entry.url).startsWith(prefix));
+      const isGeneratedEntry = (entry) => {
+        if (typeof entry?.url !== "string" || !entry.url.startsWith("plugins/music/")) return false;
+        if (!managedPrefixes.some((prefix) => path.basename(entry.url).startsWith(prefix))) return false;
+        const target = path.join(ROOT, entry.url);
+        if (!existsSync(target)) return activeFiles.has(entry.url);
+        try {
+          return readFileSync(target, "utf8").includes(GENERATED_MARKER);
+        } catch {
+          return false;
+        }
+      };
       const newEntries = existingIndexEntries.filter((entry) => !isGeneratedEntry(entry));
       const seen = new Set(newEntries.map((entry) => entry.url));
       for (const entry of generatedEntries) {

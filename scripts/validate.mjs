@@ -4,6 +4,7 @@ import net from "node:net";
 import path from "node:path";
 import { isExcludedLiveEntry, isExcludedLiveGroup, parsePlaylist, playlistEntries } from "./lib/playlist.mjs";
 import { buildConfigAggregate, buildMusicAggregate } from "./lib/aggregate.mjs";
+import { buildMusicPlugins } from "./lib/music-plugins.mjs";
 
 const ROOT = process.cwd();
 const CAPABILITIES = new Set(["catalog", "source", "resolver", "theme", "live", "music"]);
@@ -340,6 +341,13 @@ function validateConfigs() {
         if (source?.prefix !== undefined && (typeof source.prefix !== "string" || !/^[a-z0-9][a-z0-9._-]*$/i.test(source.prefix))) {
           error(`config/music-sources.json: invalid prefix for ${source?.id}`);
         }
+        if (
+          source?.excludePlatforms !== undefined &&
+          (!Array.isArray(source.excludePlatforms) ||
+            source.excludePlatforms.some((name) => typeof name !== "string" || !name.trim()))
+        ) {
+          error(`config/music-sources.json: invalid excludePlatforms for ${source?.id}`);
+        }
         try {
           const url = new URL(source?.upstream);
           if (!["http:", "https:"].includes(url.protocol)) throw new Error("unsupported scheme");
@@ -385,9 +393,17 @@ function validateConfigs() {
   }
 }
 
+function validateMusicSources() {
+  const result = buildMusicPlugins({ check: true });
+  for (const file of result.stale) {
+    error(`${file}: generated music plugin is out of date; run node scripts/build-music-plugins.mjs`);
+  }
+}
+
 validatePlugins();
 validateCurated();
 validateLive();
+validateMusicSources();
 validateAggregates();
 validateConfigs();
 

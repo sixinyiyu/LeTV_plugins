@@ -24,5 +24,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+      - name: 校验自维护音乐插件构建产物
+        run: node scripts/build-music-plugins.mjs --check
       - name: 校验插件、Le优选目录、直播源和配置
         run: node scripts/validate.mjs
