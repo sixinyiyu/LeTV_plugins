@@ -277,6 +277,12 @@ function mtvMd5(text) {
   return util.hash("md5", String(text ?? ""));
 }
 
+function mtvHmac(algorithm, key, text) {
+  const util = globalThis.util;
+  if (!util || typeof util.hmac !== "function") throw new Error("plugin host util.hmac is unavailable");
+  return util.hmac(String(algorithm || "sha256"), String(key ?? ""), String(text ?? ""));
+}
+
 function mtvRandomHex(length) {
   const engine = mtvHostCrypto();
   if (typeof engine.randomBytes === "function") return engine.randomBytes(length, "hex");
@@ -640,7 +646,7 @@ function mtvSingleSearchResult(result) {
 }
 
 function mtvCreateSinglePlugin(adapter) {
-  return {
+  const plugin = {
     async search(keyword, page, kind) {
       return mtvSingleSearchResult(
         await adapter.search(mtvText(keyword), mtvNormalizePage(page), kind || "music", mtvConfig()),
@@ -658,6 +664,25 @@ function mtvCreateSinglePlugin(adapter) {
       }
     },
   };
+  // Optional capabilities are exposed only when the platform implements them, so the host sees
+  // exactly the actions this source can serve.
+  if (typeof adapter.validate === "function") {
+    plugin.validate = async () => await adapter.validate(mtvConfig());
+  }
+  if (typeof adapter.album === "function") {
+    plugin.getAlbumInfo = async (item) => mtvSingleSearchResult(await adapter.album(item, mtvConfig()));
+  }
+  if (typeof adapter.artistWorks === "function") {
+    plugin.getArtistWorks = async (item, page) =>
+      mtvSingleSearchResult(await adapter.artistWorks(item, mtvNormalizePage(page), mtvConfig()));
+  }
+  if (typeof adapter.topLists === "function") {
+    plugin.getTopLists = async () => mtvArray(await adapter.topLists(mtvConfig()));
+  }
+  if (typeof adapter.topListDetail === "function") {
+    plugin.getTopListDetail = async (item) => mtvSingleSearchResult(await adapter.topListDetail(item, mtvConfig()));
+  }
+  return plugin;
 }
 
 const MTV_AGGREGATE_ORDER = ["tx", "wy", "kg", "kw", "mg", "qs"];

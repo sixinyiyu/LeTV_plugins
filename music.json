@@ -1,65 +1,60 @@
 {
-  "desc": "聚合音乐源：B站音乐 / 猫耳FM / Udio / Navidrome / 六源合一 / QQ音乐 / 酷我音乐 / 酷狗音乐 / 咪咕音乐 / 网易云音乐 / 汽水音乐 / B站",
+  "desc": "聚合音乐源：B站音乐 / 猫耳FM / Udio / Navidrome / 六源合一 / QQ音乐 / 酷我音乐 / 酷狗音乐 / 咪咕音乐 / 网易云音乐 / 汽水音乐",
   "items": [
     {
       "name": "B站音乐",
       "url": "plugins/music/bilibili.js",
-      "digest": "sha256:723c0c5a6181eae6426f3e28b4b30abbce17686601487795b5708654e72a436c"
+      "digest": "sha256:6ce083041cef6e3752a49aa040460f2767a6168d1b90bcf9246f8a37d74880c3"
     },
     {
       "name": "猫耳FM",
       "url": "plugins/music/maoerfm.js",
-      "digest": "sha256:f7bb4839e4f01bd6adba4b7c7afdfe20c0dd240307c1a0a3a81085efa236993c"
+      "digest": "sha256:4dc721468f939cc5534c189e7897729d760559fbb1ed3ca14b98f4f9f2b661c2"
     },
     {
       "name": "Udio",
       "url": "plugins/music/udio.js",
-      "digest": "sha256:eca213195c3af632f2cd095d7319c4bd7a9966d10d44fa926945aea052b5ed45"
+      "digest": "sha256:7141d924e2bc574e4a77386d222aac7555a4db6abbfec06561c1ede18059cd91"
     },
     {
       "name": "Navidrome",
       "url": "plugins/music/navidrome.js",
-      "digest": "sha256:fd7b330b6e9343fee8099998d49525a39213d67bbd6385e099fd163ad648a44f"
+      "digest": "sha256:ac76dcb4f6c7e3af5d3749fca540bc1f2a4e432ef14ec70d8e023c70dce82044"
     },
     {
       "name": "六源合一",
       "url": "plugins/music/lx-merged.js",
-      "digest": "sha256:48733b393516b275f2c882e41b007e2174b731f63b4145e4968762bacec95742"
+      "digest": "sha256:5bc1aaba8c035ecfab019d58fd3623c097b571820e80feb9b2546081a110c5bf"
     },
     {
       "name": "QQ音乐",
       "url": "plugins/music/mf-qq.js",
-      "digest": "sha256:db635635d12dcd31afd8fde8fd8a95492fc0ce5ac97c3ed267d960a410b0af12"
+      "digest": "sha256:df077dc3852686ff3524ea931a1915e191dfe53b45ab20f108af79b035f91cdd"
     },
     {
       "name": "酷我音乐",
       "url": "plugins/music/mf-kuwo.js",
-      "digest": "sha256:b792a5258f4c65e2d49c24bc02f480317bdc79b3bffc3dc4c3a7241c44e506f2"
+      "digest": "sha256:ab907207b937e42d26d6727c9f4647873de7fd529238075acb864d65f88a2c0d"
     },
     {
       "name": "酷狗音乐",
       "url": "plugins/music/mf-kugou.js",
-      "digest": "sha256:7ed2b271c94eb088955359ff94a04b2b7d71d1b479c748ec25432424346512cc"
+      "digest": "sha256:e6637476ff658c0b3c31f1683dcf6d527e62b7eead0b94dd7bc5d5b87c1c079d"
     },
     {
       "name": "咪咕音乐",
       "url": "plugins/music/mf-migu.js",
-      "digest": "sha256:ed61c93221de742b12b2d75a3f45b6065b2f9f877dec23b5e6440e11dbcdb3c0"
+      "digest": "sha256:86b3bc21046fadb68b396df1f29fe115c19fd7f341854c207ea0ab6d6f770ba6"
     },
     {
       "name": "网易云音乐",
       "url": "plugins/music/mf-netease.js",
-      "digest": "sha256:d84a4a1a7cf8e186d198ddfc780612139aefcb7a7ffcd04e3e2b6e5c8cbde5c4"
+      "digest": "sha256:2195f9e7c9953a74b040b520ee514533ccece66ae5c1e2727127e80ba9996959"
     },
     {
       "name": "汽水音乐",
       "url": "plugins/music/mf-qishui.js",
-      "digest": "sha256:b2fdfcafd2cc92e4e617fd7e4889cd231394c42a17940568380b7b0304410376"
-    },
-    {
-      "name": "B站",
-      "url": "plugins/music/mf-bilibili.js",
-      "digest": "sha256:bbf41032964297e58df1fa5a22bf80b7bef8a52eb485acfdaa38ca61f0855927"
+      "digest": "sha256:8416216826422c744312e1f69270886dd6e36c25e96efbbfac688bf563c06ffe"
     }
   ]
 }

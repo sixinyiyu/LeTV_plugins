@@ -114,8 +114,6 @@ jobs:
           node-version: 24
       - name: 构建自维护音乐插件
         run: node scripts/build-music-plugins.mjs
-      - name: 同步其余上游音乐插件
-        run: node scripts/sync-music.mjs
       - name: 更新聚合摘要
         run: node scripts/build-aggregates.mjs
       - name: 上传音乐插件结果
@@ -124,7 +122,6 @@ jobs:
           name: music-output
           path: |
             plugins/music/
-            reports/music-status.json
             index.json
             music.json
           if-no-files-found: ignore

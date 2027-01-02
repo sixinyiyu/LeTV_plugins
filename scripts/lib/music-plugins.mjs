@@ -21,7 +21,13 @@ const PLATFORM_MODULES = {
   kuwo: "music-src/platforms/kuwo.mjs",
   migu: "music-src/platforms/migu.mjs",
   qishui: "music-src/platforms/qishui.mjs",
+  bilibili: "music-src/platforms/bilibili.mjs",
+  maoerfm: "music-src/platforms/maoerfm.mjs",
+  udio: "music-src/platforms/udio.mjs",
+  navidrome: "music-src/platforms/navidrome.mjs",
 };
+
+const AGGREGATE_PLATFORMS = ["qq", "netease", "kugou", "kuwo", "migu", "qishui"];
 
 const AGGREGATE_ADAPTERS = {
   tx: "qqAdapter",
@@ -131,6 +137,67 @@ export const MUSIC_PLUGIN_TARGETS = [
     },
   },
   {
+    file: "plugins/music/bilibili.js",
+    source: "bilibili",
+    adapter: "bilibiliAdapter",
+    manifest: {
+      id: "music-bilibili",
+      name: "B站音乐",
+      version: 2027010202,
+      api: 2,
+      provides: ["music"],
+      description: "B站自维护适配器：搜索视频/音频、UP 主作品、合集与榜单，按音质选择音轨并携带 Referer 取链",
+      hosts: ["api.bilibili.com", "search.bilibili.com", "space.bilibili.com", "s1.hdslb.com"],
+    },
+  },
+  {
+    file: "plugins/music/maoerfm.js",
+    source: "maoerfm",
+    adapter: "maoerfmAdapter",
+    manifest: {
+      id: "music-maoerfm",
+      name: "猫耳FM",
+      version: 2027010202,
+      api: 2,
+      provides: ["music"],
+      description: "猫耳FM自维护适配器：搜索音频与广播剧、专辑剧集与播放",
+      hosts: ["www.missevan.com"],
+    },
+  },
+  {
+    file: "plugins/music/udio.js",
+    source: "udio",
+    adapter: "udioAdapter",
+    manifest: {
+      id: "music-udio",
+      name: "Udio",
+      version: 2027010202,
+      api: 2,
+      provides: ["music"],
+      description: "Udio 自维护适配器：AI 音乐搜索、榜单、歌词与播放",
+      hosts: ["www.udio.com"],
+    },
+  },
+  {
+    file: "plugins/music/navidrome.js",
+    source: "navidrome",
+    adapter: "navidromeAdapter",
+    manifest: {
+      id: "music-navidrome",
+      name: "Navidrome",
+      version: 2027010202,
+      api: 2,
+      provides: ["music"],
+      description: "Navidrome/Subsonic 自维护适配器：连接自建音乐服务器，支持搜索、专辑与流式播放",
+      hosts: ["*"],
+      fields: [
+        { name: "url", kind: "url", label: "服务器地址" },
+        { name: "username", kind: "text", label: "用户名" },
+        { name: "password", kind: "secret", label: "密码" },
+      ],
+    },
+  },
+  {
     file: "plugins/music/lx-merged.js",
     source: "aggregate",
     manifest: {
@@ -184,7 +251,7 @@ function readModule(root, relativePath) {
 export function renderMusicPlugin(target, root = ROOT) {
   const isAggregate = target.source === "aggregate";
   const platformModules = isAggregate
-    ? Object.values(PLATFORM_MODULES)
+    ? AGGREGATE_PLATFORMS.map((name) => PLATFORM_MODULES[name])
     : [PLATFORM_MODULES[target.source]];
   const modules = [...SHARED_MODULES, ...platformModules];
   const body = modules.map((relativePath) => readModule(root, relativePath)).join("\n\n");

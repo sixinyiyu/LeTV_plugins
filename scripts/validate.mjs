@@ -330,34 +330,6 @@ function validateConfigs() {
     }
     summary.configs += 1;
   }
-  const musicConfig = readJson(path.join(ROOT, "config/music-sources.json"));
-  if (musicConfig) {
-    if (!Array.isArray(musicConfig.sources)) error("config/music-sources.json: sources must be an array");
-    else {
-      const ids = new Set();
-      for (const source of musicConfig.sources) {
-        if (!source?.id || ids.has(source.id)) error("config/music-sources.json: duplicate or missing id");
-        ids.add(source?.id);
-        if (source?.prefix !== undefined && (typeof source.prefix !== "string" || !/^[a-z0-9][a-z0-9._-]*$/i.test(source.prefix))) {
-          error(`config/music-sources.json: invalid prefix for ${source?.id}`);
-        }
-        if (
-          source?.excludePlatforms !== undefined &&
-          (!Array.isArray(source.excludePlatforms) ||
-            source.excludePlatforms.some((name) => typeof name !== "string" || !name.trim()))
-        ) {
-          error(`config/music-sources.json: invalid excludePlatforms for ${source?.id}`);
-        }
-        try {
-          const url = new URL(source?.upstream);
-          if (!["http:", "https:"].includes(url.protocol)) throw new Error("unsupported scheme");
-        } catch {
-          error(`config/music-sources.json: invalid upstream for ${source?.id}`);
-        }
-      }
-    }
-    summary.configs += 1;
-  }
   const tvboxConfig = readJson(path.join(ROOT, "config/tvbox-sources.json"));
   if (tvboxConfig) {
     if (!Array.isArray(tvboxConfig.sources)) error("config/tvbox-sources.json: sources must be an array");

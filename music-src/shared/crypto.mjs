@@ -28,6 +28,12 @@ export function mtvMd5(text) {
   return util.hash("md5", String(text ?? ""));
 }
 
+export function mtvHmac(algorithm, key, text) {
+  const util = globalThis.util;
+  if (!util || typeof util.hmac !== "function") throw new Error("plugin host util.hmac is unavailable");
+  return util.hmac(String(algorithm || "sha256"), String(key ?? ""), String(text ?? ""));
+}
+
 export function mtvRandomHex(length) {
   const engine = mtvHostCrypto();
   if (typeof engine.randomBytes === "function") return engine.randomBytes(length, "hex");

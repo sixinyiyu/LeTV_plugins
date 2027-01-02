@@ -1,6 +1,6 @@
 // Runs one music plugin in an isolated process with the small host surface the plugins use
 // (http, config, crypto/util helpers), then evaluates the configured songs and writes results.
-import { createCipheriv, createDecipheriv, createHash, constants, publicEncrypt, randomBytes } from "node:crypto";
+import { createCipheriv, createDecipheriv, createHash, createHmac, constants, publicEncrypt, randomBytes } from "node:crypto";
 import { readFile, unlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -70,6 +70,10 @@ globalThis.util = {
   },
   hash(algorithm, value) {
     return createHash(String(algorithm || "md5").toLowerCase()).update(String(value)).digest("hex");
+  },
+  hmac(algorithm, key, value, options = {}) {
+    const keyBuf = options.key === "hex" ? Buffer.from(String(key), "hex") : Buffer.from(String(key ?? ""), "utf8");
+    return createHmac(String(algorithm || "sha256").toLowerCase(), keyBuf).update(String(value ?? "")).digest("hex");
   },
 };
 

@@ -9,8 +9,8 @@
       "url": "plugins/music/bilibili.js",
       "name": "B站音乐",
       "name:en": "Bilibili Music",
-      "description": "搜索并播放 Bilibili 视频/音频，支持榜单、合集和 UP 主作品",
-      "description:en": "Search and play Bilibili video/audio, including top lists, collections and uploader works",
+      "description": "搜索并播放 Bilibili 视频/音频，支持榜单、合集和 UP 主作品（自维护适配器）",
+      "description:en": "Search and play Bilibili video/audio, including top lists, collections and uploader works (self-hosted adapter)",
       "provides": [
         "music"
       ]
@@ -19,8 +19,8 @@
       "url": "plugins/music/maoerfm.js",
       "name": "猫耳FM",
       "name:en": "Maoer FM",
-      "description": "搜索并播放猫耳FM音频与广播剧",
-      "description:en": "Search and play Maoer FM audio and dramas",
+      "description": "搜索并播放猫耳FM音频与广播剧（自维护适配器）",
+      "description:en": "Search and play Maoer FM audio and dramas (self-hosted adapter)",
       "provides": [
         "music"
       ]
@@ -28,8 +28,8 @@
     {
       "url": "plugins/music/udio.js",
       "name": "Udio",
-      "description": "搜索、播放 Udio AI 音乐及榜单",
-      "description:en": "Search and play Udio AI music and charts",
+      "description": "搜索、播放 Udio AI 音乐及榜单（自维护适配器）",
+      "description:en": "Search and play Udio AI music and charts (self-hosted adapter)",
       "provides": [
         "music"
       ]
@@ -37,8 +37,8 @@
     {
       "url": "plugins/music/navidrome.js",
       "name": "Navidrome",
-      "description": "连接自建 Navidrome/Subsonic 音乐服务器（添加音乐源时填写地址、用户名、密码）",
-      "description:en": "Connect to a self-hosted Navidrome/Subsonic server (set URL, username and password when adding the music source)",
+      "description": "连接自建 Navidrome/Subsonic 音乐服务器（自维护适配器；添加音乐源时填写地址、用户名、密码）",
+      "description:en": "Connect to a self-hosted Navidrome/Subsonic server (self-hosted adapter; set URL, username and password when adding the music source)",
       "provides": [
         "music"
       ]
@@ -97,14 +97,6 @@
       "url": "plugins/music/mf-qishui.js",
       "name": "汽水音乐",
       "description": "汽水音乐自维护适配器，支持车载搜索接口、中转取链与链接校验",
-      "provides": [
-        "music"
-      ]
-    },
-    {
-      "url": "plugins/music/mf-bilibili.js",
-      "name": "B站",
-      "description": "B站",
       "provides": [
         "music"
       ]

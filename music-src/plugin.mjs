@@ -13,7 +13,7 @@ function mtvSingleSearchResult(result) {
 }
 
 export function mtvCreateSinglePlugin(adapter) {
-  return {
+  const plugin = {
     async search(keyword, page, kind) {
       return mtvSingleSearchResult(
         await adapter.search(mtvText(keyword), mtvNormalizePage(page), kind || "music", mtvConfig()),
@@ -31,6 +31,25 @@ export function mtvCreateSinglePlugin(adapter) {
       }
     },
   };
+  // Optional capabilities are exposed only when the platform implements them, so the host sees
+  // exactly the actions this source can serve.
+  if (typeof adapter.validate === "function") {
+    plugin.validate = async () => await adapter.validate(mtvConfig());
+  }
+  if (typeof adapter.album === "function") {
+    plugin.getAlbumInfo = async (item) => mtvSingleSearchResult(await adapter.album(item, mtvConfig()));
+  }
+  if (typeof adapter.artistWorks === "function") {
+    plugin.getArtistWorks = async (item, page) =>
+      mtvSingleSearchResult(await adapter.artistWorks(item, mtvNormalizePage(page), mtvConfig()));
+  }
+  if (typeof adapter.topLists === "function") {
+    plugin.getTopLists = async () => mtvArray(await adapter.topLists(mtvConfig()));
+  }
+  if (typeof adapter.topListDetail === "function") {
+    plugin.getTopListDetail = async (item) => mtvSingleSearchResult(await adapter.topListDetail(item, mtvConfig()));
+  }
+  return plugin;
 }
 
 const MTV_AGGREGATE_ORDER = ["tx", "wy", "kg", "kw", "mg", "qs"];
